@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-11T18:59:00+09:00",
+  "updatedAt": "2026-12-12T19:26:00+09:00",
   "trendUpdatedAt": "2026-12-11T18:59:00+09:00",
   "trendCollection": {
-    "status": "fresh",
-    "attemptedAt": "2026-12-11T18:59:00+09:00",
-    "collectedItems": 60,
+    "status": "retained_previous",
+    "attemptedAt": "2026-12-12T19:26:00+09:00",
+    "collectedItems": 8,
     "publishedItems": 60,
-    "retainedFrom": null
+    "retainedFrom": "2026-12-11T18:59:00+09:00"
   },
   "source": "Google Trends RSS JP",
   "note": "Google Trends RSSと公開RSS検索から候補フレーズを抽出し、ウォッチリストと除外語でSNS投稿向けテーマに絞り込んでいます。",
@@ -2196,10 +2196,10 @@
   ],
   "localObservations": [
     {
-      "id": "21b27c124ff4",
-      "keyword": "第55回阿久根市産業祭が12",
+      "id": "052de19e2e69",
+      "keyword": "2027初商いは1",
       "query": "KagoshimaniaX 鹿児島 グルメ イベント SNS",
-      "sourceHeadline": "第55回阿久根市産業祭が12/12・13開催！63の出店にもち投げ大会、ステージ・抽選会まで",
+      "sourceHeadline": "2027初商いは1/2、10時開店。夢福袋・食品福袋・駅弁大会、クリスマス情報も",
       "sourceLabel": "KagoshimaniaX",
       "observationSeed": "KagoshimaniaX",
       "localSection": "local_media",
@@ -2220,21 +2220,21 @@
       "previousEvidenceCount": null,
       "evidenceChange": null,
       "realtimeCount": null,
-      "capturedAt": "2026-12-11T18:59:00+09:00",
+      "capturedAt": "2026-12-12T19:26:00+09:00",
       "series": [
         {
-          "time": "18:59",
+          "time": "19:26",
           "score": 78
         }
       ],
-      "observeUrl": "https://kagoshimaniax.com/akune-sangyosai-2026/",
-      "evidenceUrl": "https://search.yahoo.co.jp/realtime/search?p=%E7%AC%AC55%E5%9B%9E%E9%98%BF%E4%B9%85%E6%A0%B9%E5%B8%82%E7%94%A3%E6%A5%AD%E7%A5%AD%E3%81%8C12"
+      "observeUrl": "https://kagoshimaniax.com/hatsuuri-yamakataya2026/",
+      "evidenceUrl": "https://search.yahoo.co.jp/realtime/search?p=2027%E5%88%9D%E5%95%86%E3%81%84%E3%81%AF1"
     },
     {
-      "id": "df26a024eaf9",
-      "keyword": "今年もすげぇ肉",
+      "id": "0d391ece79cc",
+      "keyword": "みなと大通り公園から山形屋までイルミ・ライトアップを見て２０２",
       "query": "KagoshimaniaX 鹿児島 グルメ イベント SNS",
-      "sourceHeadline": "今年もすげぇ肉が入ってる！アミュ・センテラス・マルヤ・山形屋の4館合同グルメ福袋中身と抽選情報！",
+      "sourceHeadline": "みなと大通り公園から山形屋までイルミ・ライトアップを見て２０２６年末を感じる",
       "sourceLabel": "KagoshimaniaX",
       "observationSeed": "KagoshimaniaX",
       "localSection": "local_media",
@@ -2255,15 +2255,15 @@
       "previousEvidenceCount": null,
       "evidenceChange": null,
       "realtimeCount": null,
-      "capturedAt": "2026-12-11T18:59:00+09:00",
+      "capturedAt": "2026-12-12T19:26:00+09:00",
       "series": [
         {
-          "time": "18:59",
+          "time": "19:26",
           "score": 78
         }
       ],
-      "observeUrl": "https://kagoshimaniax.com/hukubukuro2027-4kangoudou/",
-      "evidenceUrl": "https://search.yahoo.co.jp/realtime/search?p=%E4%BB%8A%E5%B9%B4%E3%82%82%E3%81%99%E3%81%92%E3%81%87%E8%82%89"
+      "observeUrl": "https://kagoshimaniax.com/illmi-minatoodori2026/",
+      "evidenceUrl": "https://search.yahoo.co.jp/realtime/search?p=%E3%81%BF%E3%81%AA%E3%81%A8%E5%A4%A7%E9%80%9A%E3%82%8A%E5%85%AC%E5%9C%92%E3%81%8B%E3%82%89%E5%B1%B1%E5%BD%A2%E5%B1%8B%E3%81%BE%E3%81%A7%E3%82%A4%E3%83%AB%E3%83%9F%E3%83%BB%E3%83%A9%E3%82%A4%E3%83%88%E3%82%A2%E3%83%83%E3%83%97%E3%82%92%E8%A6%8B%E3%81%A6%EF%BC%92%EF%BC%90%EF%BC%92"
     },
     {
       "id": "d7e334c107f7",
@@ -2289,12 +2289,8 @@
       "previousEvidenceCount": 1,
       "evidenceChange": 0,
       "realtimeCount": null,
-      "capturedAt": "2026-12-11T18:59:00+09:00",
+      "capturedAt": "2026-12-12T19:26:00+09:00",
       "series": [
-        {
-          "time": "21:50",
-          "score": 77
-        },
         {
           "time": "15:40",
           "score": 77
@@ -2313,6 +2309,10 @@
         },
         {
           "time": "18:59",
+          "score": 77
+        },
+        {
+          "time": "19:26",
           "score": 77
         }
       ],
@@ -2343,12 +2343,8 @@
       "previousEvidenceCount": 1,
       "evidenceChange": 0,
       "realtimeCount": null,
-      "capturedAt": "2026-12-11T18:59:00+09:00",
+      "capturedAt": "2026-12-12T19:26:00+09:00",
       "series": [
-        {
-          "time": "21:50",
-          "score": 77
-        },
         {
           "time": "15:40",
           "score": 77
@@ -2368,82 +2364,14 @@
         {
           "time": "18:59",
           "score": 77
+        },
+        {
+          "time": "19:26",
+          "score": 77
         }
       ],
       "observeUrl": "https://tjkagoshima.com/2025/06/02/news20250424/",
       "evidenceUrl": "https://search.yahoo.co.jp/realtime/search?p=TJ%E3%82%AB%E3%82%B4%E3%82%B7%E3%83%9E%E5%85%AC%E5%BC%8F%E3%82%A6%E3%82%A7%E3%83%96%E3%82%B5%E3%82%A4%E3%83%88%20%E3%83%AA%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%A2%E3%83%AB%EF%BC%81"
-    },
-    {
-      "id": "9f4d32e6fabd",
-      "keyword": "ふっこう割",
-      "query": "あまみの 奄美 観光 宿 食",
-      "sourceHeadline": "九州エリア「ふっこう割」旅行割引クーポン最新情報！（12/9更新）｜るるぶ&more.",
-      "sourceLabel": "Googleローカルニュース",
-      "observationSeed": "あまみの",
-      "localSection": "local_official",
-      "localSectionTitle": "公式・観光",
-      "localSectionDescription": "公式観光、自治体、観光協会の発信",
-      "localTier": "A",
-      "tags": [
-        "離島"
-      ],
-      "score": 77,
-      "previousScore": 77,
-      "scoreChange": 0,
-      "direction": "flat",
-      "trendStatus": "flat",
-      "signalType": "local_observation",
-      "evidenceCount": 1,
-      "previousEvidenceCount": 1,
-      "evidenceChange": 0,
-      "realtimeCount": null,
-      "capturedAt": "2026-12-11T18:59:00+09:00",
-      "series": [
-        {
-          "time": "20:08",
-          "score": 77
-        },
-        {
-          "time": "18:59",
-          "score": 77
-        }
-      ],
-      "observeUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1BYkd2WERLSkxhb0tsQV9sUlRCY29rTTNJVlUzSndON1RJRnpwWUEzdGloMnp6VlZna1BhWXp5LW1ObjVnMTFwbzlWbVBZTzBT?oc=5",
-      "evidenceUrl": "https://search.yahoo.co.jp/realtime/search?p=%E3%81%B5%E3%81%A3%E3%81%93%E3%81%86%E5%89%B2"
-    },
-    {
-      "id": "01d26f46ec05",
-      "keyword": "鹿児島県 イルミネーション各地で実施 年末年始の特別イベントも",
-      "query": "アミュプラザ鹿児島 イベント",
-      "sourceHeadline": "鹿児島県 イルミネーション各地で実施 年末年始の特別イベントも",
-      "sourceLabel": "Googleローカルニュース",
-      "observationSeed": "アミュプラザ鹿児島",
-      "localSection": "local_facilities_events",
-      "localSectionTitle": "施設・イベント",
-      "localSectionDescription": "商業施設、屋内レジャー、スポーツ、地域行事",
-      "localTier": "A",
-      "tags": [
-        "商業施設"
-      ],
-      "score": 77,
-      "previousScore": null,
-      "scoreChange": 77,
-      "direction": "new",
-      "trendStatus": "candidate",
-      "signalType": "local_observation",
-      "evidenceCount": 1,
-      "previousEvidenceCount": null,
-      "evidenceChange": null,
-      "realtimeCount": null,
-      "capturedAt": "2026-12-11T18:59:00+09:00",
-      "series": [
-        {
-          "time": "18:59",
-          "score": 77
-        }
-      ],
-      "observeUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBGNlU3TE1WUzUyOVc4Ylh1THlRcGx5elI3VWdpaXBReDhBdUdEYkV2ZE9lTEthbDZ1Q2dNUWlIZ1U3bWgtdmdZRHQyNHp1dk1oZ0QzYQ?oc=5",
-      "evidenceUrl": "https://search.yahoo.co.jp/realtime/search?p=%E9%B9%BF%E5%85%90%E5%B3%B6%E7%9C%8C%20%E3%82%A4%E3%83%AB%E3%83%9F%E3%83%8D%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E5%90%84%E5%9C%B0%E3%81%A7%E5%AE%9F%E6%96%BD%20%E5%B9%B4%E6%9C%AB%E5%B9%B4%E5%A7%8B%E3%81%AE%E7%89%B9%E5%88%A5%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%82%82"
     },
     {
       "id": "1367d73713b0",
@@ -2469,12 +2397,8 @@
       "previousEvidenceCount": 1,
       "evidenceChange": 0,
       "realtimeCount": null,
-      "capturedAt": "2026-12-11T18:59:00+09:00",
+      "capturedAt": "2026-12-12T19:26:00+09:00",
       "series": [
-        {
-          "time": "21:50",
-          "score": 77
-        },
         {
           "time": "15:40",
           "score": 77
@@ -2493,6 +2417,10 @@
         },
         {
           "time": "18:59",
+          "score": 77
+        },
+        {
+          "time": "19:26",
           "score": 77
         }
       ],
@@ -2523,12 +2451,8 @@
       "previousEvidenceCount": 1,
       "evidenceChange": 0,
       "realtimeCount": null,
-      "capturedAt": "2026-12-11T18:59:00+09:00",
+      "capturedAt": "2026-12-12T19:26:00+09:00",
       "series": [
-        {
-          "time": "21:50",
-          "score": 77
-        },
         {
           "time": "15:40",
           "score": 77
@@ -2547,6 +2471,10 @@
         },
         {
           "time": "18:59",
+          "score": 77
+        },
+        {
+          "time": "19:26",
           "score": 77
         }
       ],
@@ -2554,22 +2482,22 @@
       "evidenceUrl": "https://search.yahoo.co.jp/realtime/search?p=%E5%98%89%E4%B9%8B%E5%8A%A9%E8%92%B8%E6%BA%9C%E6%89%80"
     },
     {
-      "id": "5788d0dc65c4",
-      "keyword": "好きを伸ばし拡げ",
-      "query": "リビングかごしま おでかけ グルメ イベント",
-      "sourceHeadline": "好きを伸ばし拡げ、地域の暮らしに寄り添い支える",
-      "sourceLabel": "Googleローカルニュース",
-      "observationSeed": "リビングかごしま",
+      "id": "0ac9cc931bd0",
+      "keyword": "モーニング",
+      "query": "Kagomaga カゴマガ 鹿児島 サブカル VTuber",
+      "sourceHeadline": "モーニング",
+      "sourceLabel": "Kagomaga カゴマガ",
+      "observationSeed": "Kagomaga カゴマガ",
       "localSection": "local_media",
       "localSectionTitle": "地域メディア",
       "localSectionDescription": "鹿児島の街ネタ、店舗、イベントを拾う起点",
-      "localTier": "A",
+      "localTier": "B",
       "tags": [
-        "生活"
+        "カルチャー"
       ],
-      "score": 77,
+      "score": 64,
       "previousScore": null,
-      "scoreChange": 77,
+      "scoreChange": 64,
       "direction": "new",
       "trendStatus": "candidate",
       "signalType": "local_observation",
@@ -2577,152 +2505,64 @@
       "previousEvidenceCount": null,
       "evidenceChange": null,
       "realtimeCount": null,
-      "capturedAt": "2026-12-11T18:59:00+09:00",
+      "capturedAt": "2026-12-12T19:26:00+09:00",
       "series": [
         {
-          "time": "18:59",
-          "score": 77
+          "time": "19:26",
+          "score": 64
         }
       ],
-      "observeUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ybGlWVDlzRWFZWTIwVmo0WkpBdlZib3EzTGJHTTVrcnNnQlJxb1NFT3pEUHU4NUxFQXZ0UGEyLU9SQ0FOcFdUTko4MEpSd2o4cXowVm5YbUw0OVNJRXpN?oc=5",
-      "evidenceUrl": "https://search.yahoo.co.jp/realtime/search?p=%E5%A5%BD%E3%81%8D%E3%82%92%E4%BC%B8%E3%81%B0%E3%81%97%E6%8B%A1%E3%81%92"
-    },
-    {
-      "id": "70212d0b7940",
-      "keyword": "総合100選",
-      "query": "指宿こころの湯 温泉",
-      "sourceHeadline": "水明館が「総合100選」で2年連続1位 旅行新聞新社が発表",
-      "sourceLabel": "Googleローカルニュース",
-      "observationSeed": "指宿こころの湯",
-      "localSection": "local_leisure_islands",
-      "localSectionTitle": "温泉・離島・レジャー",
-      "localSectionDescription": "サウナ、温泉、屋久島、奄美、航路、旅行",
-      "localTier": "A",
-      "tags": [
-        "温泉"
-      ],
-      "score": 77,
-      "previousScore": null,
-      "scoreChange": 77,
-      "direction": "new",
-      "trendStatus": "candidate",
-      "signalType": "local_observation",
-      "evidenceCount": 1,
-      "previousEvidenceCount": null,
-      "evidenceChange": null,
-      "realtimeCount": null,
-      "capturedAt": "2026-12-11T18:59:00+09:00",
-      "series": [
-        {
-          "time": "18:59",
-          "score": 77
-        }
-      ],
-      "observeUrl": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE91d2lkdFZIM25DdjVsWUpYbzdWLXlQdmZtSzBIT3Bka1Q5X3Q3N05XbENTSkMzeWhPeF9xLTBSZlU2M1Z1NkYw?oc=5",
-      "evidenceUrl": "https://search.yahoo.co.jp/realtime/search?p=%E7%B7%8F%E5%90%88100%E9%81%B8"
-    },
-    {
-      "id": "b55bf6d684b4",
-      "keyword": "グランピングスポット人気ランキングTOP10！手ぶらで贅沢にア",
-      "query": "こしかの温泉 サウナ グランピング",
-      "sourceHeadline": "グランピングスポット人気ランキングTOP10！手ぶらで贅沢にアウトドアを満喫できる日本各地の体験型リゾートを紹介",
-      "sourceLabel": "Googleローカルニュース",
-      "observationSeed": "こしかの温泉",
-      "localSection": "local_leisure_islands",
-      "localSectionTitle": "温泉・離島・レジャー",
-      "localSectionDescription": "サウナ、温泉、屋久島、奄美、航路、旅行",
-      "localTier": "A",
-      "tags": [
-        "温泉"
-      ],
-      "score": 76,
-      "previousScore": 77,
-      "scoreChange": -1,
-      "direction": "flat",
-      "trendStatus": "flat",
-      "signalType": "local_observation",
-      "evidenceCount": 1,
-      "previousEvidenceCount": 1,
-      "evidenceChange": 0,
-      "realtimeCount": null,
-      "capturedAt": "2026-12-11T18:59:00+09:00",
-      "series": [
-        {
-          "time": "21:50",
-          "score": 75
-        },
-        {
-          "time": "15:40",
-          "score": 77
-        },
-        {
-          "time": "13:35",
-          "score": 77
-        },
-        {
-          "time": "05:11",
-          "score": 77
-        },
-        {
-          "time": "20:08",
-          "score": 77
-        },
-        {
-          "time": "18:59",
-          "score": 76
-        }
-      ],
-      "observeUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0ta05pb09TMGI4dWVoTTJuT1h0N2N2V3JYZXNNUzV0dTRCaEFLam9ZRnNQRTBobkZiUkw4aHpKMWVzMWdfR09TWUFQd3VQX194NFdlX05n0gFbQVVfeXFMUC1NdTVwNzg4SVFYZ2FRb1dxdHdGblBpZm5GZk5iaUxnbENXRWpQMlVUS1ZtOURodFh2NDlZTFh2S2pRTnp4TFgyY3ZSQlVIUUczT3Z0VUNFZTdjWQ?oc=5",
-      "evidenceUrl": "https://search.yahoo.co.jp/realtime/search?p=%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%94%E3%83%B3%E3%82%B0%E3%82%B9%E3%83%9D%E3%83%83%E3%83%88%E4%BA%BA%E6%B0%97%E3%83%A9%E3%83%B3%E3%82%AD%E3%83%B3%E3%82%B0TOP10%EF%BC%81%E6%89%8B%E3%81%B6%E3%82%89%E3%81%A7%E8%B4%85%E6%B2%A2%E3%81%AB%E3%82%A2"
+      "observeUrl": "https://www.kagomaga.jp/?cat=713",
+      "evidenceUrl": "https://search.yahoo.co.jp/realtime/search?p=%E3%83%A2%E3%83%BC%E3%83%8B%E3%83%B3%E3%82%B0"
     }
   ],
   "context": {
-    "generatedAt": "2026-12-11T18:59:00+09:00",
+    "generatedAt": "2026-12-12T19:26:00+09:00",
     "weather": [
       {
         "id": "kagoshima",
         "label": "鹿児島",
-        "temperature": 13,
-        "high": 16,
-        "low": 13,
-        "precipitation": 4,
-        "wind": 8,
-        "weatherCode": 2,
-        "summary": "くもり",
+        "temperature": 16,
+        "high": 18,
+        "low": 12,
+        "precipitation": 43,
+        "wind": 6,
+        "weatherCode": 0,
+        "summary": "晴れ",
         "status": "fresh"
       },
       {
         "id": "yakushima",
         "label": "屋久島",
-        "temperature": 17,
-        "high": 19,
-        "low": 17,
-        "precipitation": 41,
-        "wind": 27,
-        "weatherCode": 2,
-        "summary": "くもり",
+        "temperature": 18,
+        "high": 20,
+        "low": 16,
+        "precipitation": 100,
+        "wind": 11,
+        "weatherCode": 0,
+        "summary": "晴れ",
         "status": "fresh"
       },
       {
         "id": "amami",
         "label": "奄美",
-        "temperature": 19,
-        "high": 20,
+        "temperature": 20,
+        "high": 21,
         "low": 18,
-        "precipitation": 61,
-        "wind": 14,
-        "weatherCode": 2,
-        "summary": "くもり",
+        "precipitation": 41,
+        "wind": 10,
+        "weatherCode": 1,
+        "summary": "晴れ",
         "status": "fresh"
       },
       {
         "id": "tanegashima",
         "label": "種子島",
-        "temperature": 17,
-        "high": 18,
-        "low": 16,
-        "precipitation": 7,
-        "wind": 14,
+        "temperature": 18,
+        "high": 19,
+        "low": 15,
+        "precipitation": 59,
+        "wind": 15,
         "weatherCode": 2,
         "summary": "くもり",
         "status": "fresh"
@@ -2730,8 +2570,8 @@
     ],
     "anniversaries": [
       {
-        "date": "12-11",
-        "title": "胃腸の日",
+        "date": "12-12",
+        "title": "バッテリーの日",
         "category": "記念日",
         "hint": "今日の投稿ネタ、朝礼・社内広報の一言、SNS文脈確認",
         "source": "雑学ネタ帳",
@@ -2740,8 +2580,8 @@
         "daysUntil": 0
       },
       {
-        "date": "12-11",
-        "title": "THINK SOUTHの日",
+        "date": "12-12",
+        "title": "漢字の日",
         "category": "記念日",
         "hint": "今日の投稿ネタ、朝礼・社内広報の一言、SNS文脈確認",
         "source": "雑学ネタ帳",
@@ -2750,8 +2590,8 @@
         "daysUntil": 0
       },
       {
-        "date": "12-11",
-        "title": "ロールちゃんの日",
+        "date": "12-12",
+        "title": "ダースの日",
         "category": "記念日",
         "hint": "今日の投稿ネタ、朝礼・社内広報の一言、SNS文脈確認",
         "source": "雑学ネタ帳",
@@ -2760,8 +2600,8 @@
         "daysUntil": 0
       },
       {
-        "date": "12-11",
-        "title": "めんの日",
+        "date": "12-12",
+        "title": "明太子の日",
         "category": "記念日",
         "hint": "今日の投稿ネタ、朝礼・社内広報の一言、SNS文脈確認",
         "source": "雑学ネタ帳",
@@ -2770,8 +2610,8 @@
         "daysUntil": 0
       },
       {
-        "date": "12-11",
-        "title": "ダブルソフトの日",
+        "date": "12-12",
+        "title": "5本指ソックスの日",
         "category": "記念日",
         "hint": "今日の投稿ネタ、朝礼・社内広報の一言、SNS文脈確認",
         "source": "雑学ネタ帳",
@@ -2780,8 +2620,8 @@
         "daysUntil": 0
       },
       {
-        "date": "12-11",
-        "title": "おかあちゃん同盟の日",
+        "date": "12-12",
+        "title": "杖の日",
         "category": "記念日",
         "hint": "今日の投稿ネタ、朝礼・社内広報の一言、SNS文脈確認",
         "source": "雑学ネタ帳",
@@ -2790,104 +2630,104 @@
         "daysUntil": 0
       },
       {
-        "date": "12-11",
-        "title": "めんの日＜毎月１１日＞",
+        "date": "12-12",
+        "title": "ダンボール・アートの日",
+        "category": "記念日",
+        "hint": "今日の投稿ネタ、朝礼・社内広報の一言、SNS文脈確認",
+        "source": "雑学ネタ帳",
+        "sourceUrl": "https://zatsuneta.com/category/anniversary.html",
+        "priority": 114,
+        "daysUntil": 0
+      },
+      {
+        "date": "12-12",
+        "title": "ジェニィの日",
+        "category": "記念日",
+        "hint": "今日の投稿ネタ、朝礼・社内広報の一言、SNS文脈確認",
+        "source": "雑学ネタ帳",
+        "sourceUrl": "https://zatsuneta.com/category/anniversary.html",
+        "priority": 113,
+        "daysUntil": 0
+      },
+      {
+        "date": "12-12",
+        "title": "保護わん・保護にゃんの日",
+        "category": "記念日",
+        "hint": "今日の投稿ネタ、朝礼・社内広報の一言、SNS文脈確認",
+        "source": "雑学ネタ帳",
+        "sourceUrl": "https://zatsuneta.com/category/anniversary.html",
+        "priority": 112,
+        "daysUntil": 0
+      },
+      {
+        "date": "12-12",
+        "title": "あるこう！の日",
+        "category": "記念日",
+        "hint": "今日の投稿ネタ、朝礼・社内広報の一言、SNS文脈確認",
+        "source": "雑学ネタ帳",
+        "sourceUrl": "https://zatsuneta.com/category/anniversary.html",
+        "priority": 111,
+        "daysUntil": 0
+      },
+      {
+        "date": "12-12",
+        "title": "あらいぐまカルカル団の日",
+        "category": "記念日",
+        "hint": "今日の投稿ネタ、朝礼・社内広報の一言、SNS文脈確認",
+        "source": "雑学ネタ帳",
+        "sourceUrl": "https://zatsuneta.com/category/anniversary.html",
+        "priority": 110,
+        "daysUntil": 0
+      },
+      {
+        "date": "12-12",
+        "title": "ポインセチアの日",
+        "category": "記念日",
+        "hint": "今日の投稿ネタ、朝礼・社内広報の一言、SNS文脈確認",
+        "source": "雑学ネタ帳",
+        "sourceUrl": "https://zatsuneta.com/category/anniversary.html",
+        "priority": 109,
+        "daysUntil": 0
+      },
+      {
+        "date": "12-12",
+        "title": "ブルーシールサンデーの日",
         "category": "認定記念日",
         "hint": "今日の投稿ネタ、朝礼・社内広報の一言、SNS文脈確認",
         "source": "日本記念日協会",
         "sourceUrl": "https://www.kinenbi.gr.jp/",
-        "priority": 87,
+        "priority": 90,
         "daysUntil": 0
       },
       {
-        "date": "12-11",
-        "title": "サン生の日",
+        "date": "12-12",
+        "title": "アンテノールの日",
         "category": "認定記念日",
         "hint": "今日の投稿ネタ、朝礼・社内広報の一言、SNS文脈確認",
         "source": "日本記念日協会",
         "sourceUrl": "https://www.kinenbi.gr.jp/",
-        "priority": 85,
+        "priority": 89,
         "daysUntil": 0
       },
       {
-        "date": "12-11",
-        "title": "ノムラテーラーの日",
+        "date": "12-12",
+        "title": "健康といい気分の日",
         "category": "認定記念日",
         "hint": "今日の投稿ネタ、朝礼・社内広報の一言、SNS文脈確認",
         "source": "日本記念日協会",
         "sourceUrl": "https://www.kinenbi.gr.jp/",
-        "priority": 84,
+        "priority": 88,
         "daysUntil": 0
       },
       {
-        "date": "12-11",
-        "title": "みんなで祝おう18歳の日",
-        "category": "認定記念日",
-        "hint": "今日の投稿ネタ、朝礼・社内広報の一言、SNS文脈確認",
-        "source": "日本記念日協会",
-        "sourceUrl": "https://www.kinenbi.gr.jp/",
-        "priority": 83,
-        "daysUntil": 0
-      },
-      {
-        "date": "12-11",
-        "title": "南関あげの日",
+        "date": "12-12",
+        "title": "５本指ソックスの日",
         "category": "認定記念日",
         "hint": "今日の投稿ネタ、朝礼・社内広報の一言、SNS文脈確認",
         "source": "日本記念日協会",
         "sourceUrl": "https://www.kinenbi.gr.jp/",
         "priority": 82,
         "daysUntil": 0
-      },
-      {
-        "date": "12-11",
-        "title": "SRHRの日",
-        "category": "認定記念日",
-        "hint": "今日の投稿ネタ、朝礼・社内広報の一言、SNS文脈確認",
-        "source": "日本記念日協会",
-        "sourceUrl": "https://www.kinenbi.gr.jp/",
-        "priority": 81,
-        "daysUntil": 0
-      },
-      {
-        "date": "12-11",
-        "title": "ブルーシールサンデーの日",
-        "category": "認定記念日",
-        "hint": "今日の投稿ネタ、朝礼・社内広報の一言、SNS文脈確認",
-        "source": "日本記念日協会",
-        "sourceUrl": "https://www.kinenbi.gr.jp/",
-        "priority": 80,
-        "daysUntil": 0
-      },
-      {
-        "date": "12-11",
-        "title": "伊藤家の祝日生まれの絆の日",
-        "category": "認定記念日",
-        "hint": "今日の投稿ネタ、朝礼・社内広報の一言、SNS文脈確認",
-        "source": "日本記念日協会",
-        "sourceUrl": "https://www.kinenbi.gr.jp/",
-        "priority": 79,
-        "daysUntil": 0
-      },
-      {
-        "date": "12-12",
-        "title": "バッテリーの日",
-        "category": "記念日",
-        "hint": "明日の投稿ネタ、朝礼・社内広報の一言、SNS文脈確認",
-        "source": "雑学ネタ帳",
-        "sourceUrl": "https://zatsuneta.com/category/anniversary.html",
-        "priority": 100,
-        "daysUntil": 1
-      },
-      {
-        "date": "12-12",
-        "title": "漢字の日",
-        "category": "記念日",
-        "hint": "明日の投稿ネタ、朝礼・社内広報の一言、SNS文脈確認",
-        "source": "雑学ネタ帳",
-        "sourceUrl": "https://zatsuneta.com/category/anniversary.html",
-        "priority": 99,
-        "daysUntil": 1
       }
     ],
     "holidays": [
@@ -2896,7 +2736,14 @@
         "title": "元日",
         "category": "祝日",
         "hint": "祝日投稿、営業案内、地域イベント確認",
-        "daysUntil": 21
+        "daysUntil": 20
+      },
+      {
+        "date": "2027-01-11",
+        "title": "成人の日",
+        "category": "祝日",
+        "hint": "祝日投稿、営業案内、地域イベント確認",
+        "daysUntil": 30
       }
     ],
     "localEventSources": [
@@ -2906,12 +2753,27 @@
         "ok": true,
         "degraded": false,
         "rows": 1489,
-        "items": 149,
+        "items": 147,
         "expectedItems": 20,
         "warning": null
       }
     ],
     "localEvents": [
+      {
+        "id": "ec508924bcad",
+        "title": "コダマリ展 こだまりのものがたり",
+        "category": "展示・展覧会",
+        "rank": "B",
+        "venue": "長島美術館",
+        "startDate": "2026-12-12",
+        "endDate": "2027-02-01",
+        "daysUntil": 0,
+        "colorId": "",
+        "sourceUrl": "https://ngp.jp/nagashima-museum/",
+        "sourceName": "walkerplus_kagoshima_exhibitions",
+        "summary": "この冬、鹿児島を中心に活動している画家・絵本作家のコダマリ氏の企画展を開催。会場では、鉛筆画・水彩画・ペン画などで動物や自然、不思議な世界を描いた作品約60点を展示する。“生命”をテーマに、繊細なペンと水彩のにじみで描かれた、コダマリ氏のものがたりを会場で楽しんで。会期中はオリジナルグッズの販売や、イベントも開催。冬休み期間中の小･中学生と同伴の大人は2割引で鑑賞可能。",
+        "priority": 430
+      },
       {
         "id": "1bbf01efcb443390",
         "title": "第10回全九州高等学校総合文化祭鹿児島大会 小倉百人一首かるた部門",
@@ -2920,12 +2782,12 @@
         "venue": "西原商会アリーナ",
         "startDate": "2026-12-11",
         "endDate": "2026-12-13",
-        "daysUntil": 0,
+        "daysUntil": -1,
         "colorId": "",
         "sourceUrl": "https://nishihara-shokai-arena.jp/events/%e7%ac%ac10%e5%9b%9e%e5%85%a8%e4%b9%9d%e5%b7%9e%e9%ab%98%e7%ad%89%e5%ad%a6%e6%a0%a1%e7%b7%8f%e5%90%88%e6%96%87%e5%8c%96%e7%a5%ad%e9%b9%bf%e5%85%90%e5%b3%b6%e5%a4%a7%e4%bc%9a-%e5%b0%8f%e5%80%89",
         "sourceName": "nishihara_arena",
         "summary": "第10回全九州高等学校総合文化祭鹿児島大会 小倉百人一首かるた部門",
-        "priority": 430
+        "priority": 426
       },
       {
         "id": "b3ef27b3cded",
@@ -2935,26 +2797,11 @@
         "venue": "art space＆shop haru",
         "startDate": "2026-12-11",
         "endDate": "2026-12-14",
-        "daysUntil": 0,
+        "daysUntil": -1,
         "colorId": "",
         "sourceUrl": "https://haru-graphic.com/space/event/2026_usuki.html",
         "sourceName": "walkerplus_kagoshima_exhibitions",
         "summary": "色とりどりの光や自然、花々、レムリアの優しい世界をAIや手描きで描いた絵画が展示される。初日はクリスタルボウルの演奏会（2,000円、有料事前予約制）が開催。また、マヤ暦のミニセッションなども行われる。",
-        "priority": 430
-      },
-      {
-        "id": "ec508924bcad",
-        "title": "コダマリ展 こだまりのものがたり",
-        "category": "展示・展覧会",
-        "rank": "B",
-        "venue": "長島美術館",
-        "startDate": "2026-12-12",
-        "endDate": "2027-02-01",
-        "daysUntil": 1,
-        "colorId": "",
-        "sourceUrl": "https://ngp.jp/nagashima-museum/",
-        "sourceName": "walkerplus_kagoshima_exhibitions",
-        "summary": "この冬、鹿児島を中心に活動している画家・絵本作家のコダマリ氏の企画展を開催。会場では、鉛筆画・水彩画・ペン画などで動物や自然、不思議な世界を描いた作品約60点を展示する。“生命”をテーマに、繊細なペンと水彩のにじみで描かれた、コダマリ氏のものがたりを会場で楽しんで。会期中はオリジナルグッズの販売や、イベントも開催。冬休み期間中の小･中学生と同伴の大人は2割引で鑑賞可能。",
         "priority": 426
       },
       {
@@ -2965,12 +2812,12 @@
         "venue": "かごしま近代文学館 常設展示2階",
         "startDate": "2026-12-09",
         "endDate": "2027-06-09",
-        "daysUntil": -2,
+        "daysUntil": -3,
         "colorId": "",
         "sourceUrl": "https://www.k-kb.or.jp/kinmeru/",
         "sourceName": "walkerplus_kagoshima_exhibitions",
         "summary": "山。故郷の山はと問われると、頭の中に浮かぶ山があるはず。生活とともにある山、有名な山、百名山と言われる山など。鹿児島は、現在も噴火を続ける桜島や霧島連山、低山ながらも作家・深田久弥の『百名山』に名を連ね、薩摩富士と呼ばれる開聞岳、世界遺産の屋久島にある宮之浦岳など数多くの山がある。今展では、鹿児島の山に魅了された作家たちや鹿児島ゆかりの山を愛した作家たちを紹介する。",
-        "priority": 422
+        "priority": 418
       },
       {
         "id": "2e3c1a72f2506ab9",
@@ -2980,7 +2827,7 @@
         "venue": "宝山ホール",
         "startDate": "2027-01-24",
         "endDate": "2027-01-24",
-        "daysUntil": 44,
+        "daysUntil": 43,
         "colorId": "",
         "sourceUrl": "https://kagoshima-onkyo.rgr.jp/ticket/12963/",
         "sourceName": "kagoshima_onkyo",
@@ -2995,7 +2842,7 @@
         "venue": "宝山ホール",
         "startDate": "2027-01-30",
         "endDate": "2027-01-30",
-        "daysUntil": 50,
+        "daysUntil": 49,
         "colorId": "",
         "sourceUrl": "https://kagoshima-onkyo.rgr.jp/organized/12858/",
         "sourceName": "kagoshima_onkyo",
@@ -3010,7 +2857,7 @@
         "venue": "宝山ホール",
         "startDate": "2027-02-07",
         "endDate": "2027-02-07",
-        "daysUntil": 58,
+        "daysUntil": 57,
         "colorId": "",
         "sourceUrl": "https://kagoshima-onkyo.rgr.jp/organized/12911/",
         "sourceName": "kagoshima_onkyo",
@@ -3025,7 +2872,7 @@
         "venue": "谷山サザンホール",
         "startDate": "2027-02-14",
         "endDate": "2027-02-14",
-        "daysUntil": 65,
+        "daysUntil": 64,
         "colorId": "",
         "sourceUrl": "https://kagoshima-onkyo.rgr.jp/ticket/12834/",
         "sourceName": "kagoshima_onkyo",
@@ -3040,7 +2887,7 @@
         "venue": "プリンパホール",
         "startDate": "2027-02-18",
         "endDate": "2027-02-18",
-        "daysUntil": 69,
+        "daysUntil": 68,
         "colorId": "",
         "sourceUrl": "https://kagoshima-onkyo.rgr.jp/organized/13136/",
         "sourceName": "kagoshima_onkyo",
@@ -3055,12 +2902,12 @@
         "venue": "フラワーパークかごしま 屋内庭園",
         "startDate": "2026-11-27",
         "endDate": "2027-01-08",
-        "daysUntil": -14,
+        "daysUntil": -15,
         "colorId": "",
         "sourceUrl": "https://www.fp-k.org/",
         "sourceName": "walkerplus_kagoshima_exhibitions",
         "summary": "冬の代表的な花シクラメン。花色や形にいろいろなバリエーションがあり、鹿児島県内で生産された様々な品種を中心に紹介。1月9日（土）は、9時から展示品の即売会が開催される（無くなり次第終了）。",
-        "priority": 374
+        "priority": 370
       },
       {
         "id": "f3f03cfb7845e386",
@@ -3070,12 +2917,12 @@
         "venue": "カクイックス交流センター",
         "startDate": "2026-12-20",
         "endDate": "2026-12-20",
-        "daysUntil": 9,
+        "daysUntil": 8,
         "colorId": "",
         "sourceUrl": "https://kagoshima-onkyo.rgr.jp/organized/12828/",
         "sourceName": "kagoshima_onkyo",
         "summary": "柳家花緑 みなみ寄席 柳家花緑 独演会",
-        "priority": 359
+        "priority": 363
       },
       {
         "id": "7b7626d41a70cc02",
@@ -3085,12 +2932,12 @@
         "venue": "宝山ホール",
         "startDate": "2026-12-22",
         "endDate": "2026-12-22",
-        "daysUntil": 11,
+        "daysUntil": 10,
         "colorId": "",
         "sourceUrl": "https://www.houzanhall.com/event/17368/",
         "sourceName": "houzan_hall",
         "summary": "C&K TOUR 2026-2027 「日本全国地元化計画 ~引き続きシンプルにライブします!でも3パターンあります!」",
-        "priority": 351
+        "priority": 355
       },
       {
         "id": "70e63d99ef1d",
@@ -3100,12 +2947,12 @@
         "venue": "上野原縄文の森 展示館企画展示室",
         "startDate": "2026-11-21",
         "endDate": "2027-03-07",
-        "daysUntil": -20,
+        "daysUntil": -21,
         "colorId": "",
         "sourceUrl": "https://www.jomon-no-mori.jp/jomon-no-mori/",
         "sourceName": "walkerplus_kagoshima_exhibitions",
         "summary": "発見当時、縄文時代の最古・最大級の遺跡として注目された上野原遺跡は、最初の発掘調査から今年で40年目となった。その間、約10,600年前の竪穴住居群は、国の史跡に指定され、見つかった約8,600年前の土器や石器、土偶など767点は、国の重要文化財に指定された。今回の企画展では、近年の研究成果を踏まえ、改めて上野原遺跡の発掘調査成果を振り返る。",
-        "priority": 350
+        "priority": 346
       },
       {
         "id": "2779b6d31e9e",
@@ -3115,12 +2962,12 @@
         "venue": "かごしま近代文学館 常設展示2F 向田邦子の世界",
         "startDate": "2026-11-11",
         "endDate": "2027-03-15",
-        "daysUntil": -30,
+        "daysUntil": -31,
         "colorId": "",
         "sourceUrl": "https://www.k-kb.or.jp/kinmeru/",
         "sourceName": "walkerplus_kagoshima_exhibitions",
         "summary": "旅好きな作家として知られる向田邦子。国内、国外を問わず、興味のある場所へと旅に行った。異国の地は、足腰の丈夫なうちに、こういう所を見ておかないといけないと観光地ではない場所を好んだ。日本国内は、小旅行気分を味わえた鎌倉や自分のル―ツを探し求めた石川県能登島、故郷もどきの鹿児島、その他にも岐阜や広島など様々な場所を旅している。向田邦子が旅した足跡を一緒にたどろう！",
-        "priority": 310
+        "priority": 306
       },
       {
         "id": "f6b5c9fed9e6",
@@ -3130,7 +2977,7 @@
         "venue": "カクイックス交流センター(かごしま県民交流センター)",
         "startDate": "2026-11-07",
         "endDate": "2027-01-11",
-        "daysUntil": -34,
+        "daysUntil": -35,
         "colorId": "",
         "sourceUrl": "https://373news.com/corporation/service/event/osinoko-ten",
         "sourceName": "walkerplus_kagoshima_exhibitions",
@@ -3145,7 +2992,7 @@
         "venue": "白波スタジアム",
         "startDate": "2027-02-20",
         "endDate": "2027-02-20",
-        "daysUntil": 71,
+        "daysUntil": 70,
         "colorId": "",
         "sourceUrl": "https://spocale.com/sports/2/game/352198",
         "sourceName": "spocale_places",
@@ -3160,7 +3007,7 @@
         "venue": "白波スタジアム",
         "startDate": "2027-03-06",
         "endDate": "2027-03-06",
-        "daysUntil": 85,
+        "daysUntil": 84,
         "colorId": "",
         "sourceUrl": "https://spocale.com/sports/2/game/352218",
         "sourceName": "spocale_places",
@@ -3175,7 +3022,7 @@
         "venue": "白波スタジアム",
         "startDate": "2027-03-27",
         "endDate": "2027-03-27",
-        "daysUntil": 106,
+        "daysUntil": 105,
         "colorId": "2",
         "sourceUrl": "https://spocale.com/sports/2/game/352258",
         "sourceName": "spocale_places",
@@ -3190,7 +3037,7 @@
         "venue": "白波スタジアム",
         "startDate": "2027-04-10",
         "endDate": "2027-04-10",
-        "daysUntil": 120,
+        "daysUntil": 119,
         "colorId": "2",
         "sourceUrl": "https://spocale.com/sports/2/game/352278",
         "sourceName": "spocale_places",
@@ -3205,12 +3052,12 @@
         "venue": "",
         "startDate": "2026-12-10",
         "endDate": "2027-02-28",
-        "daysUntil": -1,
+        "daysUntil": -2,
         "colorId": "",
         "sourceUrl": "https://www.pref.kagoshima.jp/reimeikan/kikakuten_swordsofsatsuma.html",
         "sourceName": "kagoshima_yokanavi",
         "summary": "さつまの刀-900年の匠のしごと-",
-        "priority": 296
+        "priority": 292
       },
       {
         "id": "a267e22d682fca40",
@@ -3220,131 +3067,101 @@
         "venue": "大隅エリア",
         "startDate": "2026-12-05",
         "endDate": "2026-12-27",
-        "daysUntil": -6,
+        "daysUntil": -7,
         "colorId": "",
         "sourceUrl": "https://www.kagoshima-kankou.com/event/70003",
         "sourceName": "kagoshima_kankou",
         "summary": "【2026】クリスマスファンタジーナイト2026inかのやばら園",
-        "priority": 276
+        "priority": 272
       },
       {
-        "id": "7ef587fdf83d4d3d",
-        "title": "鈴木のりたけ「大ピンチ展!」",
-        "category": "鹿児島市イベント",
+        "id": "f74626a1005ef1e0",
+        "title": "鹿児島県・子ども劇場55周年記念公演 前進座 創作歌舞伎 『戸隠紅葉噺』",
+        "category": "演劇・ミュージカル",
         "rank": "B",
-        "venue": "",
-        "startDate": "2026-12-03",
-        "endDate": "2027-01-11",
-        "daysUntil": -8,
+        "venue": "宝山ホール",
+        "startDate": "2026-12-20",
+        "endDate": "2026-12-20",
+        "daysUntil": 8,
         "colorId": "",
-        "sourceUrl": "https://www.kts-tv.co.jp/event/daipinchi-ten/#about",
-        "sourceName": "kagoshima_yokanavi",
-        "summary": "鈴木のりたけ「大ピンチ展!」",
+        "sourceUrl": "https://www.houzanhall.com/event/17026/",
+        "sourceName": "houzan_hall",
+        "summary": "鹿児島県・子ども劇場55周年記念公演 前進座 創作歌舞伎 『戸隠紅葉噺』",
         "priority": 268
       },
       {
-        "id": "a81b9597bae8b392",
-        "title": "ショップニュース 2026/12/11〜2026/12/20 【期間限定SHOP】扇隆庵 <和菓子>",
-        "category": "商業施設催事",
-        "rank": "C",
-        "venue": "アミュプラザ鹿児島",
-        "startDate": "2026-12-11",
-        "endDate": "2026-12-20",
-        "daysUntil": 0,
-        "colorId": "",
-        "sourceUrl": "https://amu.jrkagoshimacity.com/newsevent/detail/?cd=002273",
-        "sourceName": "amu_plaza",
-        "summary": "ショップニュース 2026/12/11〜2026/12/20 【期間限定SHOP】扇隆庵 <和菓子>",
-        "priority": 265
-      },
-      {
-        "id": "2cb8e6ab8149aaa2",
-        "title": "miimriim Christmas popup shop",
+        "id": "30614f04ecf7a8d0",
+        "title": "weekend yoga マルヤ90",
         "category": "商業施設催事",
         "rank": "C",
         "venue": "マルヤガーデンズ",
-        "startDate": "2026-12-11",
-        "endDate": "2026-12-14",
+        "startDate": "2026-12-12",
+        "endDate": "2026-12-12",
         "daysUntil": 0,
         "colorId": "",
-        "sourceUrl": "https://www.maruya-gardens.com/event/miimriim/",
+        "sourceUrl": "https://www.maruya-gardens.com/event/yogag7/",
         "sourceName": "maruya_gardens",
-        "summary": "miimriim Christmas popup shop",
+        "summary": "weekend yoga マルヤ90",
         "priority": 265
       },
       {
-        "id": "87389f09ece909a0",
-        "title": "クリスマス薬膳料理教室",
+        "id": "a84a7a39bba0380c",
+        "title": "基本のすっとばしパン®",
         "category": "商業施設催事",
         "rank": "C",
         "venue": "マルヤガーデンズ",
-        "startDate": "2026-12-11",
-        "endDate": "2026-12-11",
+        "startDate": "2026-12-12",
+        "endDate": "2026-12-12",
         "daysUntil": 0,
         "colorId": "",
-        "sourceUrl": "https://www.maruya-gardens.com/event/xmasyakuzen/",
+        "sourceUrl": "https://www.maruya-gardens.com/event/suttobashipan/",
         "sourceName": "maruya_gardens",
-        "summary": "クリスマス薬膳料理教室",
+        "summary": "基本のすっとばしパン®",
         "priority": 265
       },
       {
-        "id": "13a52ecff832a55c",
-        "title": "ランチタイムコンサート(25日も)",
-        "category": "公演",
+        "id": "292d7dc2d679e062",
+        "title": "こどもステーションフェリーチェ ガーデンキッズセルク",
+        "category": "商業施設催事",
         "rank": "C",
-        "venue": "市民アートギャラリー",
-        "startDate": "2026-12-11",
-        "endDate": "2026-12-11",
+        "venue": "マルヤガーデンズ",
+        "startDate": "2026-12-12",
+        "endDate": "2026-12-12",
         "daysUntil": 0,
         "colorId": "",
-        "sourceUrl": "https://www.city.kagoshima.lg.jp/soumu/shichoshitu/kouhou/shise/koho/documents/0812.xlsx",
-        "sourceName": "kagoshima_city_excel",
-        "summary": "ランチタイムコンサート(25日も)",
+        "sourceUrl": "https://www.maruya-gardens.com/event/ochihokai/",
+        "sourceName": "maruya_gardens",
+        "summary": "こどもステーションフェリーチェ ガーデンキッズセルク",
         "priority": 265
       },
       {
-        "id": "0815354dbfd0f9dc",
-        "title": "第77回鹿児島県高校美術展(19日まで)",
+        "id": "804902c785ce560d",
+        "title": "和装で利き酒ワークショップ",
+        "category": "商業施設催事",
+        "rank": "C",
+        "venue": "マルヤガーデンズ",
+        "startDate": "2026-12-12",
+        "endDate": "2026-12-12",
+        "daysUntil": 0,
+        "colorId": "",
+        "sourceUrl": "https://www.maruya-gardens.com/event/kikizake/",
+        "sourceName": "maruya_gardens",
+        "summary": "和装で利き酒ワークショップ",
+        "priority": 265
+      },
+      {
+        "id": "e114eac8dd80bed8",
+        "title": "写真展「いのち豊かなかごしまの海」(来年2月28日まで)",
         "category": "展示",
         "rank": "C",
-        "venue": "1階展示室、地下展示室",
-        "startDate": "2026-12-11",
-        "endDate": "2026-12-19",
+        "venue": "かごしま水族館",
+        "startDate": "2026-12-12",
+        "endDate": "2027-02-28",
         "daysUntil": 0,
         "colorId": "",
         "sourceUrl": "https://www.city.kagoshima.lg.jp/soumu/shichoshitu/kouhou/shise/koho/documents/0812.xlsx",
         "sourceName": "kagoshima_city_excel",
-        "summary": "第77回鹿児島県高校美術展(19日まで)",
-        "priority": 265
-      },
-      {
-        "id": "e448576f4c42fcba",
-        "title": "ガーデンズ ウクレレ",
-        "category": "商業施設催事",
-        "rank": "C",
-        "venue": "マルヤガーデンズ",
-        "startDate": "2026-12-11",
-        "endDate": "2026-12-11",
-        "daysUntil": 0,
-        "colorId": "",
-        "sourceUrl": "https://www.maruya-gardens.com/event/gardens-ukulele/",
-        "sourceName": "maruya_gardens",
-        "summary": "ガーデンズ ウクレレ",
-        "priority": 265
-      },
-      {
-        "id": "133750bfcc4e8364",
-        "title": "新物ちりめん販売会",
-        "category": "商業施設催事",
-        "rank": "C",
-        "venue": "マルヤガーデンズ",
-        "startDate": "2026-12-11",
-        "endDate": "2026-12-11",
-        "daysUntil": 0,
-        "colorId": "",
-        "sourceUrl": "https://www.maruya-gardens.com/event/chirimen/",
-        "sourceName": "maruya_gardens",
-        "summary": "新物ちりめん販売会",
+        "summary": "写真展「いのち豊かなかごしまの海」(来年2月28日まで)",
         "priority": 265
       },
       {
@@ -3355,7 +3172,7 @@
         "venue": "カクイックス交流センター",
         "startDate": "2027-01-17",
         "endDate": "2027-01-17",
-        "daysUntil": 37,
+        "daysUntil": 36,
         "colorId": "",
         "sourceUrl": "https://kagoshima-onkyo.rgr.jp/organized/12873/",
         "sourceName": "kagoshima_onkyo",
@@ -3370,7 +3187,7 @@
         "venue": "CAPARVOホール",
         "startDate": "2027-01-29",
         "endDate": "2027-01-29",
-        "daysUntil": 49,
+        "daysUntil": 48,
         "colorId": "",
         "sourceUrl": "https://kagoshima-onkyo.rgr.jp/organized/12351/",
         "sourceName": "kagoshima_onkyo",
@@ -3385,7 +3202,7 @@
         "venue": "カクイックス交流センター",
         "startDate": "2027-02-07",
         "endDate": "2027-02-07",
-        "daysUntil": 58,
+        "daysUntil": 57,
         "colorId": "",
         "sourceUrl": "https://kagoshima-onkyo.rgr.jp/organized/12897/",
         "sourceName": "kagoshima_onkyo",
@@ -3400,7 +3217,7 @@
         "venue": "カクイックス交流センター",
         "startDate": "2027-02-13",
         "endDate": "2027-02-13",
-        "daysUntil": 64,
+        "daysUntil": 63,
         "colorId": "",
         "sourceUrl": "https://kagoshima-onkyo.rgr.jp/organized/13040/",
         "sourceName": "kagoshima_onkyo",
@@ -3415,7 +3232,7 @@
         "venue": "カクイックス交流センター",
         "startDate": "2027-02-14",
         "endDate": "2027-02-14",
-        "daysUntil": 65,
+        "daysUntil": 64,
         "colorId": "",
         "sourceUrl": "https://kagoshima-onkyo.rgr.jp/organized/12943/",
         "sourceName": "kagoshima_onkyo",
@@ -3430,7 +3247,7 @@
         "venue": "新富町文化会館",
         "startDate": "2027-02-14",
         "endDate": "2027-02-14",
-        "daysUntil": 65,
+        "daysUntil": 64,
         "colorId": "",
         "sourceUrl": "https://kagoshima-onkyo.rgr.jp/organized/13045/",
         "sourceName": "kagoshima_onkyo",
@@ -3445,7 +3262,7 @@
         "venue": "プリンパホール",
         "startDate": "2027-02-28",
         "endDate": "2027-02-28",
-        "daysUntil": 79,
+        "daysUntil": 78,
         "colorId": "",
         "sourceUrl": "https://kagoshima-onkyo.rgr.jp/ticket/13082/",
         "sourceName": "kagoshima_onkyo",
@@ -3460,7 +3277,7 @@
         "venue": "カクイックス交流センター",
         "startDate": "2027-03-09",
         "endDate": "2027-03-09",
-        "daysUntil": 88,
+        "daysUntil": 87,
         "colorId": "",
         "sourceUrl": "https://kagoshima-onkyo.rgr.jp/organized/12953/",
         "sourceName": "kagoshima_onkyo",
@@ -3468,184 +3285,124 @@
         "priority": 265
       },
       {
-        "id": "f74626a1005ef1e0",
-        "title": "鹿児島県・子ども劇場55周年記念公演 前進座 創作歌舞伎 『戸隠紅葉噺』",
-        "category": "演劇・ミュージカル",
+        "id": "7ef587fdf83d4d3d",
+        "title": "鈴木のりたけ「大ピンチ展!」",
+        "category": "鹿児島市イベント",
         "rank": "B",
-        "venue": "宝山ホール",
-        "startDate": "2026-12-20",
-        "endDate": "2026-12-20",
-        "daysUntil": 9,
+        "venue": "",
+        "startDate": "2026-12-03",
+        "endDate": "2027-01-11",
+        "daysUntil": -9,
         "colorId": "",
-        "sourceUrl": "https://www.houzanhall.com/event/17026/",
-        "sourceName": "houzan_hall",
-        "summary": "鹿児島県・子ども劇場55周年記念公演 前進座 創作歌舞伎 『戸隠紅葉噺』",
+        "sourceUrl": "https://www.kts-tv.co.jp/event/daipinchi-ten/#about",
+        "sourceName": "kagoshima_yokanavi",
+        "summary": "鈴木のりたけ「大ピンチ展!」",
         "priority": 264
       },
       {
-        "id": "f41b3e6cd3913658",
-        "title": "クリスマス コンサート",
-        "category": "商業施設催事",
-        "rank": "C",
-        "venue": "マルヤガーデンズ",
-        "startDate": "2026-12-10",
-        "endDate": "2026-12-10",
-        "daysUntil": -1,
-        "colorId": "",
-        "sourceUrl": "https://www.maruya-gardens.com/event/%e3%82%af%e3%83%aa%e3%82%b9%e3%83%9e%e3%82%b9-%e3%82%b3%e3%83%b3%e3%82%b5%e3%83%bc%e3%83%88/",
-        "sourceName": "maruya_gardens",
-        "summary": "クリスマス コンサート",
-        "priority": 261
-      },
-      {
-        "id": "30614f04ecf7a8d0",
-        "title": "weekend yoga マルヤ90",
-        "category": "商業施設催事",
-        "rank": "C",
-        "venue": "マルヤガーデンズ",
-        "startDate": "2026-12-12",
-        "endDate": "2026-12-12",
-        "daysUntil": 1,
-        "colorId": "",
-        "sourceUrl": "https://www.maruya-gardens.com/event/yogag7/",
-        "sourceName": "maruya_gardens",
-        "summary": "weekend yoga マルヤ90",
-        "priority": 261
-      },
-      {
-        "id": "a84a7a39bba0380c",
-        "title": "基本のすっとばしパン®",
-        "category": "商業施設催事",
-        "rank": "C",
-        "venue": "マルヤガーデンズ",
-        "startDate": "2026-12-12",
-        "endDate": "2026-12-12",
-        "daysUntil": 1,
-        "colorId": "",
-        "sourceUrl": "https://www.maruya-gardens.com/event/suttobashipan/",
-        "sourceName": "maruya_gardens",
-        "summary": "基本のすっとばしパン®",
-        "priority": 261
-      },
-      {
-        "id": "292d7dc2d679e062",
-        "title": "こどもステーションフェリーチェ ガーデンキッズセルク",
-        "category": "商業施設催事",
-        "rank": "C",
-        "venue": "マルヤガーデンズ",
-        "startDate": "2026-12-12",
-        "endDate": "2026-12-12",
-        "daysUntil": 1,
-        "colorId": "",
-        "sourceUrl": "https://www.maruya-gardens.com/event/ochihokai/",
-        "sourceName": "maruya_gardens",
-        "summary": "こどもステーションフェリーチェ ガーデンキッズセルク",
-        "priority": 261
-      },
-      {
-        "id": "804902c785ce560d",
-        "title": "和装で利き酒ワークショップ",
-        "category": "商業施設催事",
-        "rank": "C",
-        "venue": "マルヤガーデンズ",
-        "startDate": "2026-12-12",
-        "endDate": "2026-12-12",
-        "daysUntil": 1,
-        "colorId": "",
-        "sourceUrl": "https://www.maruya-gardens.com/event/kikizake/",
-        "sourceName": "maruya_gardens",
-        "summary": "和装で利き酒ワークショップ",
-        "priority": 261
-      },
-      {
-        "id": "e114eac8dd80bed8",
-        "title": "写真展「いのち豊かなかごしまの海」(来年2月28日まで)",
-        "category": "展示",
-        "rank": "C",
-        "venue": "かごしま水族館",
-        "startDate": "2026-12-12",
-        "endDate": "2027-02-28",
-        "daysUntil": 1,
-        "colorId": "",
-        "sourceUrl": "https://www.city.kagoshima.lg.jp/soumu/shichoshitu/kouhou/shise/koho/documents/0812.xlsx",
-        "sourceName": "kagoshima_city_excel",
-        "summary": "写真展「いのち豊かなかごしまの海」(来年2月28日まで)",
-        "priority": 261
-      },
-      {
-        "id": "14c270e73970325d",
-        "title": "【2026】第5回 曽木の滝イルミネーション",
-        "category": "観光",
-        "rank": "B",
-        "venue": "霧島・姶良エリア",
-        "startDate": "2026-12-01",
-        "endDate": "2027-01-31",
-        "daysUntil": -10,
-        "colorId": "",
-        "sourceUrl": "https://www.kagoshima-kankou.com/event/70522",
-        "sourceName": "kagoshima_kankou",
-        "summary": "【2026】第5回 曽木の滝イルミネーション",
-        "priority": 260
-      },
-      {
-        "id": "deeae1ddcc0b4370",
-        "title": "みなと大通り公園イルミネーション",
-        "category": "観光",
-        "rank": "B",
-        "venue": "中薩摩エリア",
-        "startDate": "2026-12-01",
-        "endDate": "2027-01-31",
-        "daysUntil": -10,
-        "colorId": "",
-        "sourceUrl": "https://www.kagoshima-kankou.com/event/51963",
-        "sourceName": "kagoshima_kankou",
-        "summary": "みなと大通り公園イルミネーション",
-        "priority": 260
-      },
-      {
-        "id": "78e484dd4606f768",
-        "title": "ショップニュース 2026/12/09〜2026/12/20 【期間限定SHOP】LA・PANADERIA DOTS/ブレッツェリア<洋菓子>",
+        "id": "a81b9597bae8b392",
+        "title": "ショップニュース 2026/12/11〜2026/12/20 【期間限定SHOP】扇隆庵 <和菓子>",
         "category": "商業施設催事",
         "rank": "C",
         "venue": "アミュプラザ鹿児島",
-        "startDate": "2026-12-09",
+        "startDate": "2026-12-11",
         "endDate": "2026-12-20",
-        "daysUntil": -2,
+        "daysUntil": -1,
         "colorId": "",
-        "sourceUrl": "https://amu.jrkagoshimacity.com/newsevent/detail/?cd=002376",
+        "sourceUrl": "https://amu.jrkagoshimacity.com/newsevent/detail/?cd=002273",
         "sourceName": "amu_plaza",
-        "summary": "ショップニュース 2026/12/09〜2026/12/20 【期間限定SHOP】LA・PANADERIA DOTS/ブレッツェリア<洋菓子>",
-        "priority": 257
+        "summary": "ショップニュース 2026/12/11〜2026/12/20 【期間限定SHOP】扇隆庵 <和菓子>",
+        "priority": 261
       },
       {
-        "id": "d7cbb35a78b56f61",
-        "title": "寿く季節の装い展",
-        "category": "展示",
+        "id": "2cb8e6ab8149aaa2",
+        "title": "miimriim Christmas popup shop",
+        "category": "商業施設催事",
         "rank": "C",
         "venue": "マルヤガーデンズ",
-        "startDate": "2026-12-09",
-        "endDate": "2026-12-13",
-        "daysUntil": -2,
+        "startDate": "2026-12-11",
+        "endDate": "2026-12-14",
+        "daysUntil": -1,
         "colorId": "",
-        "sourceUrl": "https://www.maruya-gardens.com/event/kotobuku/",
+        "sourceUrl": "https://www.maruya-gardens.com/event/miimriim/",
         "sourceName": "maruya_gardens",
-        "summary": "寿く季節の装い展",
-        "priority": 257
+        "summary": "miimriim Christmas popup shop",
+        "priority": 261
       },
       {
-        "id": "3da3d77940b41977",
-        "title": "近代文学館企画展「Let's go to the moutains!~作家×山~」(来年6月21日まで)",
-        "category": "展示",
+        "id": "87389f09ece909a0",
+        "title": "クリスマス薬膳料理教室",
+        "category": "商業施設催事",
         "rank": "C",
-        "venue": "かごしま近代文学館",
-        "startDate": "2026-12-09",
-        "endDate": "2027-06-21",
-        "daysUntil": -2,
+        "venue": "マルヤガーデンズ",
+        "startDate": "2026-12-11",
+        "endDate": "2026-12-11",
+        "daysUntil": -1,
+        "colorId": "",
+        "sourceUrl": "https://www.maruya-gardens.com/event/xmasyakuzen/",
+        "sourceName": "maruya_gardens",
+        "summary": "クリスマス薬膳料理教室",
+        "priority": 261
+      },
+      {
+        "id": "13a52ecff832a55c",
+        "title": "ランチタイムコンサート(25日も)",
+        "category": "公演",
+        "rank": "C",
+        "venue": "市民アートギャラリー",
+        "startDate": "2026-12-11",
+        "endDate": "2026-12-11",
+        "daysUntil": -1,
         "colorId": "",
         "sourceUrl": "https://www.city.kagoshima.lg.jp/soumu/shichoshitu/kouhou/shise/koho/documents/0812.xlsx",
         "sourceName": "kagoshima_city_excel",
-        "summary": "近代文学館企画展「Let's go to the moutains!~作家×山~」(来年6月21日まで)",
-        "priority": 257
+        "summary": "ランチタイムコンサート(25日も)",
+        "priority": 261
+      },
+      {
+        "id": "0815354dbfd0f9dc",
+        "title": "第77回鹿児島県高校美術展(19日まで)",
+        "category": "展示",
+        "rank": "C",
+        "venue": "1階展示室、地下展示室",
+        "startDate": "2026-12-11",
+        "endDate": "2026-12-19",
+        "daysUntil": -1,
+        "colorId": "",
+        "sourceUrl": "https://www.city.kagoshima.lg.jp/soumu/shichoshitu/kouhou/shise/koho/documents/0812.xlsx",
+        "sourceName": "kagoshima_city_excel",
+        "summary": "第77回鹿児島県高校美術展(19日まで)",
+        "priority": 261
+      },
+      {
+        "id": "e448576f4c42fcba",
+        "title": "ガーデンズ ウクレレ",
+        "category": "商業施設催事",
+        "rank": "C",
+        "venue": "マルヤガーデンズ",
+        "startDate": "2026-12-11",
+        "endDate": "2026-12-11",
+        "daysUntil": -1,
+        "colorId": "",
+        "sourceUrl": "https://www.maruya-gardens.com/event/gardens-ukulele/",
+        "sourceName": "maruya_gardens",
+        "summary": "ガーデンズ ウクレレ",
+        "priority": 261
+      },
+      {
+        "id": "133750bfcc4e8364",
+        "title": "新物ちりめん販売会",
+        "category": "商業施設催事",
+        "rank": "C",
+        "venue": "マルヤガーデンズ",
+        "startDate": "2026-12-11",
+        "endDate": "2026-12-11",
+        "daysUntil": -1,
+        "colorId": "",
+        "sourceUrl": "https://www.maruya-gardens.com/event/chirimen/",
+        "sourceName": "maruya_gardens",
+        "summary": "新物ちりめん販売会",
+        "priority": 261
       },
       {
         "id": "bba467a09b5a85f8",
@@ -3655,12 +3412,12 @@
         "venue": "城山ホテル鹿児島 ショー会場:エメラルド(4階) ※食事会場は、ホテル内別会場になります",
         "startDate": "2026-12-13",
         "endDate": "2026-12-13",
-        "daysUntil": 2,
+        "daysUntil": 1,
         "colorId": "",
         "sourceUrl": "https://www.shiroyama-g.co.jp/event/detail_1313.html",
         "sourceName": "shiroyama_hotel",
         "summary": "水谷千重子 Dinner & Concert 2026 Winter",
-        "priority": 257
+        "priority": 261
       },
       {
         "id": "3f9c237213bed584",
@@ -3670,27 +3427,12 @@
         "venue": "マルヤガーデンズ",
         "startDate": "2026-12-13",
         "endDate": "2026-12-13",
-        "daysUntil": 2,
+        "daysUntil": 1,
         "colorId": "",
         "sourceUrl": "https://www.maruya-gardens.com/event/kokoka_fuyunohanazikan/",
         "sourceName": "maruya_gardens",
         "summary": "心花kokoka 冬の花時間",
-        "priority": 257
-      },
-      {
-        "id": "df9476b77a28b629",
-        "title": "アクアブーケ",
-        "category": "商業施設催事",
-        "rank": "C",
-        "venue": "マルヤガーデンズ",
-        "startDate": "2026-12-08",
-        "endDate": "2026-12-13",
-        "daysUntil": -3,
-        "colorId": "",
-        "sourceUrl": "https://www.maruya-gardens.com/event/2612aquabouquet/",
-        "sourceName": "maruya_gardens",
-        "summary": "アクアブーケ",
-        "priority": 253
+        "priority": 261
       },
       {
         "id": "8b4413788ae587dc",
@@ -3700,27 +3442,87 @@
         "venue": "マルヤガーデンズ",
         "startDate": "2026-12-14",
         "endDate": "2026-01-04",
-        "daysUntil": 3,
+        "daysUntil": 2,
         "colorId": "",
         "sourceUrl": "https://www.maruya-gardens.com/event/%e5%9f%8e%e9%9b%85%e5%85%b8-%e5%b9%b2%e6%94%af%e3%81%a8%e3%81%86%e3%81%a4%e3%82%8f%e5%b1%95/",
         "sourceName": "maruya_gardens",
         "summary": "城雅典 -干支とうつわ展- クラスカ ギャラリー&ショップ ドー",
-        "priority": 253
+        "priority": 257
       },
       {
-        "id": "5d8d54ba95e3b487",
-        "title": "ショップニュース 2026/12/07〜2026/12/23 【期間限定ショップ】TSUTSUMU<洋菓子>",
+        "id": "14c270e73970325d",
+        "title": "【2026】第5回 曽木の滝イルミネーション",
+        "category": "観光",
+        "rank": "B",
+        "venue": "霧島・姶良エリア",
+        "startDate": "2026-12-01",
+        "endDate": "2027-01-31",
+        "daysUntil": -11,
+        "colorId": "",
+        "sourceUrl": "https://www.kagoshima-kankou.com/event/70522",
+        "sourceName": "kagoshima_kankou",
+        "summary": "【2026】第5回 曽木の滝イルミネーション",
+        "priority": 256
+      },
+      {
+        "id": "deeae1ddcc0b4370",
+        "title": "みなと大通り公園イルミネーション",
+        "category": "観光",
+        "rank": "B",
+        "venue": "中薩摩エリア",
+        "startDate": "2026-12-01",
+        "endDate": "2027-01-31",
+        "daysUntil": -11,
+        "colorId": "",
+        "sourceUrl": "https://www.kagoshima-kankou.com/event/51963",
+        "sourceName": "kagoshima_kankou",
+        "summary": "みなと大通り公園イルミネーション",
+        "priority": 256
+      },
+      {
+        "id": "78e484dd4606f768",
+        "title": "ショップニュース 2026/12/09〜2026/12/20 【期間限定SHOP】LA・PANADERIA DOTS/ブレッツェリア<洋菓子>",
         "category": "商業施設催事",
         "rank": "C",
         "venue": "アミュプラザ鹿児島",
-        "startDate": "2026-12-07",
-        "endDate": "2026-12-23",
-        "daysUntil": -4,
+        "startDate": "2026-12-09",
+        "endDate": "2026-12-20",
+        "daysUntil": -3,
         "colorId": "",
-        "sourceUrl": "https://amu.jrkagoshimacity.com/newsevent/detail/?cd=002437",
+        "sourceUrl": "https://amu.jrkagoshimacity.com/newsevent/detail/?cd=002376",
         "sourceName": "amu_plaza",
-        "summary": "ショップニュース 2026/12/07〜2026/12/23 【期間限定ショップ】TSUTSUMU<洋菓子>",
-        "priority": 249
+        "summary": "ショップニュース 2026/12/09〜2026/12/20 【期間限定SHOP】LA・PANADERIA DOTS/ブレッツェリア<洋菓子>",
+        "priority": 253
+      },
+      {
+        "id": "d7cbb35a78b56f61",
+        "title": "寿く季節の装い展",
+        "category": "展示",
+        "rank": "C",
+        "venue": "マルヤガーデンズ",
+        "startDate": "2026-12-09",
+        "endDate": "2026-12-13",
+        "daysUntil": -3,
+        "colorId": "",
+        "sourceUrl": "https://www.maruya-gardens.com/event/kotobuku/",
+        "sourceName": "maruya_gardens",
+        "summary": "寿く季節の装い展",
+        "priority": 253
+      },
+      {
+        "id": "3da3d77940b41977",
+        "title": "近代文学館企画展「Let's go to the moutains!~作家×山~」(来年6月21日まで)",
+        "category": "展示",
+        "rank": "C",
+        "venue": "かごしま近代文学館",
+        "startDate": "2026-12-09",
+        "endDate": "2027-06-21",
+        "daysUntil": -3,
+        "colorId": "",
+        "sourceUrl": "https://www.city.kagoshima.lg.jp/soumu/shichoshitu/kouhou/shise/koho/documents/0812.xlsx",
+        "sourceName": "kagoshima_city_excel",
+        "summary": "近代文学館企画展「Let's go to the moutains!~作家×山~」(来年6月21日まで)",
+        "priority": 253
       },
       {
         "id": "3c85ac3d0173e890",
@@ -3730,12 +3532,12 @@
         "venue": "アミュプラザ鹿児島",
         "startDate": "2026-12-15",
         "endDate": "2026-12-23",
-        "daysUntil": 4,
+        "daysUntil": 3,
         "colorId": "",
         "sourceUrl": "https://amu.jrkagoshimacity.com/newsevent/detail/?cd=002294",
         "sourceName": "amu_plaza",
         "summary": "ショップニュース 2026/12/15〜2026/12/23 【期間限定SHOP】miimriim popupshop<雑貨>",
-        "priority": 249
+        "priority": 253
       },
       {
         "id": "1ace8d3613bed39d",
@@ -3745,11 +3547,26 @@
         "venue": "かごしま環境未来館",
         "startDate": "2026-12-15",
         "endDate": "2027-01-11",
-        "daysUntil": 4,
+        "daysUntil": 3,
         "colorId": "",
         "sourceUrl": "https://www.city.kagoshima.lg.jp/soumu/shichoshitu/kouhou/shise/koho/documents/0812.xlsx",
         "sourceName": "kagoshima_city_excel",
         "summary": "ゼロカーボンシティかごしま企画展「むかしも!いまも!これからも!!あそんで学ぶゼロカーボン」(来年1月11日まで)",
+        "priority": 253
+      },
+      {
+        "id": "df9476b77a28b629",
+        "title": "アクアブーケ",
+        "category": "商業施設催事",
+        "rank": "C",
+        "venue": "マルヤガーデンズ",
+        "startDate": "2026-12-08",
+        "endDate": "2026-12-13",
+        "daysUntil": -4,
+        "colorId": "",
+        "sourceUrl": "https://www.maruya-gardens.com/event/2612aquabouquet/",
+        "sourceName": "maruya_gardens",
+        "summary": "アクアブーケ",
         "priority": 249
       },
       {
@@ -3760,102 +3577,27 @@
         "venue": "マルヤガーデンズ",
         "startDate": "2026-12-16",
         "endDate": "2026-12-16",
-        "daysUntil": 5,
+        "daysUntil": 4,
         "colorId": "",
         "sourceUrl": "https://www.maruya-gardens.com/event/%e3%80%90%e3%81%be%e3%82%8b%e3%82%84%e3%81%ae%e5%8f%b0%e6%89%80%e3%80%91%e3%81%8b%e3%82%89%e3%81%a0%e3%81%ab%e3%82%84%e3%81%95%e3%81%97%e3%81%84%e9%ba%b4%e3%81%a7%e3%81%84%e3%82%8d%e3%81%84%e3%82%8d-2/",
         "sourceName": "maruya_gardens",
         "summary": "【まるやの台所】からだにやさしい麴でいろいろ 〜作る、楽しむ、味わう~",
-        "priority": 245
+        "priority": 249
       },
       {
-        "id": "56b6ed107f307420",
-        "title": "【vol.63】山元梨香 絵画展 zenzaiマージナルギャラリー",
-        "category": "展示",
-        "rank": "C",
-        "venue": "マルヤガーデンズ",
-        "startDate": "2026-12-05",
-        "endDate": "2026-12-27",
-        "daysUntil": -6,
-        "colorId": "",
-        "sourceUrl": "https://www.maruya-gardens.com/event/yamamotorika/",
-        "sourceName": "maruya_gardens",
-        "summary": "【vol.63】山元梨香 絵画展 zenzaiマージナルギャラリー",
-        "priority": 241
-      },
-      {
-        "id": "89f5faff56e5a94e",
-        "title": "ROSE BUD 2026 HOLIDAY COLLECTION ローズバッド",
-        "category": "商業施設催事",
-        "rank": "C",
-        "venue": "マルヤガーデンズ",
-        "startDate": "2026-12-05",
-        "endDate": "2026-12-26",
-        "daysUntil": -6,
-        "colorId": "",
-        "sourceUrl": "https://www.maruya-gardens.com/event/rose-bud-2026-holiday-collection/",
-        "sourceName": "maruya_gardens",
-        "summary": "ROSE BUD 2026 HOLIDAY COLLECTION ローズバッド",
-        "priority": 241
-      },
-      {
-        "id": "ec588ee97a5f2afe",
-        "title": "動物たちの裏の顔写真展...飼育員は見た(来年1月31日まで)",
-        "category": "展示",
-        "rank": "C",
-        "venue": "平川動物公園",
-        "startDate": "2026-12-05",
-        "endDate": "2027-01-31",
-        "daysUntil": -6,
-        "colorId": "",
-        "sourceUrl": "https://www.city.kagoshima.lg.jp/soumu/shichoshitu/kouhou/shise/koho/documents/0812.xlsx",
-        "sourceName": "kagoshima_city_excel",
-        "summary": "動物たちの裏の顔写真展...飼育員は見た(来年1月31日まで)",
-        "priority": 241
-      },
-      {
-        "id": "0d07978d5608c262",
-        "title": "鹿児島クリスマスマーケット2026",
+        "id": "5d8d54ba95e3b487",
+        "title": "ショップニュース 2026/12/07〜2026/12/23 【期間限定ショップ】TSUTSUMU<洋菓子>",
         "category": "商業施設催事",
         "rank": "C",
         "venue": "アミュプラザ鹿児島",
-        "startDate": "2026-12-04",
-        "endDate": "2026-12-25",
-        "daysUntil": -7,
+        "startDate": "2026-12-07",
+        "endDate": "2026-12-23",
+        "daysUntil": -5,
         "colorId": "",
-        "sourceUrl": "https://amu.jrkagoshimacity.com/newsevent/detail/?cd=002426",
+        "sourceUrl": "https://amu.jrkagoshimacity.com/newsevent/detail/?cd=002437",
         "sourceName": "amu_plaza",
-        "summary": "鹿児島クリスマスマーケット2026",
-        "priority": 237
-      },
-      {
-        "id": "3f65b3be98e6378c",
-        "title": "TOM FORD EYEWEAR SPECIAL TRUNK SHOW ディーアイ カゴシマ",
-        "category": "商業施設催事",
-        "rank": "C",
-        "venue": "マルヤガーデンズ",
-        "startDate": "2026-12-04",
-        "endDate": "2026-12-27",
-        "daysUntil": -7,
-        "colorId": "",
-        "sourceUrl": "https://www.maruya-gardens.com/event/tom-ford-eyewear-special-trunk-show/",
-        "sourceName": "maruya_gardens",
-        "summary": "TOM FORD EYEWEAR SPECIAL TRUNK SHOW ディーアイ カゴシマ",
-        "priority": 237
-      },
-      {
-        "id": "adb61c82ba825dfc",
-        "title": "HEADS POP UP STORE in NAINARA ナイナラ",
-        "category": "商業施設催事",
-        "rank": "C",
-        "venue": "マルヤガーデンズ",
-        "startDate": "2026-12-04",
-        "endDate": "2026-12-13",
-        "daysUntil": -7,
-        "colorId": "",
-        "sourceUrl": "https://www.maruya-gardens.com/event/heads-pop-up-store-in-nainara/",
-        "sourceName": "maruya_gardens",
-        "summary": "HEADS POP UP STORE in NAINARA ナイナラ",
-        "priority": 237
+        "summary": "ショップニュース 2026/12/07〜2026/12/23 【期間限定ショップ】TSUTSUMU<洋菓子>",
+        "priority": 245
       },
       {
         "id": "091e05e98c349cb3",
@@ -3865,12 +3607,12 @@
         "venue": "マルヤガーデンズ",
         "startDate": "2026-12-18",
         "endDate": "2026-12-20",
-        "daysUntil": 7,
+        "daysUntil": 6,
         "colorId": "",
         "sourceUrl": "https://www.maruya-gardens.com/event/noshxkakolattexjoze-christmas-pop-up/",
         "sourceName": "maruya_gardens",
         "summary": "nosh×kakolatte×joze Christmas POP UP",
-        "priority": 237
+        "priority": 241
       },
       {
         "id": "d51334ac15873eb3",
@@ -3880,12 +3622,12 @@
         "venue": "マルヤガーデンズ",
         "startDate": "2026-12-18",
         "endDate": "2026-12-18",
-        "daysUntil": 7,
+        "daysUntil": 6,
         "colorId": "",
         "sourceUrl": "https://www.maruya-gardens.com/event/enburio/",
         "sourceName": "maruya_gardens",
         "summary": "ひと口1円 円ブリオかごしま基金箱回収",
-        "priority": 237
+        "priority": 241
       },
       {
         "id": "e135a6ab5da7bb51",
@@ -3895,12 +3637,57 @@
         "venue": "宝山ホール",
         "startDate": "2026-12-27",
         "endDate": "2026-12-27",
-        "daysUntil": 16,
+        "daysUntil": 15,
         "colorId": "",
         "sourceUrl": "https://www.houzanhall.com/event/16834/",
         "sourceName": "houzan_hall",
         "summary": "第60回 鹿児島県小学校合奏祭",
-        "priority": 236
+        "priority": 240
+      },
+      {
+        "id": "56b6ed107f307420",
+        "title": "【vol.63】山元梨香 絵画展 zenzaiマージナルギャラリー",
+        "category": "展示",
+        "rank": "C",
+        "venue": "マルヤガーデンズ",
+        "startDate": "2026-12-05",
+        "endDate": "2026-12-27",
+        "daysUntil": -7,
+        "colorId": "",
+        "sourceUrl": "https://www.maruya-gardens.com/event/yamamotorika/",
+        "sourceName": "maruya_gardens",
+        "summary": "【vol.63】山元梨香 絵画展 zenzaiマージナルギャラリー",
+        "priority": 237
+      },
+      {
+        "id": "89f5faff56e5a94e",
+        "title": "ROSE BUD 2026 HOLIDAY COLLECTION ローズバッド",
+        "category": "商業施設催事",
+        "rank": "C",
+        "venue": "マルヤガーデンズ",
+        "startDate": "2026-12-05",
+        "endDate": "2026-12-26",
+        "daysUntil": -7,
+        "colorId": "",
+        "sourceUrl": "https://www.maruya-gardens.com/event/rose-bud-2026-holiday-collection/",
+        "sourceName": "maruya_gardens",
+        "summary": "ROSE BUD 2026 HOLIDAY COLLECTION ローズバッド",
+        "priority": 237
+      },
+      {
+        "id": "ec588ee97a5f2afe",
+        "title": "動物たちの裏の顔写真展...飼育員は見た(来年1月31日まで)",
+        "category": "展示",
+        "rank": "C",
+        "venue": "平川動物公園",
+        "startDate": "2026-12-05",
+        "endDate": "2027-01-31",
+        "daysUntil": -7,
+        "colorId": "",
+        "sourceUrl": "https://www.city.kagoshima.lg.jp/soumu/shichoshitu/kouhou/shise/koho/documents/0812.xlsx",
+        "sourceName": "kagoshima_city_excel",
+        "summary": "動物たちの裏の顔写真展...飼育員は見た(来年1月31日まで)",
+        "priority": 237
       },
       {
         "id": "6ff35f05bee6e80c",
@@ -3910,12 +3697,12 @@
         "venue": "マルヤガーデンズ",
         "startDate": "2026-12-19",
         "endDate": "2026-12-28",
-        "daysUntil": 8,
+        "daysUntil": 7,
         "colorId": "",
         "sourceUrl": "https://www.maruya-gardens.com/event/pahogalleryvol-1/",
         "sourceName": "maruya_gardens",
         "summary": "PAHO GALLERY ニューヨークフェア Vol.1",
-        "priority": 233
+        "priority": 237
       },
       {
         "id": "385d2e474a3d37e8",
@@ -3925,12 +3712,12 @@
         "venue": "マルヤガーデンズ",
         "startDate": "2026-12-19",
         "endDate": "2026-12-19",
-        "daysUntil": 8,
+        "daysUntil": 7,
         "colorId": "",
         "sourceUrl": "https://www.maruya-gardens.com/event/lemonjamco/",
         "sourceName": "maruya_gardens",
         "summary": "レモンジャム子 POP UP STORE",
-        "priority": 233
+        "priority": 237
       },
       {
         "id": "d089b83686acc825",
@@ -3940,12 +3727,12 @@
         "venue": "マルヤガーデンズ",
         "startDate": "2026-12-19",
         "endDate": "2026-12-19",
-        "daysUntil": 8,
+        "daysUntil": 7,
         "colorId": "",
         "sourceUrl": "https://www.maruya-gardens.com/event/lovechrome%ef%bc%88%e3%83%a9%e3%83%96%e3%82%af%e3%83%ad%e3%83%a0%ef%bc%89%e4%bd%93%e9%a8%93%e4%bc%9a/",
         "sourceName": "maruya_gardens",
         "summary": "LOVECHROME(ラブクロム)体験会 コスメキッチン",
-        "priority": 233
+        "priority": 237
       },
       {
         "id": "6c2d5045308a2839",
@@ -3955,12 +3742,12 @@
         "venue": "マルヤガーデンズ",
         "startDate": "2026-12-19",
         "endDate": "2026-12-19",
-        "daysUntil": 8,
+        "daysUntil": 7,
         "colorId": "",
         "sourceUrl": "https://www.maruya-gardens.com/event/wonder-christmas-garden/",
         "sourceName": "maruya_gardens",
         "summary": "【クリスマスイベント】Wonder Christmas Garden",
-        "priority": 233
+        "priority": 237
       },
       {
         "id": "ac63ac9b3fd6f763",
@@ -3970,12 +3757,12 @@
         "venue": "常設展示室 ほか",
         "startDate": "2026-12-19",
         "endDate": "2026-12-19",
-        "daysUntil": 8,
+        "daysUntil": 7,
         "colorId": "",
         "sourceUrl": "https://www.city.kagoshima.lg.jp/soumu/shichoshitu/kouhou/shise/koho/documents/0812.xlsx",
         "sourceName": "kagoshima_city_excel",
         "summary": "ふるさと考古歴史館 クリスマスお楽しみ会",
-        "priority": 233
+        "priority": 237
       },
       {
         "id": "a18695adabae5008",
@@ -3985,27 +3772,57 @@
         "venue": "かごしま環境未来館",
         "startDate": "2026-12-19",
         "endDate": "2026-12-19",
-        "daysUntil": 8,
+        "daysUntil": 7,
         "colorId": "",
         "sourceUrl": "https://www.city.kagoshima.lg.jp/soumu/shichoshitu/kouhou/shise/koho/documents/0812.xlsx",
         "sourceName": "kagoshima_city_excel",
         "summary": "おでかけランチタイムコンサートinかごしま環境未来館",
+        "priority": 237
+      },
+      {
+        "id": "0d07978d5608c262",
+        "title": "鹿児島クリスマスマーケット2026",
+        "category": "商業施設催事",
+        "rank": "C",
+        "venue": "アミュプラザ鹿児島",
+        "startDate": "2026-12-04",
+        "endDate": "2026-12-25",
+        "daysUntil": -8,
+        "colorId": "",
+        "sourceUrl": "https://amu.jrkagoshimacity.com/newsevent/detail/?cd=002426",
+        "sourceName": "amu_plaza",
+        "summary": "鹿児島クリスマスマーケット2026",
         "priority": 233
       },
       {
-        "id": "3bf1b54541544730",
-        "title": "培養肉巡回展(来年1月18日まで) ※12月14日~21日を除く",
-        "category": "展示",
+        "id": "3f65b3be98e6378c",
+        "title": "TOM FORD EYEWEAR SPECIAL TRUNK SHOW ディーアイ カゴシマ",
+        "category": "商業施設催事",
         "rank": "C",
-        "venue": "4階展示場",
-        "startDate": "2026-12-02",
-        "endDate": "2027-01-18",
-        "daysUntil": -9,
+        "venue": "マルヤガーデンズ",
+        "startDate": "2026-12-04",
+        "endDate": "2026-12-27",
+        "daysUntil": -8,
         "colorId": "",
-        "sourceUrl": "https://www.city.kagoshima.lg.jp/soumu/shichoshitu/kouhou/shise/koho/documents/0812.xlsx",
-        "sourceName": "kagoshima_city_excel",
-        "summary": "培養肉巡回展(来年1月18日まで) ※12月14日~21日を除く",
-        "priority": 229
+        "sourceUrl": "https://www.maruya-gardens.com/event/tom-ford-eyewear-special-trunk-show/",
+        "sourceName": "maruya_gardens",
+        "summary": "TOM FORD EYEWEAR SPECIAL TRUNK SHOW ディーアイ カゴシマ",
+        "priority": 233
+      },
+      {
+        "id": "adb61c82ba825dfc",
+        "title": "HEADS POP UP STORE in NAINARA ナイナラ",
+        "category": "商業施設催事",
+        "rank": "C",
+        "venue": "マルヤガーデンズ",
+        "startDate": "2026-12-04",
+        "endDate": "2026-12-13",
+        "daysUntil": -8,
+        "colorId": "",
+        "sourceUrl": "https://www.maruya-gardens.com/event/heads-pop-up-store-in-nainara/",
+        "sourceName": "maruya_gardens",
+        "summary": "HEADS POP UP STORE in NAINARA ナイナラ",
+        "priority": 233
       },
       {
         "id": "778e2b87a375a1eb",
@@ -4015,12 +3832,12 @@
         "venue": "城山ホテル鹿児島 クリスタルガーデン[2F]",
         "startDate": "2026-12-20",
         "endDate": "2026-12-20",
-        "daysUntil": 9,
+        "daysUntil": 8,
         "colorId": "",
         "sourceUrl": "https://www.shiroyama-g.co.jp/event/detail_1424.html",
         "sourceName": "shiroyama_hotel",
         "summary": "DISCO CAFÉ Cat's REVIVAL 2026",
-        "priority": 229
+        "priority": 233
       },
       {
         "id": "25da733b38fa892a",
@@ -4030,12 +3847,12 @@
         "venue": "マルヤガーデンズ",
         "startDate": "2026-12-20",
         "endDate": "2026-12-20",
-        "daysUntil": 9,
+        "daysUntil": 8,
         "colorId": "",
         "sourceUrl": "https://www.maruya-gardens.com/event/glutenfree/",
         "sourceName": "maruya_gardens",
         "summary": "【まるやの台所】オーガニックで簡単、ヘルシーな料理を!(初心者向け)",
-        "priority": 229
+        "priority": 233
       },
       {
         "id": "4f4bfc724039342b",
@@ -4045,102 +3862,12 @@
         "venue": "常設展示室",
         "startDate": "2026-12-20",
         "endDate": "2026-12-20",
-        "daysUntil": 9,
+        "daysUntil": 8,
         "colorId": "",
         "sourceUrl": "https://www.city.kagoshima.lg.jp/soumu/shichoshitu/kouhou/shise/koho/documents/0812.xlsx",
         "sourceName": "kagoshima_city_excel",
         "summary": "冬の所蔵品展ギャラリートーク",
-        "priority": 229
-      },
-      {
-        "id": "9b8516635c6a66aa",
-        "title": "ショップニュース 2026/12/01〜2026/12/13 【期間限定SHOP】sun_ichi <雑貨>",
-        "category": "商業施設催事",
-        "rank": "C",
-        "venue": "アミュプラザ鹿児島",
-        "startDate": "2026-12-01",
-        "endDate": "2026-12-13",
-        "daysUntil": -10,
-        "colorId": "",
-        "sourceUrl": "https://amu.jrkagoshimacity.com/newsevent/detail/?cd=002271",
-        "sourceName": "amu_plaza",
-        "summary": "ショップニュース 2026/12/01〜2026/12/13 【期間限定SHOP】sun_ichi <雑貨>",
-        "priority": 225
-      },
-      {
-        "id": "10dfc3fbcd2581f8",
-        "title": "特別企画展「剥かれた石~市内出土の石の器物」(12月20日まで)",
-        "category": "展示",
-        "rank": "C",
-        "venue": "企画展示室",
-        "startDate": "2026-12-01",
-        "endDate": "2026-12-20",
-        "daysUntil": -10,
-        "colorId": "",
-        "sourceUrl": "https://www.city.kagoshima.lg.jp/soumu/shichoshitu/kouhou/shise/koho/documents/0812.xlsx",
-        "sourceName": "kagoshima_city_excel",
-        "summary": "特別企画展「剥かれた石~市内出土の石の器物」(12月20日まで)",
-        "priority": 225
-      },
-      {
-        "id": "41c222e358d27edb",
-        "title": "小企画展 谷口午二展 春風駘蕩-絵と人のあいだ-(来年1月17日まで)",
-        "category": "展示",
-        "rank": "C",
-        "venue": "企画展示室",
-        "startDate": "2026-12-01",
-        "endDate": "2027-01-17",
-        "daysUntil": -10,
-        "colorId": "",
-        "sourceUrl": "https://www.city.kagoshima.lg.jp/soumu/shichoshitu/kouhou/shise/koho/documents/0812.xlsx",
-        "sourceName": "kagoshima_city_excel",
-        "summary": "小企画展 谷口午二展 春風駘蕩-絵と人のあいだ-(来年1月17日まで)",
-        "priority": 225
-      },
-      {
-        "id": "7419ddbc344c3649",
-        "title": "冬の所蔵品展 特集:谷口午二をめぐる鹿児島の作家たち(来年2月14日まで)",
-        "category": "展示",
-        "rank": "C",
-        "venue": "常設展示室",
-        "startDate": "2026-12-01",
-        "endDate": "2027-02-14",
-        "daysUntil": -10,
-        "colorId": "",
-        "sourceUrl": "https://www.city.kagoshima.lg.jp/soumu/shichoshitu/kouhou/shise/koho/documents/0812.xlsx",
-        "sourceName": "kagoshima_city_excel",
-        "summary": "冬の所蔵品展 特集:谷口午二をめぐる鹿児島の作家たち(来年2月14日まで)",
-        "priority": 225
-      },
-      {
-        "id": "6e13a0410fca7516",
-        "title": "新作アイテム ルートートギャラリー",
-        "category": "展示",
-        "rank": "C",
-        "venue": "マルヤガーデンズ",
-        "startDate": "2026-12-01",
-        "endDate": "2026-12-31",
-        "daysUntil": -10,
-        "colorId": "",
-        "sourceUrl": "https://www.maruya-gardens.com/event/%e6%96%b0%e4%bd%9c%e3%82%a2%e3%82%a4%e3%83%86%e3%83%a0/",
-        "sourceName": "maruya_gardens",
-        "summary": "新作アイテム ルートートギャラリー",
-        "priority": 225
-      },
-      {
-        "id": "c7d1df71e3e2a222",
-        "title": "その保険書類、必要なもの不要なもの仕分けします ほけんの110番",
-        "category": "商業施設催事",
-        "rank": "C",
-        "venue": "マルヤガーデンズ",
-        "startDate": "2026-12-01",
-        "endDate": "2026-12-27",
-        "daysUntil": -10,
-        "colorId": "",
-        "sourceUrl": "https://www.maruya-gardens.com/event/%e3%81%9d%e3%81%ae%e4%bf%9d%e9%99%ba%e6%9b%b8%e9%a1%9e%e3%80%81%e5%bf%85%e8%a6%81%e3%81%aa%e3%82%82%e3%81%ae%e4%b8%8d%e8%a6%81%e3%81%aa%e3%82%82%e3%81%ae%e4%bb%95%e5%88%86%e3%81%91%e3%81%97%e3%81%be/",
-        "sourceName": "maruya_gardens",
-        "summary": "その保険書類、必要なもの不要なもの仕分けします ほけんの110番",
-        "priority": 225
+        "priority": 233
       },
       {
         "id": "4b9c3a7c6c591ba6",
@@ -4150,12 +3877,12 @@
         "venue": "城山ホテル鹿児島",
         "startDate": "2026-12-21",
         "endDate": "2026-12-21",
-        "daysUntil": 10,
+        "daysUntil": 9,
         "colorId": "",
         "sourceUrl": "https://www.shiroyama-g.co.jp/event/detail_845.html",
         "sourceName": "shiroyama_hotel",
         "summary": "SHIROYAMAロビーコンサート",
-        "priority": 225
+        "priority": 229
       },
       {
         "id": "d62107438d4ccc88",
@@ -4165,12 +3892,12 @@
         "venue": "マルヤガーデンズ",
         "startDate": "2026-12-21",
         "endDate": "2026-12-21",
-        "daysUntil": 10,
+        "daysUntil": 9,
         "colorId": "",
         "sourceUrl": "https://www.maruya-gardens.com/event/%e3%80%90%e3%81%be%e3%82%8b%e3%82%84%e3%81%ae%e5%8f%b0%e6%89%80%e3%80%91%e5%ad%a3%e7%af%80%e3%82%92%e6%84%9f%e3%81%98%e3%82%8b%e3%81%8a%e6%96%99%e7%90%86%e6%95%99%e5%ae%a4/",
         "sourceName": "maruya_gardens",
         "summary": "【まるやの台所】季節を感じるお料理教室",
-        "priority": 225
+        "priority": 229
       },
       {
         "id": "702073b933d5ef88",
@@ -4180,11 +3907,26 @@
         "venue": "マルヤガーデンズ",
         "startDate": "2026-12-21",
         "endDate": "2026-12-21",
-        "daysUntil": 10,
+        "daysUntil": 9,
         "colorId": "",
         "sourceUrl": "https://www.maruya-gardens.com/event/kisetunonouryuzin/",
         "sourceName": "maruya_gardens",
         "summary": "能を謡う_龍神編",
+        "priority": 229
+      },
+      {
+        "id": "3bf1b54541544730",
+        "title": "培養肉巡回展(来年1月18日まで) ※12月14日~21日を除く",
+        "category": "展示",
+        "rank": "C",
+        "venue": "4階展示場",
+        "startDate": "2026-12-02",
+        "endDate": "2027-01-18",
+        "daysUntil": -10,
+        "colorId": "",
+        "sourceUrl": "https://www.city.kagoshima.lg.jp/soumu/shichoshitu/kouhou/shise/koho/documents/0812.xlsx",
+        "sourceName": "kagoshima_city_excel",
+        "summary": "培養肉巡回展(来年1月18日まで) ※12月14日~21日を除く",
         "priority": 225
       },
       {
@@ -4195,12 +3937,12 @@
         "venue": "マルヤガーデンズ",
         "startDate": "2026-12-22",
         "endDate": "2026-12-22",
-        "daysUntil": 11,
+        "daysUntil": 10,
         "colorId": "",
         "sourceUrl": "https://www.maruya-gardens.com/event/niwatukino/",
         "sourceName": "maruya_gardens",
         "summary": "【まるやの台所】お家でも再現できてシンプルなのに本格派!一生使える発酵料理教室",
-        "priority": 221
+        "priority": 225
       },
       {
         "id": "4b37bbaa19822f5d",
@@ -4210,12 +3952,12 @@
         "venue": "地下展示室",
         "startDate": "2026-12-22",
         "endDate": "2026-12-27",
-        "daysUntil": 11,
+        "daysUntil": 10,
         "colorId": "",
         "sourceUrl": "https://www.city.kagoshima.lg.jp/soumu/shichoshitu/kouhou/shise/koho/documents/0812.xlsx",
         "sourceName": "kagoshima_city_excel",
         "summary": "アトリエポポロ展覧会(27日まで)",
-        "priority": 221
+        "priority": 225
       },
       {
         "id": "8281b812f9958bf8",
@@ -4225,27 +3967,102 @@
         "venue": "地下展示室",
         "startDate": "2026-12-22",
         "endDate": "2026-12-27",
-        "daysUntil": 11,
+        "daysUntil": 10,
         "colorId": "",
         "sourceUrl": "https://www.city.kagoshima.lg.jp/soumu/shichoshitu/kouhou/shise/koho/documents/0812.xlsx",
         "sourceName": "kagoshima_city_excel",
         "summary": "500展(27日まで)",
+        "priority": 225
+      },
+      {
+        "id": "9b8516635c6a66aa",
+        "title": "ショップニュース 2026/12/01〜2026/12/13 【期間限定SHOP】sun_ichi <雑貨>",
+        "category": "商業施設催事",
+        "rank": "C",
+        "venue": "アミュプラザ鹿児島",
+        "startDate": "2026-12-01",
+        "endDate": "2026-12-13",
+        "daysUntil": -11,
+        "colorId": "",
+        "sourceUrl": "https://amu.jrkagoshimacity.com/newsevent/detail/?cd=002271",
+        "sourceName": "amu_plaza",
+        "summary": "ショップニュース 2026/12/01〜2026/12/13 【期間限定SHOP】sun_ichi <雑貨>",
         "priority": 221
       },
       {
-        "id": "da7ee91fcfa7cfbf",
-        "title": "【2026】たるみず千本イチョウ祭り",
-        "category": "観光",
-        "rank": "B",
-        "venue": "大隅エリア",
-        "startDate": "2026-11-21",
-        "endDate": "2026-12-13",
-        "daysUntil": -20,
+        "id": "10dfc3fbcd2581f8",
+        "title": "特別企画展「剥かれた石~市内出土の石の器物」(12月20日まで)",
+        "category": "展示",
+        "rank": "C",
+        "venue": "企画展示室",
+        "startDate": "2026-12-01",
+        "endDate": "2026-12-20",
+        "daysUntil": -11,
         "colorId": "",
-        "sourceUrl": "https://www.kagoshima-kankou.com/event/70474",
-        "sourceName": "kagoshima_kankou",
-        "summary": "【2026】たるみず千本イチョウ祭り",
-        "priority": 220
+        "sourceUrl": "https://www.city.kagoshima.lg.jp/soumu/shichoshitu/kouhou/shise/koho/documents/0812.xlsx",
+        "sourceName": "kagoshima_city_excel",
+        "summary": "特別企画展「剥かれた石~市内出土の石の器物」(12月20日まで)",
+        "priority": 221
+      },
+      {
+        "id": "41c222e358d27edb",
+        "title": "小企画展 谷口午二展 春風駘蕩-絵と人のあいだ-(来年1月17日まで)",
+        "category": "展示",
+        "rank": "C",
+        "venue": "企画展示室",
+        "startDate": "2026-12-01",
+        "endDate": "2027-01-17",
+        "daysUntil": -11,
+        "colorId": "",
+        "sourceUrl": "https://www.city.kagoshima.lg.jp/soumu/shichoshitu/kouhou/shise/koho/documents/0812.xlsx",
+        "sourceName": "kagoshima_city_excel",
+        "summary": "小企画展 谷口午二展 春風駘蕩-絵と人のあいだ-(来年1月17日まで)",
+        "priority": 221
+      },
+      {
+        "id": "7419ddbc344c3649",
+        "title": "冬の所蔵品展 特集:谷口午二をめぐる鹿児島の作家たち(来年2月14日まで)",
+        "category": "展示",
+        "rank": "C",
+        "venue": "常設展示室",
+        "startDate": "2026-12-01",
+        "endDate": "2027-02-14",
+        "daysUntil": -11,
+        "colorId": "",
+        "sourceUrl": "https://www.city.kagoshima.lg.jp/soumu/shichoshitu/kouhou/shise/koho/documents/0812.xlsx",
+        "sourceName": "kagoshima_city_excel",
+        "summary": "冬の所蔵品展 特集:谷口午二をめぐる鹿児島の作家たち(来年2月14日まで)",
+        "priority": 221
+      },
+      {
+        "id": "6e13a0410fca7516",
+        "title": "新作アイテム ルートートギャラリー",
+        "category": "展示",
+        "rank": "C",
+        "venue": "マルヤガーデンズ",
+        "startDate": "2026-12-01",
+        "endDate": "2026-12-31",
+        "daysUntil": -11,
+        "colorId": "",
+        "sourceUrl": "https://www.maruya-gardens.com/event/%e6%96%b0%e4%bd%9c%e3%82%a2%e3%82%a4%e3%83%86%e3%83%a0/",
+        "sourceName": "maruya_gardens",
+        "summary": "新作アイテム ルートートギャラリー",
+        "priority": 221
+      },
+      {
+        "id": "c7d1df71e3e2a222",
+        "title": "その保険書類、必要なもの不要なもの仕分けします ほけんの110番",
+        "category": "商業施設催事",
+        "rank": "C",
+        "venue": "マルヤガーデンズ",
+        "startDate": "2026-12-01",
+        "endDate": "2026-12-27",
+        "daysUntil": -11,
+        "colorId": "",
+        "sourceUrl": "https://www.maruya-gardens.com/event/%e3%81%9d%e3%81%ae%e4%bf%9d%e9%99%ba%e6%9b%b8%e9%a1%9e%e3%80%81%e5%bf%85%e8%a6%81%e3%81%aa%e3%82%82%e3%81%ae%e4%b8%8d%e8%a6%81%e3%81%aa%e3%82%82%e3%81%ae%e4%bb%95%e5%88%86%e3%81%91%e3%81%97%e3%81%be/",
+        "sourceName": "maruya_gardens",
+        "summary": "その保険書類、必要なもの不要なもの仕分けします ほけんの110番",
+        "priority": 221
       },
       {
         "id": "03a2ee2ad4f9aaa0",
@@ -4255,12 +4072,12 @@
         "venue": "城山ホテル鹿児島",
         "startDate": "2026-12-23",
         "endDate": "2026-12-24",
-        "daysUntil": 12,
+        "daysUntil": 11,
         "colorId": "",
         "sourceUrl": "https://www.shiroyama-g.co.jp/event/detail_395.html",
         "sourceName": "shiroyama_hotel",
         "summary": "SHIROYAMA MEMBERS CLUB会員様限定 お得なサービスデー",
-        "priority": 217
+        "priority": 221
       },
       {
         "id": "10794cbe58932462",
@@ -4270,12 +4087,12 @@
         "venue": "マルヤガーデンズ",
         "startDate": "2026-12-23",
         "endDate": "2026-12-25",
-        "daysUntil": 12,
+        "daysUntil": 11,
         "colorId": "",
         "sourceUrl": "https://www.maruya-gardens.com/event/event_main_event_foryouandforme/",
         "sourceName": "maruya_gardens",
         "summary": "for you and for me",
-        "priority": 217
+        "priority": 221
       },
       {
         "id": "81faae54330409e2",
@@ -4285,12 +4102,12 @@
         "venue": "マルヤガーデンズ",
         "startDate": "2026-12-23",
         "endDate": "2026-12-23",
-        "daysUntil": 12,
+        "daysUntil": 11,
         "colorId": "",
         "sourceUrl": "https://www.maruya-gardens.com/event/mandorin/",
         "sourceName": "maruya_gardens",
         "summary": "高橋和彦 マンドリンスクール",
-        "priority": 217
+        "priority": 221
       },
       {
         "id": "5671c4dd52792d54",
@@ -4300,12 +4117,12 @@
         "venue": "市立図書館",
         "startDate": "2026-12-23",
         "endDate": "2026-12-23",
-        "daysUntil": 12,
+        "daysUntil": 11,
         "colorId": "",
         "sourceUrl": "https://www.city.kagoshima.lg.jp/soumu/shichoshitu/kouhou/shise/koho/documents/0812.xlsx",
         "sourceName": "kagoshima_city_excel",
         "summary": "おでかけランチタイムコンサートin鹿児島市立図書館",
-        "priority": 217
+        "priority": 221
       },
       {
         "id": "7199b680fc5445b5",
@@ -4315,12 +4132,27 @@
         "venue": "1階展示室",
         "startDate": "2026-12-24",
         "endDate": "2027-01-31",
-        "daysUntil": 13,
+        "daysUntil": 12,
         "colorId": "",
         "sourceUrl": "https://www.city.kagoshima.lg.jp/soumu/shichoshitu/kouhou/shise/koho/documents/0812.xlsx",
         "sourceName": "kagoshima_city_excel",
         "summary": "シルバニアファミリー展 40th(来年1月31日まで)",
-        "priority": 213
+        "priority": 217
+      },
+      {
+        "id": "da7ee91fcfa7cfbf",
+        "title": "【2026】たるみず千本イチョウ祭り",
+        "category": "観光",
+        "rank": "B",
+        "venue": "大隅エリア",
+        "startDate": "2026-11-21",
+        "endDate": "2026-12-13",
+        "daysUntil": -21,
+        "colorId": "",
+        "sourceUrl": "https://www.kagoshima-kankou.com/event/70474",
+        "sourceName": "kagoshima_kankou",
+        "summary": "【2026】たるみず千本イチョウ祭り",
+        "priority": 216
       },
       {
         "id": "d9a17be58e8acdba",
@@ -4330,12 +4162,12 @@
         "venue": "市民アートギャラリー",
         "startDate": "2026-12-25",
         "endDate": "2026-12-25",
-        "daysUntil": 14,
+        "daysUntil": 13,
         "colorId": "",
         "sourceUrl": "https://www.city.kagoshima.lg.jp/soumu/shichoshitu/kouhou/shise/koho/documents/0812.xlsx",
         "sourceName": "kagoshima_city_excel",
         "summary": "ランチタイムコンサート(25日も)",
-        "priority": 209
+        "priority": 213
       },
       {
         "id": "aefd54c257ecba7a",
@@ -4345,12 +4177,27 @@
         "venue": "アミュプラザ鹿児島",
         "startDate": "2026-12-25",
         "endDate": "2026-12-31",
-        "daysUntil": 14,
+        "daysUntil": 13,
         "colorId": "",
         "sourceUrl": "https://amu.jrkagoshimacity.com/newsevent/detail/?cd=002438",
         "sourceName": "amu_plaza",
         "summary": "ショップニュース 2026/12/25〜2026/12/31 【期間限定SHOP】クリエイティブ花咲<雑貨>",
-        "priority": 209
+        "priority": 213
+      },
+      {
+        "id": "64c418ab52fcc328",
+        "title": "北野エース全品10%OFF グロサリー 北野エース",
+        "category": "商業施設催事",
+        "rank": "C",
+        "venue": "マルヤガーデンズ",
+        "startDate": "2026-12-25",
+        "endDate": "2026-12-25",
+        "daysUntil": 13,
+        "colorId": "",
+        "sourceUrl": "https://www.maruya-gardens.com/event/%e5%8c%97%e9%87%8e%e3%82%a8%e3%83%bc%e3%82%b9%e5%85%a8%e5%93%8110%ef%bc%85off/",
+        "sourceName": "maruya_gardens",
+        "summary": "北野エース全品10%OFF グロサリー 北野エース",
+        "priority": 213
       }
     ]
   }
