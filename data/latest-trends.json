@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-19T17:57:00+09:00",
-  "trendUpdatedAt": "2026-12-19T17:57:00+09:00",
+  "updatedAt": "2026-12-20T07:50:00+09:00",
+  "trendUpdatedAt": "2026-12-20T07:50:00+09:00",
   "trendCollection": {
     "status": "fresh",
-    "attemptedAt": "2026-12-19T17:57:00+09:00",
+    "attemptedAt": "2026-12-20T07:50:00+09:00",
     "collectedItems": 60,
     "publishedItems": 60,
     "retainedFrom": null
@@ -12,8 +12,8 @@
   "note": "Google Trends RSSと公開RSS検索から候補フレーズを抽出し、ウォッチリストと除外語でSNS投稿向けテーマに絞り込んでいます。",
   "items": [
     {
-      "id": "054b291cfd72",
-      "keyword": "ガンバ大阪 試合",
+      "id": "65385ce1f9b6",
+      "keyword": "小池百合子",
       "watchlist": "actual_public_trend",
       "watchlistLabel": "実トレンド",
       "rank": 1,
@@ -36,18 +36,86 @@
         "検索急上昇"
       ],
       "realtimeCount": null,
-      "capturedAt": "2026-12-19T17:57:00+09:00",
+      "capturedAt": "2026-12-20T07:50:00+09:00",
       "series": [
         {
-          "time": "17:57",
+          "time": "07:50",
           "score": 100
         }
       ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E3%82%AC%E3%83%B3%E3%83%90%E5%A4%A7%E9%98%AA%20%E8%A9%A6%E5%90%88"
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E5%B0%8F%E6%B1%A0%E7%99%BE%E5%90%88%E5%AD%90"
     },
     {
-      "id": "65a005f0cced",
-      "keyword": "朝日杯フューチュリティステークス 予想",
+      "id": "5a7c178094fe",
+      "keyword": "日銀 利上げ 定期預金金利",
+      "watchlist": "actual_public_trend",
+      "watchlistLabel": "実トレンド",
+      "rank": 1,
+      "previousRank": null,
+      "rankChange": null,
+      "score": 100,
+      "previousScore": null,
+      "scoreChange": 100,
+      "yesterdayScore": null,
+      "yesterdayChange": null,
+      "direction": "new",
+      "trendStatus": "actual_trend",
+      "appearCount": 1,
+      "signalType": "daily_trend",
+      "evidenceCount": 3,
+      "previousEvidenceCount": null,
+      "evidenceChange": null,
+      "topicSourceCount": 1,
+      "topicSources": [
+        "検索急上昇"
+      ],
+      "realtimeCount": null,
+      "capturedAt": "2026-12-20T07:50:00+09:00",
+      "series": [
+        {
+          "time": "07:50",
+          "score": 100
+        }
+      ],
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E6%97%A5%E9%8A%80%20%E5%88%A9%E4%B8%8A%E3%81%92%20%E5%AE%9A%E6%9C%9F%E9%A0%90%E9%87%91%E9%87%91%E5%88%A9"
+    },
+    {
+      "id": "9338ebdd65d5",
+      "keyword": "福岡 県議会 蔵内",
+      "watchlist": "actual_public_trend",
+      "watchlistLabel": "実トレンド",
+      "rank": 1,
+      "previousRank": null,
+      "rankChange": null,
+      "score": 100,
+      "previousScore": null,
+      "scoreChange": 100,
+      "yesterdayScore": null,
+      "yesterdayChange": null,
+      "direction": "new",
+      "trendStatus": "actual_trend",
+      "appearCount": 1,
+      "signalType": "daily_trend",
+      "evidenceCount": 3,
+      "previousEvidenceCount": null,
+      "evidenceChange": null,
+      "topicSourceCount": 1,
+      "topicSources": [
+        "検索急上昇"
+      ],
+      "realtimeCount": null,
+      "capturedAt": "2026-12-20T07:50:00+09:00",
+      "series": [
+        {
+          "time": "07:50",
+          "score": 100
+        }
+      ],
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E7%A6%8F%E5%B2%A1%20%E7%9C%8C%E8%AD%B0%E4%BC%9A%20%E8%94%B5%E5%86%85"
+    },
+    {
+      "id": "29f50740098a",
+      "keyword": "松木玖生",
       "watchlist": "actual_public_trend",
       "watchlistLabel": "実トレンド",
       "rank": 2,
@@ -70,18 +138,18 @@
         "検索急上昇"
       ],
       "realtimeCount": null,
-      "capturedAt": "2026-12-19T17:57:00+09:00",
+      "capturedAt": "2026-12-20T07:50:00+09:00",
       "series": [
         {
-          "time": "17:57",
+          "time": "07:50",
           "score": 100
         }
       ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E6%9C%9D%E6%97%A5%E6%9D%AF%E3%83%95%E3%83%A5%E3%83%BC%E3%83%81%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3%E3%82%B9%E3%83%86%E3%83%BC%E3%82%AF%E3%82%B9%20%E4%BA%88%E6%83%B3"
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E6%9D%BE%E6%9C%A8%E7%8E%96%E7%94%9F"
     },
     {
-      "id": "61c16f3b9b88",
-      "keyword": "サブスク",
+      "id": "f0ecafd5b971",
+      "keyword": "道路交通情報",
       "watchlist": "actual_public_trend",
       "watchlistLabel": "実トレンド",
       "rank": 3,
@@ -104,18 +172,18 @@
         "検索急上昇"
       ],
       "realtimeCount": null,
-      "capturedAt": "2026-12-19T17:57:00+09:00",
+      "capturedAt": "2026-12-20T07:50:00+09:00",
       "series": [
         {
-          "time": "17:57",
+          "time": "07:50",
           "score": 100
         }
       ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E3%82%B5%E3%83%96%E3%82%B9%E3%82%AF"
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E9%81%93%E8%B7%AF%E4%BA%A4%E9%80%9A%E6%83%85%E5%A0%B1"
     },
     {
-      "id": "a9677514aeaf",
-      "keyword": "クリスティアーノ・ロナウド",
+      "id": "4278e6a002ff",
+      "keyword": "皆藤愛子",
       "watchlist": "actual_public_trend",
       "watchlistLabel": "実トレンド",
       "rank": 4,
@@ -138,26 +206,26 @@
         "検索急上昇"
       ],
       "realtimeCount": null,
-      "capturedAt": "2026-12-19T17:57:00+09:00",
+      "capturedAt": "2026-12-20T07:50:00+09:00",
       "series": [
         {
-          "time": "17:57",
+          "time": "07:50",
           "score": 100
         }
       ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%86%E3%82%A3%E3%82%A2%E3%83%BC%E3%83%8E%E3%83%BB%E3%83%AD%E3%83%8A%E3%82%A6%E3%83%89"
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E7%9A%86%E8%97%A4%E6%84%9B%E5%AD%90"
     },
     {
-      "id": "8665c49d72a4",
-      "keyword": "ヒロアカ 映画",
+      "id": "cb29cb7fb4fd",
+      "keyword": "nfl",
       "watchlist": "actual_public_trend",
       "watchlistLabel": "実トレンド",
-      "rank": 6,
+      "rank": 5,
       "previousRank": null,
       "rankChange": null,
-      "score": 99,
+      "score": 100,
       "previousScore": null,
-      "scoreChange": 99,
+      "scoreChange": 100,
       "yesterdayScore": null,
       "yesterdayChange": null,
       "direction": "new",
@@ -172,18 +240,18 @@
         "検索急上昇"
       ],
       "realtimeCount": null,
-      "capturedAt": "2026-12-19T17:57:00+09:00",
+      "capturedAt": "2026-12-20T07:50:00+09:00",
       "series": [
         {
-          "time": "17:57",
-          "score": 99
+          "time": "07:50",
+          "score": 100
         }
       ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E3%83%92%E3%83%AD%E3%82%A2%E3%82%AB%20%E6%98%A0%E7%94%BB"
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=nfl"
     },
     {
-      "id": "372d0c319efc",
-      "keyword": "配当利回り",
+      "id": "5c7866a75081",
+      "keyword": "サッカー",
       "watchlist": "actual_public_trend",
       "watchlistLabel": "実トレンド",
       "rank": 7,
@@ -206,161 +274,58 @@
         "検索急上昇"
       ],
       "realtimeCount": null,
-      "capturedAt": "2026-12-19T17:57:00+09:00",
+      "capturedAt": "2026-12-20T07:50:00+09:00",
       "series": [
         {
-          "time": "17:57",
+          "time": "07:50",
           "score": 97
         }
       ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E9%85%8D%E5%BD%93%E5%88%A9%E5%9B%9E%E3%82%8A"
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E3%82%B5%E3%83%83%E3%82%AB%E3%83%BC"
     },
     {
-      "id": "7d9167485503",
-      "keyword": "ファミマ印刷情報漏えいか 最大36万件",
+      "id": "131a078d712a",
+      "keyword": "シュレッダー細断文書を最新AI",
       "watchlist": "public_topic",
       "watchlistLabel": "テクノロジー",
       "rank": 1,
-      "previousRank": 4,
-      "rankChange": 3,
+      "previousRank": 1,
+      "rankChange": 0,
       "score": 96,
-      "previousScore": 82,
-      "scoreChange": 14,
-      "yesterdayScore": null,
-      "yesterdayChange": null,
+      "previousScore": 90,
+      "scoreChange": 6,
+      "yesterdayScore": 90,
+      "yesterdayChange": 6,
       "direction": "up",
       "trendStatus": "actual_topic",
       "appearCount": 2,
       "signalType": "topic_trend",
-      "evidenceCount": 1,
-      "previousEvidenceCount": 1,
-      "evidenceChange": 0,
-      "topicSourceCount": 1,
+      "evidenceCount": 3,
+      "previousEvidenceCount": 2,
+      "evidenceChange": 1,
+      "topicSourceCount": 3,
       "topicSources": [
-        "テクノロジー"
+        "テクノロジー",
+        "テクノロジー",
+        "ビジネス"
       ],
       "realtimeCount": null,
-      "capturedAt": "2026-12-19T17:57:00+09:00",
+      "capturedAt": "2026-12-20T07:50:00+09:00",
       "series": [
         {
-          "time": "08:25",
-          "score": 82
+          "time": "17:57",
+          "score": 90
         },
         {
-          "time": "17:57",
+          "time": "07:50",
           "score": 96
         }
       ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E3%83%95%E3%82%A1%E3%83%9F%E3%83%9E%E5%8D%B0%E5%88%B7%E6%83%85%E5%A0%B1%E6%BC%8F%E3%81%88%E3%81%84%E3%81%8B%20%E6%9C%80%E5%A4%A736%E4%B8%87%E4%BB%B6"
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E3%82%B7%E3%83%A5%E3%83%AC%E3%83%83%E3%83%80%E3%83%BC%E7%B4%B0%E6%96%AD%E6%96%87%E6%9B%B8%E3%82%92%E6%9C%80%E6%96%B0AI"
     },
     {
-      "id": "0f9f17f03757",
-      "keyword": "米商務省",
-      "watchlist": "public_topic",
-      "watchlistLabel": "総合話題",
-      "rank": 1,
-      "previousRank": null,
-      "rankChange": null,
-      "score": 92,
-      "previousScore": null,
-      "scoreChange": 92,
-      "yesterdayScore": null,
-      "yesterdayChange": null,
-      "direction": "new",
-      "trendStatus": "actual_topic",
-      "appearCount": 1,
-      "signalType": "topic_trend",
-      "evidenceCount": 2,
-      "previousEvidenceCount": null,
-      "evidenceChange": null,
-      "topicSourceCount": 2,
-      "topicSources": [
-        "総合話題",
-        "ビジネス"
-      ],
-      "realtimeCount": null,
-      "capturedAt": "2026-12-19T17:57:00+09:00",
-      "series": [
-        {
-          "time": "17:57",
-          "score": 92
-        }
-      ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E7%B1%B3%E5%95%86%E5%8B%99%E7%9C%81"
-    },
-    {
-      "id": "e544f384c01c",
-      "keyword": "金利引き上げ",
-      "watchlist": "public_topic",
-      "watchlistLabel": "総合話題",
-      "rank": 1,
-      "previousRank": null,
-      "rankChange": null,
-      "score": 92,
-      "previousScore": null,
-      "scoreChange": 92,
-      "yesterdayScore": null,
-      "yesterdayChange": null,
-      "direction": "new",
-      "trendStatus": "actual_topic",
-      "appearCount": 1,
-      "signalType": "topic_trend",
-      "evidenceCount": 2,
-      "previousEvidenceCount": null,
-      "evidenceChange": null,
-      "topicSourceCount": 2,
-      "topicSources": [
-        "総合話題",
-        "ビジネス"
-      ],
-      "realtimeCount": null,
-      "capturedAt": "2026-12-19T17:57:00+09:00",
-      "series": [
-        {
-          "time": "17:57",
-          "score": 92
-        }
-      ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E9%87%91%E5%88%A9%E5%BC%95%E3%81%8D%E4%B8%8A%E3%81%92"
-    },
-    {
-      "id": "449a665e4277",
-      "keyword": "企業の成長マネー海外頼み",
-      "watchlist": "public_topic",
-      "watchlistLabel": "総合話題",
-      "rank": 1,
-      "previousRank": null,
-      "rankChange": null,
-      "score": 92,
-      "previousScore": null,
-      "scoreChange": 92,
-      "yesterdayScore": null,
-      "yesterdayChange": null,
-      "direction": "new",
-      "trendStatus": "actual_topic",
-      "appearCount": 1,
-      "signalType": "topic_trend",
-      "evidenceCount": 2,
-      "previousEvidenceCount": null,
-      "evidenceChange": null,
-      "topicSourceCount": 2,
-      "topicSources": [
-        "総合話題",
-        "ビジネス"
-      ],
-      "realtimeCount": null,
-      "capturedAt": "2026-12-19T17:57:00+09:00",
-      "series": [
-        {
-          "time": "17:57",
-          "score": 92
-        }
-      ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E4%BC%81%E6%A5%AD%E3%81%AE%E6%88%90%E9%95%B7%E3%83%9E%E3%83%8D%E3%83%BC%E6%B5%B7%E5%A4%96%E9%A0%BC%E3%81%BF"
-    },
-    {
-      "id": "85da185e09a2",
-      "keyword": "M!LK曽野舜太",
+      "id": "b50141d54e0e",
+      "keyword": "神山智洋",
       "watchlist": "public_topic",
       "watchlistLabel": "総合話題",
       "rank": 1,
@@ -384,18 +349,53 @@
         "エンタメ"
       ],
       "realtimeCount": null,
-      "capturedAt": "2026-12-19T17:57:00+09:00",
+      "capturedAt": "2026-12-20T07:50:00+09:00",
       "series": [
         {
-          "time": "17:57",
+          "time": "07:50",
           "score": 92
         }
       ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=M!LK%E6%9B%BD%E9%87%8E%E8%88%9C%E5%A4%AA"
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E7%A5%9E%E5%B1%B1%E6%99%BA%E6%B4%8B"
     },
     {
-      "id": "f16e8e410fd0",
-      "keyword": "23年に廃部の日大",
+      "id": "2397037d0c63",
+      "keyword": "モー娘",
+      "watchlist": "public_topic",
+      "watchlistLabel": "総合話題",
+      "rank": 1,
+      "previousRank": null,
+      "rankChange": null,
+      "score": 92,
+      "previousScore": null,
+      "scoreChange": 92,
+      "yesterdayScore": null,
+      "yesterdayChange": null,
+      "direction": "new",
+      "trendStatus": "actual_topic",
+      "appearCount": 1,
+      "signalType": "topic_trend",
+      "evidenceCount": 2,
+      "previousEvidenceCount": null,
+      "evidenceChange": null,
+      "topicSourceCount": 2,
+      "topicSources": [
+        "総合話題",
+        "エンタメ"
+      ],
+      "realtimeCount": null,
+      "capturedAt": "2026-12-20T07:50:00+09:00",
+      "series": [
+        {
+          "time": "07:50",
+          "score": 92
+        }
+      ],
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E3%83%A2%E3%83%BC%E5%A8%98"
+    },
+    {
+      "id": "7c483cf1abe9",
+      "keyword": "川崎F・小林悠 引退試合で愛息3人",
       "watchlist": "public_topic",
       "watchlistLabel": "総合話題",
       "rank": 1,
@@ -419,93 +419,20 @@
         "スポーツ"
       ],
       "realtimeCount": null,
-      "capturedAt": "2026-12-19T17:57:00+09:00",
+      "capturedAt": "2026-12-20T07:50:00+09:00",
       "series": [
         {
-          "time": "17:57",
+          "time": "07:50",
           "score": 92
         }
       ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=23%E5%B9%B4%E3%81%AB%E5%BB%83%E9%83%A8%E3%81%AE%E6%97%A5%E5%A4%A7"
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E5%B7%9D%E5%B4%8EF%E3%83%BB%E5%B0%8F%E6%9E%97%E6%82%A0%20%E5%BC%95%E9%80%80%E8%A9%A6%E5%90%88%E3%81%A7%E6%84%9B%E6%81%AF3%E4%BA%BA"
     },
     {
-      "id": "dacb01fcbcb7",
-      "keyword": "ラグビー",
-      "watchlist": "public_topic",
-      "watchlistLabel": "総合話題",
-      "rank": 1,
-      "previousRank": null,
-      "rankChange": null,
-      "score": 92,
-      "previousScore": null,
-      "scoreChange": 92,
-      "yesterdayScore": null,
-      "yesterdayChange": null,
-      "direction": "new",
-      "trendStatus": "actual_topic",
-      "appearCount": 1,
-      "signalType": "topic_trend",
-      "evidenceCount": 2,
-      "previousEvidenceCount": null,
-      "evidenceChange": null,
-      "topicSourceCount": 2,
-      "topicSources": [
-        "総合話題",
-        "スポーツ"
-      ],
-      "realtimeCount": null,
-      "capturedAt": "2026-12-19T17:57:00+09:00",
-      "series": [
-        {
-          "time": "17:57",
-          "score": 92
-        }
-      ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E3%83%A9%E3%82%B0%E3%83%93%E3%83%BC"
-    },
-    {
-      "id": "dfdcdfb260c8",
-      "keyword": "武豊騎手",
+      "id": "0b25180ead2a",
+      "keyword": "日大アメフト部の後継組織 来季の最上位リーグ昇格決める",
       "watchlist": "public_topic",
       "watchlistLabel": "スポーツ",
-      "rank": 12,
-      "previousRank": 22,
-      "rankChange": 10,
-      "score": 91,
-      "previousScore": 58,
-      "scoreChange": 33,
-      "yesterdayScore": null,
-      "yesterdayChange": null,
-      "direction": "up",
-      "trendStatus": "actual_topic",
-      "appearCount": 2,
-      "signalType": "topic_trend",
-      "evidenceCount": 1,
-      "previousEvidenceCount": 1,
-      "evidenceChange": 0,
-      "topicSourceCount": 1,
-      "topicSources": [
-        "スポーツ"
-      ],
-      "realtimeCount": null,
-      "capturedAt": "2026-12-19T17:57:00+09:00",
-      "series": [
-        {
-          "time": "20:36",
-          "score": 58
-        },
-        {
-          "time": "17:57",
-          "score": 91
-        }
-      ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E6%AD%A6%E8%B1%8A%E9%A8%8E%E6%89%8B"
-    },
-    {
-      "id": "131a078d712a",
-      "keyword": "シュレッダー細断文書を最新AI",
-      "watchlist": "public_topic",
-      "watchlistLabel": "テクノロジー",
       "rank": 1,
       "previousRank": null,
       "rankChange": null,
@@ -518,38 +445,105 @@
       "trendStatus": "actual_topic",
       "appearCount": 1,
       "signalType": "topic_trend",
-      "evidenceCount": 2,
+      "evidenceCount": 1,
       "previousEvidenceCount": null,
       "evidenceChange": null,
-      "topicSourceCount": 2,
+      "topicSourceCount": 1,
       "topicSources": [
-        "テクノロジー",
-        "ビジネス"
+        "スポーツ"
       ],
       "realtimeCount": null,
-      "capturedAt": "2026-12-19T17:57:00+09:00",
+      "capturedAt": "2026-12-20T07:50:00+09:00",
       "series": [
         {
-          "time": "17:57",
+          "time": "07:50",
           "score": 90
         }
       ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E3%82%B7%E3%83%A5%E3%83%AC%E3%83%83%E3%83%80%E3%83%BC%E7%B4%B0%E6%96%AD%E6%96%87%E6%9B%B8%E3%82%92%E6%9C%80%E6%96%B0AI"
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E6%97%A5%E5%A4%A7%E3%82%A2%E3%83%A1%E3%83%95%E3%83%88%E9%83%A8%E3%81%AE%E5%BE%8C%E7%B6%99%E7%B5%84%E7%B9%94%20%E6%9D%A5%E5%AD%A3%E3%81%AE%E6%9C%80%E4%B8%8A%E4%BD%8D%E3%83%AA%E3%83%BC%E3%82%B0%E6%98%87%E6%A0%BC%E6%B1%BA%E3%82%81%E3%82%8B"
     },
     {
-      "id": "7375e00179b0",
-      "keyword": "Steamウィンターセール」",
+      "id": "83ac76aacb86",
+      "keyword": "AI利用料",
       "watchlist": "public_topic",
       "watchlistLabel": "テクノロジー",
-      "rank": 2,
-      "previousRank": 1,
-      "rankChange": -1,
+      "rank": 1,
+      "previousRank": null,
+      "rankChange": null,
       "score": 88,
-      "previousScore": 88,
-      "scoreChange": 0,
+      "previousScore": null,
+      "scoreChange": 88,
       "yesterdayScore": null,
       "yesterdayChange": null,
-      "direction": "flat",
+      "direction": "new",
+      "trendStatus": "actual_topic",
+      "appearCount": 1,
+      "signalType": "topic_trend",
+      "evidenceCount": 1,
+      "previousEvidenceCount": null,
+      "evidenceChange": null,
+      "topicSourceCount": 1,
+      "topicSources": [
+        "テクノロジー"
+      ],
+      "realtimeCount": null,
+      "capturedAt": "2026-12-20T07:50:00+09:00",
+      "series": [
+        {
+          "time": "07:50",
+          "score": 88
+        }
+      ],
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=AI%E5%88%A9%E7%94%A8%E6%96%99"
+    },
+    {
+      "id": "d8103d6e52d6",
+      "keyword": "27年度の防衛省予算案 全容",
+      "watchlist": "public_topic",
+      "watchlistLabel": "総合話題",
+      "rank": 2,
+      "previousRank": null,
+      "rankChange": null,
+      "score": 88,
+      "previousScore": null,
+      "scoreChange": 88,
+      "yesterdayScore": null,
+      "yesterdayChange": null,
+      "direction": "new",
+      "trendStatus": "actual_topic",
+      "appearCount": 1,
+      "signalType": "topic_trend",
+      "evidenceCount": 1,
+      "previousEvidenceCount": null,
+      "evidenceChange": null,
+      "topicSourceCount": 1,
+      "topicSources": [
+        "総合話題"
+      ],
+      "realtimeCount": null,
+      "capturedAt": "2026-12-20T07:50:00+09:00",
+      "series": [
+        {
+          "time": "07:50",
+          "score": 88
+        }
+      ],
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=27%E5%B9%B4%E5%BA%A6%E3%81%AE%E9%98%B2%E8%A1%9B%E7%9C%81%E4%BA%88%E7%AE%97%E6%A1%88%20%E5%85%A8%E5%AE%B9"
+    },
+    {
+      "id": "e7241dff566b",
+      "keyword": "米政府",
+      "watchlist": "public_topic",
+      "watchlistLabel": "テクノロジー",
+      "rank": 5,
+      "previousRank": 6,
+      "rankChange": 1,
+      "score": 88,
+      "previousScore": 78,
+      "scoreChange": 10,
+      "yesterdayScore": 78,
+      "yesterdayChange": 10,
+      "direction": "up",
       "trendStatus": "actual_topic",
       "appearCount": 2,
       "signalType": "topic_trend",
@@ -561,106 +555,56 @@
         "テクノロジー"
       ],
       "realtimeCount": null,
-      "capturedAt": "2026-12-19T17:57:00+09:00",
+      "capturedAt": "2026-12-20T07:50:00+09:00",
       "series": [
         {
-          "time": "08:25",
-          "score": 88
+          "time": "17:57",
+          "score": 78
         },
         {
-          "time": "17:57",
+          "time": "07:50",
           "score": 88
         }
       ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=Steam%E3%82%A6%E3%82%A3%E3%83%B3%E3%82%BF%E3%83%BC%E3%82%BB%E3%83%BC%E3%83%AB%E3%80%8D"
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E7%B1%B3%E6%94%BF%E5%BA%9C"
     },
     {
-      "id": "b8c87d644e00",
-      "keyword": "新興宗教感",
+      "id": "a2f919d31bdd",
+      "keyword": "12月21日から政策金利は1.5％程度へ",
       "watchlist": "public_topic",
-      "watchlistLabel": "テクノロジー",
-      "rank": 7,
-      "previousRank": 7,
-      "rankChange": 0,
+      "watchlistLabel": "ビジネス",
+      "rank": 1,
+      "previousRank": null,
+      "rankChange": null,
       "score": 86,
-      "previousScore": 96,
-      "scoreChange": -10,
-      "yesterdayScore": 58,
-      "yesterdayChange": 28,
-      "direction": "down",
+      "previousScore": null,
+      "scoreChange": 86,
+      "yesterdayScore": null,
+      "yesterdayChange": null,
+      "direction": "new",
       "trendStatus": "actual_topic",
-      "appearCount": 3,
+      "appearCount": 1,
       "signalType": "topic_trend",
       "evidenceCount": 1,
-      "previousEvidenceCount": 1,
-      "evidenceChange": 0,
+      "previousEvidenceCount": null,
+      "evidenceChange": null,
       "topicSourceCount": 1,
       "topicSources": [
-        "テクノロジー"
+        "ビジネス"
       ],
       "realtimeCount": null,
-      "capturedAt": "2026-12-19T17:57:00+09:00",
+      "capturedAt": "2026-12-20T07:50:00+09:00",
       "series": [
         {
-          "time": "18:15",
-          "score": 58
-        },
-        {
-          "time": "08:25",
-          "score": 96
-        },
-        {
-          "time": "17:57",
+          "time": "07:50",
           "score": 86
         }
       ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E6%96%B0%E8%88%88%E5%AE%97%E6%95%99%E6%84%9F"
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=12%E6%9C%8821%E6%97%A5%E3%81%8B%E3%82%89%E6%94%BF%E7%AD%96%E9%87%91%E5%88%A9%E3%81%AF1.5%EF%BC%85%E7%A8%8B%E5%BA%A6%E3%81%B8"
     },
     {
-      "id": "3fa0b4995037",
-      "keyword": "ビットコインに下押し圧力か",
-      "watchlist": "public_topic",
-      "watchlistLabel": "テクノロジー",
-      "rank": 10,
-      "previousRank": 12,
-      "rankChange": 2,
-      "score": 86,
-      "previousScore": 63,
-      "scoreChange": 23,
-      "yesterdayScore": 72,
-      "yesterdayChange": 14,
-      "direction": "up",
-      "trendStatus": "actual_topic",
-      "appearCount": 3,
-      "signalType": "topic_trend",
-      "evidenceCount": 1,
-      "previousEvidenceCount": 1,
-      "evidenceChange": 0,
-      "topicSourceCount": 1,
-      "topicSources": [
-        "テクノロジー"
-      ],
-      "realtimeCount": null,
-      "capturedAt": "2026-12-19T17:57:00+09:00",
-      "series": [
-        {
-          "time": "18:15",
-          "score": 72
-        },
-        {
-          "time": "08:25",
-          "score": 63
-        },
-        {
-          "time": "17:57",
-          "score": 86
-        }
-      ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E3%83%93%E3%83%83%E3%83%88%E3%82%B3%E3%82%A4%E3%83%B3%E3%81%AB%E4%B8%8B%E6%8A%BC%E3%81%97%E5%9C%A7%E5%8A%9B%E3%81%8B"
-    },
-    {
-      "id": "acf0876741ab",
-      "keyword": "画像・写真",
+      "id": "2ae77cdc4212",
+      "keyword": "ディーン・フジオカ",
       "watchlist": "public_topic",
       "watchlistLabel": "エンタメ",
       "rank": 3,
@@ -683,324 +627,136 @@
         "エンタメ"
       ],
       "realtimeCount": null,
-      "capturedAt": "2026-12-19T17:57:00+09:00",
+      "capturedAt": "2026-12-20T07:50:00+09:00",
       "series": [
         {
-          "time": "17:57",
+          "time": "07:50",
           "score": 85
         }
       ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E7%94%BB%E5%83%8F%E3%83%BB%E5%86%99%E7%9C%9F"
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E3%83%87%E3%82%A3%E3%83%BC%E3%83%B3%E3%83%BB%E3%83%95%E3%82%B8%E3%82%AA%E3%82%AB"
     },
     {
-      "id": "20080c43b800",
-      "keyword": "J1-20[A] 鹿島アントラーズ戦のポイント",
+      "id": "5ceb33008201",
+      "keyword": "置き配後の盗難",
+      "watchlist": "public_topic",
+      "watchlistLabel": "ビジネス",
+      "rank": 13,
+      "previousRank": 21,
+      "rankChange": 8,
+      "score": 85,
+      "previousScore": 58,
+      "scoreChange": 27,
+      "yesterdayScore": 58,
+      "yesterdayChange": 27,
+      "direction": "up",
+      "trendStatus": "actual_topic",
+      "appearCount": 2,
+      "signalType": "topic_trend",
+      "evidenceCount": 1,
+      "previousEvidenceCount": 1,
+      "evidenceChange": 0,
+      "topicSourceCount": 1,
+      "topicSources": [
+        "ビジネス"
+      ],
+      "realtimeCount": null,
+      "capturedAt": "2026-12-20T07:50:00+09:00",
+      "series": [
+        {
+          "time": "17:57",
+          "score": 58
+        },
+        {
+          "time": "07:50",
+          "score": 85
+        }
+      ],
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E7%BD%AE%E3%81%8D%E9%85%8D%E5%BE%8C%E3%81%AE%E7%9B%97%E9%9B%A3"
+    },
+    {
+      "id": "140c9c2572cc",
+      "keyword": "八村塁",
       "watchlist": "public_topic",
       "watchlistLabel": "スポーツ",
       "rank": 4,
-      "previousRank": null,
-      "rankChange": null,
-      "score": 84,
-      "previousScore": null,
-      "scoreChange": 84,
+      "previousRank": 1,
+      "rankChange": -3,
+      "score": 81,
+      "previousScore": 90,
+      "scoreChange": -9,
       "yesterdayScore": null,
       "yesterdayChange": null,
-      "direction": "new",
+      "direction": "down",
       "trendStatus": "actual_topic",
-      "appearCount": 1,
+      "appearCount": 2,
       "signalType": "topic_trend",
       "evidenceCount": 1,
-      "previousEvidenceCount": null,
-      "evidenceChange": null,
+      "previousEvidenceCount": 1,
+      "evidenceChange": 0,
       "topicSourceCount": 1,
       "topicSources": [
         "スポーツ"
       ],
       "realtimeCount": null,
-      "capturedAt": "2026-12-19T17:57:00+09:00",
+      "capturedAt": "2026-12-20T07:50:00+09:00",
       "series": [
         {
-          "time": "17:57",
-          "score": 84
-        }
-      ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=J1-20%5BA%5D%20%E9%B9%BF%E5%B3%B6%E3%82%A2%E3%83%B3%E3%83%88%E3%83%A9%E3%83%BC%E3%82%BA%E6%88%A6%E3%81%AE%E3%83%9D%E3%82%A4%E3%83%B3%E3%83%88"
-    },
-    {
-      "id": "a7f1226f564d",
-      "keyword": "河合郁人契約解除の余波広",
-      "watchlist": "public_topic",
-      "watchlistLabel": "エンタメ",
-      "rank": 4,
-      "previousRank": null,
-      "rankChange": null,
-      "score": 83,
-      "previousScore": null,
-      "scoreChange": 83,
-      "yesterdayScore": null,
-      "yesterdayChange": null,
-      "direction": "new",
-      "trendStatus": "actual_topic",
-      "appearCount": 1,
-      "signalType": "topic_trend",
-      "evidenceCount": 1,
-      "previousEvidenceCount": null,
-      "evidenceChange": null,
-      "topicSourceCount": 1,
-      "topicSources": [
-        "エンタメ"
-      ],
-      "realtimeCount": null,
-      "capturedAt": "2026-12-19T17:57:00+09:00",
-      "series": [
+          "time": "18:23",
+          "score": 90
+        },
         {
-          "time": "17:57",
-          "score": 83
+          "time": "07:50",
+          "score": 81
         }
       ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E6%B2%B3%E5%90%88%E9%83%81%E4%BA%BA%E5%A5%91%E7%B4%84%E8%A7%A3%E9%99%A4%E3%81%AE%E4%BD%99%E6%B3%A2%E5%BA%83"
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E5%85%AB%E6%9D%91%E5%A1%81"
     },
     {
-      "id": "172f799e06ed",
-      "keyword": "蔵内氏は絶大",
-      "watchlist": "public_topic",
-      "watchlistLabel": "総合話題",
-      "rank": 5,
-      "previousRank": null,
-      "rankChange": null,
-      "score": 82,
-      "previousScore": null,
-      "scoreChange": 82,
-      "yesterdayScore": null,
-      "yesterdayChange": null,
-      "direction": "new",
-      "trendStatus": "actual_topic",
-      "appearCount": 1,
-      "signalType": "topic_trend",
-      "evidenceCount": 1,
-      "previousEvidenceCount": null,
-      "evidenceChange": null,
-      "topicSourceCount": 1,
-      "topicSources": [
-        "総合話題"
-      ],
-      "realtimeCount": null,
-      "capturedAt": "2026-12-19T17:57:00+09:00",
-      "series": [
-        {
-          "time": "17:57",
-          "score": 82
-        }
-      ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E8%94%B5%E5%86%85%E6%B0%8F%E3%81%AF%E7%B5%B6%E5%A4%A7"
-    },
-    {
-      "id": "c7ed382ce21f",
-      "keyword": "自分のペースでできる",
+      "id": "6cc1d642cc77",
+      "keyword": "久保建英",
       "watchlist": "public_topic",
       "watchlistLabel": "スポーツ",
-      "rank": 5,
-      "previousRank": null,
-      "rankChange": null,
-      "score": 82,
-      "previousScore": null,
-      "scoreChange": 82,
-      "yesterdayScore": null,
-      "yesterdayChange": null,
-      "direction": "new",
-      "trendStatus": "actual_topic",
-      "appearCount": 1,
-      "signalType": "topic_trend",
-      "evidenceCount": 1,
-      "previousEvidenceCount": null,
-      "evidenceChange": null,
-      "topicSourceCount": 1,
-      "topicSources": [
-        "スポーツ"
-      ],
-      "realtimeCount": null,
-      "capturedAt": "2026-12-19T17:57:00+09:00",
-      "series": [
-        {
-          "time": "17:57",
-          "score": 82
-        }
-      ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E8%87%AA%E5%88%86%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B9%E3%81%A7%E3%81%A7%E3%81%8D%E3%82%8B"
-    },
-    {
-      "id": "5a51c05e2aaf",
-      "keyword": "TBS赤荻歩アナ",
-      "watchlist": "public_topic",
-      "watchlistLabel": "エンタメ",
-      "rank": 5,
-      "previousRank": null,
-      "rankChange": null,
-      "score": 81,
-      "previousScore": null,
-      "scoreChange": 81,
-      "yesterdayScore": null,
-      "yesterdayChange": null,
-      "direction": "new",
-      "trendStatus": "actual_topic",
-      "appearCount": 1,
-      "signalType": "topic_trend",
-      "evidenceCount": 1,
-      "previousEvidenceCount": null,
-      "evidenceChange": null,
-      "topicSourceCount": 1,
-      "topicSources": [
-        "エンタメ"
-      ],
-      "realtimeCount": null,
-      "capturedAt": "2026-12-19T17:57:00+09:00",
-      "series": [
-        {
-          "time": "17:57",
-          "score": 81
-        }
-      ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=TBS%E8%B5%A4%E8%8D%BB%E6%AD%A9%E3%82%A2%E3%83%8A"
-    },
-    {
-      "id": "47eafe5c3e35",
-      "keyword": "M-1グランプリ2026",
-      "watchlist": "actual_public_trend",
-      "watchlistLabel": "Xで話題",
-      "rank": 15,
-      "previousRank": null,
-      "rankChange": null,
-      "score": 81,
-      "previousScore": null,
-      "scoreChange": 81,
-      "yesterdayScore": null,
-      "yesterdayChange": null,
-      "direction": "new",
-      "trendStatus": "actual_trend",
-      "appearCount": 1,
-      "signalType": "yahoo_realtime",
-      "evidenceCount": 2,
-      "previousEvidenceCount": null,
-      "evidenceChange": null,
-      "topicSourceCount": 1,
-      "topicSources": [
-        "Yahoo!リアルタイム検索"
-      ],
-      "realtimeCount": 45,
-      "capturedAt": "2026-12-19T17:57:00+09:00",
-      "series": [
-        {
-          "time": "17:57",
-          "score": 81
-        }
-      ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search/matome/post/002-f822a01905bea1603e4e9daf?rkf=1&ifr=tl_matometl"
-    },
-    {
-      "id": "14d6e746a517",
-      "keyword": "せいや初映画レイトショーが開催",
-      "watchlist": "actual_public_trend",
-      "watchlistLabel": "Xで話題",
-      "rank": 15,
-      "previousRank": null,
-      "rankChange": null,
-      "score": 81,
-      "previousScore": null,
-      "scoreChange": 81,
-      "yesterdayScore": null,
-      "yesterdayChange": null,
-      "direction": "new",
-      "trendStatus": "actual_trend",
-      "appearCount": 1,
-      "signalType": "yahoo_realtime",
-      "evidenceCount": 2,
-      "previousEvidenceCount": null,
-      "evidenceChange": null,
-      "topicSourceCount": 1,
-      "topicSources": [
-        "Yahoo!リアルタイム検索"
-      ],
-      "realtimeCount": 40,
-      "capturedAt": "2026-12-19T17:57:00+09:00",
-      "series": [
-        {
-          "time": "17:57",
-          "score": 81
-        }
-      ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search/matome/post/002-e2693a4c9b522119649c7677?rkf=1&ifr=tl_matometl"
-    },
-    {
-      "id": "294bcebfa3c4",
-      "keyword": "#俺たちの箱根駅伝",
-      "watchlist": "actual_public_trend",
-      "watchlistLabel": "Xで話題",
-      "rank": 15,
-      "previousRank": null,
-      "rankChange": null,
-      "score": 81,
-      "previousScore": null,
-      "scoreChange": 81,
-      "yesterdayScore": null,
-      "yesterdayChange": null,
-      "direction": "new",
-      "trendStatus": "actual_trend",
-      "appearCount": 1,
-      "signalType": "yahoo_realtime",
-      "evidenceCount": 2,
-      "previousEvidenceCount": null,
-      "evidenceChange": null,
-      "topicSourceCount": 1,
-      "topicSources": [
-        "Yahoo!リアルタイム検索"
-      ],
-      "realtimeCount": null,
-      "capturedAt": "2026-12-19T17:57:00+09:00",
-      "series": [
-        {
-          "time": "17:57",
-          "score": 81
-        }
-      ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?ei=UTF-8&p=%23%E4%BF%BA%E3%81%9F%E3%81%A1%E3%81%AE%E7%AE%B1%E6%A0%B9%E9%A7%85%E4%BC%9D&rkf=1&ifr=tl_hash"
-    },
-    {
-      "id": "b615e687e1e3",
-      "keyword": "名古屋 vs 広島の試合結果・データ",
-      "watchlist": "public_topic",
-      "watchlistLabel": "スポーツ",
-      "rank": 6,
-      "previousRank": null,
-      "rankChange": null,
+      "rank": 3,
+      "previousRank": 1,
+      "rankChange": -2,
       "score": 80,
-      "previousScore": null,
-      "scoreChange": 80,
+      "previousScore": 96,
+      "scoreChange": -16,
       "yesterdayScore": null,
       "yesterdayChange": null,
-      "direction": "new",
+      "direction": "down",
       "trendStatus": "actual_topic",
-      "appearCount": 1,
+      "appearCount": 3,
       "signalType": "topic_trend",
       "evidenceCount": 1,
-      "previousEvidenceCount": null,
-      "evidenceChange": null,
+      "previousEvidenceCount": 2,
+      "evidenceChange": -1,
       "topicSourceCount": 1,
       "topicSources": [
         "スポーツ"
       ],
       "realtimeCount": null,
-      "capturedAt": "2026-12-19T17:57:00+09:00",
+      "capturedAt": "2026-12-20T07:50:00+09:00",
       "series": [
         {
-          "time": "17:57",
+          "time": "18:59",
+          "score": 92
+        },
+        {
+          "time": "10:19",
+          "score": 96
+        },
+        {
+          "time": "07:50",
           "score": 80
         }
       ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E5%90%8D%E5%8F%A4%E5%B1%8B%20vs%20%E5%BA%83%E5%B3%B6%E3%81%AE%E8%A9%A6%E5%90%88%E7%B5%90%E6%9E%9C%E3%83%BB%E3%83%87%E3%83%BC%E3%82%BF"
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E4%B9%85%E4%BF%9D%E5%BB%BA%E8%8B%B1"
     },
     {
-      "id": "e308e3c0c22d",
-      "keyword": "三吉彩花",
+      "id": "df3227bd5cd3",
+      "keyword": "乃木坂46",
       "watchlist": "public_topic",
       "watchlistLabel": "エンタメ",
       "rank": 6,
@@ -1023,18 +779,56 @@
         "エンタメ"
       ],
       "realtimeCount": null,
-      "capturedAt": "2026-12-19T17:57:00+09:00",
+      "capturedAt": "2026-12-20T07:50:00+09:00",
       "series": [
         {
-          "time": "17:57",
+          "time": "07:50",
           "score": 79
         }
       ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E4%B8%89%E5%90%89%E5%BD%A9%E8%8A%B1"
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E4%B9%83%E6%9C%A8%E5%9D%8246"
     },
     {
-      "id": "e7241dff566b",
-      "keyword": "米政府",
+      "id": "33514b9c72e7",
+      "keyword": "《ソニー65万円ウォークマン》最上位機",
+      "watchlist": "public_topic",
+      "watchlistLabel": "テクノロジー",
+      "rank": 14,
+      "previousRank": 18,
+      "rankChange": 4,
+      "score": 79,
+      "previousScore": 58,
+      "scoreChange": 21,
+      "yesterdayScore": 58,
+      "yesterdayChange": 21,
+      "direction": "up",
+      "trendStatus": "actual_topic",
+      "appearCount": 2,
+      "signalType": "topic_trend",
+      "evidenceCount": 1,
+      "previousEvidenceCount": 1,
+      "evidenceChange": 0,
+      "topicSourceCount": 1,
+      "topicSources": [
+        "テクノロジー"
+      ],
+      "realtimeCount": null,
+      "capturedAt": "2026-12-20T07:50:00+09:00",
+      "series": [
+        {
+          "time": "17:57",
+          "score": 58
+        },
+        {
+          "time": "07:50",
+          "score": 79
+        }
+      ],
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E3%80%8A%E3%82%BD%E3%83%8B%E3%83%BC65%E4%B8%87%E5%86%86%E3%82%A6%E3%82%A9%E3%83%BC%E3%82%AF%E3%83%9E%E3%83%B3%E3%80%8B%E6%9C%80%E4%B8%8A%E4%BD%8D%E6%A9%9F"
+    },
+    {
+      "id": "00874da76070",
+      "keyword": "屋外でバイクを修理中 小さなネジ",
       "watchlist": "public_topic",
       "watchlistLabel": "テクノロジー",
       "rank": 6,
@@ -1057,80 +851,94 @@
         "テクノロジー"
       ],
       "realtimeCount": null,
-      "capturedAt": "2026-12-19T17:57:00+09:00",
+      "capturedAt": "2026-12-20T07:50:00+09:00",
       "series": [
         {
-          "time": "17:57",
+          "time": "07:50",
           "score": 78
         }
       ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E7%B1%B3%E6%94%BF%E5%BA%9C"
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E5%B1%8B%E5%A4%96%E3%81%A7%E3%83%90%E3%82%A4%E3%82%AF%E3%82%92%E4%BF%AE%E7%90%86%E4%B8%AD%20%E5%B0%8F%E3%81%95%E3%81%AA%E3%83%8D%E3%82%B8"
     },
     {
-      "id": "6b8e882b8e03",
-      "keyword": "大谷翔平",
+      "id": "fae13b1b0f64",
+      "keyword": "ガクポ2ゴールでスパーズとの接戦制したリヴァプール",
       "watchlist": "public_topic",
       "watchlistLabel": "スポーツ",
-      "rank": 19,
-      "previousRank": 22,
-      "rankChange": 3,
-      "score": 78,
-      "previousScore": 59,
-      "scoreChange": 19,
+      "rank": 8,
+      "previousRank": null,
+      "rankChange": null,
+      "score": 76,
+      "previousScore": null,
+      "scoreChange": 76,
       "yesterdayScore": null,
       "yesterdayChange": null,
-      "direction": "up",
+      "direction": "new",
       "trendStatus": "actual_topic",
-      "appearCount": 327,
+      "appearCount": 1,
       "signalType": "topic_trend",
       "evidenceCount": 1,
-      "previousEvidenceCount": 1,
-      "evidenceChange": 0,
+      "previousEvidenceCount": null,
+      "evidenceChange": null,
       "topicSourceCount": 1,
       "topicSources": [
         "スポーツ"
       ],
       "realtimeCount": null,
-      "capturedAt": "2026-12-19T17:57:00+09:00",
+      "capturedAt": "2026-12-20T07:50:00+09:00",
       "series": [
         {
-          "time": "11:31",
-          "score": 96
-        },
-        {
-          "time": "20:27",
-          "score": 69
-        },
-        {
-          "time": "10:46",
-          "score": 96
-        },
-        {
-          "time": "05:11",
-          "score": 59
-        },
-        {
-          "time": "20:08",
-          "score": 59
-        },
-        {
-          "time": "17:57",
-          "score": 78
+          "time": "07:50",
+          "score": 76
         }
       ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E5%A4%A7%E8%B0%B7%E7%BF%94%E5%B9%B3"
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E3%82%AC%E3%82%AF%E3%83%9D2%E3%82%B4%E3%83%BC%E3%83%AB%E3%81%A7%E3%82%B9%E3%83%91%E3%83%BC%E3%82%BA%E3%81%A8%E3%81%AE%E6%8E%A5%E6%88%A6%E5%88%B6%E3%81%97%E3%81%9F%E3%83%AA%E3%83%B4%E3%82%A1%E3%83%97%E3%83%BC%E3%83%AB"
     },
     {
-      "id": "2e3a6f355957",
-      "keyword": "横浜流星×小栗旬",
+      "id": "a444b63d5909",
+      "keyword": "西山貴浩",
       "watchlist": "public_topic",
-      "watchlistLabel": "エンタメ",
-      "rank": 8,
+      "watchlistLabel": "スポーツ",
+      "rank": 9,
       "previousRank": null,
       "rankChange": null,
-      "score": 75,
+      "score": 74,
       "previousScore": null,
-      "scoreChange": 75,
+      "scoreChange": 74,
+      "yesterdayScore": null,
+      "yesterdayChange": null,
+      "direction": "new",
+      "trendStatus": "actual_topic",
+      "appearCount": 1,
+      "signalType": "topic_trend",
+      "evidenceCount": 1,
+      "previousEvidenceCount": null,
+      "evidenceChange": null,
+      "topicSourceCount": 1,
+      "topicSources": [
+        "スポーツ"
+      ],
+      "realtimeCount": null,
+      "capturedAt": "2026-12-20T07:50:00+09:00",
+      "series": [
+        {
+          "time": "07:50",
+          "score": 74
+        }
+      ],
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E8%A5%BF%E5%B1%B1%E8%B2%B4%E6%B5%A9"
+    },
+    {
+      "id": "649afaf2aa3b",
+      "keyword": "湯婆婆役の安達祐実 台湾の客称賛",
+      "watchlist": "public_topic",
+      "watchlistLabel": "エンタメ",
+      "rank": 10,
+      "previousRank": null,
+      "rankChange": null,
+      "score": 71,
+      "previousScore": null,
+      "scoreChange": 71,
       "yesterdayScore": null,
       "yesterdayChange": null,
       "direction": "new",
@@ -1145,127 +953,21 @@
         "エンタメ"
       ],
       "realtimeCount": null,
-      "capturedAt": "2026-12-19T17:57:00+09:00",
+      "capturedAt": "2026-12-20T07:50:00+09:00",
       "series": [
         {
-          "time": "17:57",
-          "score": 75
+          "time": "07:50",
+          "score": 71
         }
       ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E6%A8%AA%E6%B5%9C%E6%B5%81%E6%98%9F%C3%97%E5%B0%8F%E6%A0%97%E6%97%AC"
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E6%B9%AF%E5%A9%86%E5%A9%86%E5%BD%B9%E3%81%AE%E5%AE%89%E9%81%94%E7%A5%90%E5%AE%9F%20%E5%8F%B0%E6%B9%BE%E3%81%AE%E5%AE%A2%E7%A7%B0%E8%B3%9B"
     },
     {
-      "id": "cb07cbd2efa6",
-      "keyword": "Yahoo! JAPAN ID",
-      "watchlist": "public_topic",
-      "watchlistLabel": "テクノロジー",
-      "rank": 16,
-      "previousRank": 20,
-      "rankChange": 4,
-      "score": 75,
-      "previousScore": 58,
-      "scoreChange": 17,
-      "yesterdayScore": null,
-      "yesterdayChange": null,
-      "direction": "up",
-      "trendStatus": "actual_topic",
-      "appearCount": 2,
-      "signalType": "topic_trend",
-      "evidenceCount": 1,
-      "previousEvidenceCount": 1,
-      "evidenceChange": 0,
-      "topicSourceCount": 1,
-      "topicSources": [
-        "テクノロジー"
-      ],
-      "realtimeCount": null,
-      "capturedAt": "2026-12-19T17:57:00+09:00",
-      "series": [
-        {
-          "time": "08:25",
-          "score": 58
-        },
-        {
-          "time": "17:57",
-          "score": 75
-        }
-      ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=Yahoo!%20JAPAN%20ID"
-    },
-    {
-      "id": "105840a49b88",
-      "keyword": "国連レバノン軍",
-      "watchlist": "public_topic",
-      "watchlistLabel": "総合話題",
-      "rank": 10,
-      "previousRank": null,
-      "rankChange": null,
-      "score": 72,
-      "previousScore": null,
-      "scoreChange": 72,
-      "yesterdayScore": null,
-      "yesterdayChange": null,
-      "direction": "new",
-      "trendStatus": "actual_topic",
-      "appearCount": 1,
-      "signalType": "topic_trend",
-      "evidenceCount": 1,
-      "previousEvidenceCount": null,
-      "evidenceChange": null,
-      "topicSourceCount": 1,
-      "topicSources": [
-        "総合話題"
-      ],
-      "realtimeCount": null,
-      "capturedAt": "2026-12-19T17:57:00+09:00",
-      "series": [
-        {
-          "time": "17:57",
-          "score": 72
-        }
-      ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E5%9B%BD%E9%80%A3%E3%83%AC%E3%83%90%E3%83%8E%E3%83%B3%E8%BB%8D"
-    },
-    {
-      "id": "937e3031532f",
-      "keyword": "SG大村グランプリ 宮地元輝",
+      "id": "1fab73549ea7",
+      "keyword": "ジョイフルニュース",
       "watchlist": "public_topic",
       "watchlistLabel": "スポーツ",
-      "rank": 11,
-      "previousRank": null,
-      "rankChange": null,
-      "score": 70,
-      "previousScore": null,
-      "scoreChange": 70,
-      "yesterdayScore": null,
-      "yesterdayChange": null,
-      "direction": "new",
-      "trendStatus": "actual_topic",
-      "appearCount": 1,
-      "signalType": "topic_trend",
-      "evidenceCount": 1,
-      "previousEvidenceCount": null,
-      "evidenceChange": null,
-      "topicSourceCount": 1,
-      "topicSources": [
-        "スポーツ"
-      ],
-      "realtimeCount": null,
-      "capturedAt": "2026-12-19T17:57:00+09:00",
-      "series": [
-        {
-          "time": "17:57",
-          "score": 70
-        }
-      ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=SG%E5%A4%A7%E6%9D%91%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%97%E3%83%AA%20%E5%AE%AE%E5%9C%B0%E5%85%83%E8%BC%9D"
-    },
-    {
-      "id": "6761c8f16664",
-      "keyword": "マイナポイント事務局に不正アクセス 個人情報約5.8万件",
-      "watchlist": "public_topic",
-      "watchlistLabel": "ビジネス",
-      "rank": 10,
+      "rank": 12,
       "previousRank": null,
       "rankChange": null,
       "score": 68,
@@ -1282,29 +984,29 @@
       "evidenceChange": null,
       "topicSourceCount": 1,
       "topicSources": [
-        "ビジネス"
+        "スポーツ"
       ],
       "realtimeCount": null,
-      "capturedAt": "2026-12-19T17:57:00+09:00",
+      "capturedAt": "2026-12-20T07:50:00+09:00",
       "series": [
         {
-          "time": "17:57",
+          "time": "07:50",
           "score": 68
         }
       ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E3%83%9E%E3%82%A4%E3%83%8A%E3%83%9D%E3%82%A4%E3%83%B3%E3%83%88%E4%BA%8B%E5%8B%99%E5%B1%80%E3%81%AB%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%20%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E7%B4%845.8%E4%B8%87%E4%BB%B6"
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E3%82%B8%E3%83%A7%E3%82%A4%E3%83%95%E3%83%AB%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9"
     },
     {
-      "id": "7f27096e035f",
-      "keyword": "テレ東",
+      "id": "9b7569056f99",
+      "keyword": "ノジマ",
       "watchlist": "public_topic",
-      "watchlistLabel": "エンタメ",
+      "watchlistLabel": "テクノロジー",
       "rank": 12,
       "previousRank": null,
       "rankChange": null,
-      "score": 67,
+      "score": 66,
       "previousScore": null,
-      "scoreChange": 67,
+      "scoreChange": 66,
       "yesterdayScore": null,
       "yesterdayChange": null,
       "direction": "new",
@@ -1316,69 +1018,17 @@
       "evidenceChange": null,
       "topicSourceCount": 1,
       "topicSources": [
-        "エンタメ"
+        "テクノロジー"
       ],
       "realtimeCount": null,
-      "capturedAt": "2026-12-19T17:57:00+09:00",
+      "capturedAt": "2026-12-20T07:50:00+09:00",
       "series": [
         {
-          "time": "17:57",
-          "score": 67
+          "time": "07:50",
+          "score": 66
         }
       ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E3%83%86%E3%83%AC%E6%9D%B1"
-    },
-    {
-      "id": "6a648247e136",
-      "keyword": "TikTokチャレンジ",
-      "watchlist": "sns_platform",
-      "watchlistLabel": "SNSトレンド",
-      "rank": 9,
-      "previousRank": 9,
-      "rankChange": 0,
-      "score": 65,
-      "previousScore": 65,
-      "scoreChange": 0,
-      "yesterdayScore": 65,
-      "yesterdayChange": 0,
-      "direction": "flat",
-      "trendStatus": "flat",
-      "appearCount": 82,
-      "signalType": "discovered_phrase",
-      "evidenceCount": 5,
-      "previousEvidenceCount": 5,
-      "evidenceChange": 0,
-      "topicSourceCount": null,
-      "topicSources": null,
-      "realtimeCount": null,
-      "capturedAt": "2026-12-19T17:57:00+09:00",
-      "series": [
-        {
-          "time": "10:19",
-          "score": 65
-        },
-        {
-          "time": "18:23",
-          "score": 65
-        },
-        {
-          "time": "08:24",
-          "score": 65
-        },
-        {
-          "time": "18:15",
-          "score": 65
-        },
-        {
-          "time": "08:25",
-          "score": 65
-        },
-        {
-          "time": "17:57",
-          "score": 65
-        }
-      ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=TikTok%E3%83%81%E3%83%A3%E3%83%AC%E3%83%B3%E3%82%B8"
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E3%83%8E%E3%82%B8%E3%83%9E"
     },
     {
       "id": "dd3c832f44b6",
@@ -1395,7 +1045,7 @@
       "yesterdayChange": 0,
       "direction": "flat",
       "trendStatus": "flat",
-      "appearCount": 30,
+      "appearCount": 31,
       "signalType": "discovered_phrase",
       "evidenceCount": 5,
       "previousEvidenceCount": 5,
@@ -1403,12 +1053,8 @@
       "topicSourceCount": null,
       "topicSources": null,
       "realtimeCount": null,
-      "capturedAt": "2026-12-19T17:57:00+09:00",
+      "capturedAt": "2026-12-20T07:50:00+09:00",
       "series": [
-        {
-          "time": "10:19",
-          "score": 65
-        },
         {
           "time": "18:23",
           "score": 65
@@ -1428,13 +1074,17 @@
         {
           "time": "17:57",
           "score": 65
+        },
+        {
+          "time": "07:50",
+          "score": 65
         }
       ],
       "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E6%B2%96%E7%B8%84%E9%A3%B2%E3%81%BF%E4%BC%9A%E3%81%82%E3%82%8B%E3%81%82%E3%82%8B"
     },
     {
-      "id": "5988fee1b5e0",
-      "keyword": "43歳・小倉優子",
+      "id": "552dd7033003",
+      "keyword": "ガンダム",
       "watchlist": "public_topic",
       "watchlistLabel": "エンタメ",
       "rank": 13,
@@ -1457,18 +1107,52 @@
         "エンタメ"
       ],
       "realtimeCount": null,
-      "capturedAt": "2026-12-19T17:57:00+09:00",
+      "capturedAt": "2026-12-20T07:50:00+09:00",
       "series": [
         {
-          "time": "17:57",
+          "time": "07:50",
           "score": 65
         }
       ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=43%E6%AD%B3%E3%83%BB%E5%B0%8F%E5%80%89%E5%84%AA%E5%AD%90"
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E3%82%AC%E3%83%B3%E3%83%80%E3%83%A0"
     },
     {
-      "id": "b7b8d8d86ed0",
-      "keyword": "iOS 27.3のSafariに隠れた新設定",
+      "id": "667a066aafad",
+      "keyword": "電気・ガス代の補助",
+      "watchlist": "public_topic",
+      "watchlistLabel": "ビジネス",
+      "rank": 12,
+      "previousRank": null,
+      "rankChange": null,
+      "score": 64,
+      "previousScore": null,
+      "scoreChange": 64,
+      "yesterdayScore": null,
+      "yesterdayChange": null,
+      "direction": "new",
+      "trendStatus": "actual_topic",
+      "appearCount": 1,
+      "signalType": "topic_trend",
+      "evidenceCount": 1,
+      "previousEvidenceCount": null,
+      "evidenceChange": null,
+      "topicSourceCount": 1,
+      "topicSources": [
+        "ビジネス"
+      ],
+      "realtimeCount": null,
+      "capturedAt": "2026-12-20T07:50:00+09:00",
+      "series": [
+        {
+          "time": "07:50",
+          "score": 64
+        }
+      ],
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E9%9B%BB%E6%B0%97%E3%83%BB%E3%82%AC%E3%82%B9%E4%BB%A3%E3%81%AE%E8%A3%9C%E5%8A%A9"
+    },
+    {
+      "id": "4d7cf8f708bb",
+      "keyword": "福島のゴルフ場",
       "watchlist": "public_topic",
       "watchlistLabel": "テクノロジー",
       "rank": 13,
@@ -1491,48 +1175,14 @@
         "テクノロジー"
       ],
       "realtimeCount": null,
-      "capturedAt": "2026-12-19T17:57:00+09:00",
+      "capturedAt": "2026-12-20T07:50:00+09:00",
       "series": [
         {
-          "time": "17:57",
+          "time": "07:50",
           "score": 64
         }
       ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=iOS%2027.3%E3%81%AESafari%E3%81%AB%E9%9A%A0%E3%82%8C%E3%81%9F%E6%96%B0%E8%A8%AD%E5%AE%9A"
-    },
-    {
-      "id": "73dff78f30dd",
-      "keyword": "佐賀で再デビューの永野猛蔵",
-      "watchlist": "public_topic",
-      "watchlistLabel": "スポーツ",
-      "rank": 14,
-      "previousRank": null,
-      "rankChange": null,
-      "score": 64,
-      "previousScore": null,
-      "scoreChange": 64,
-      "yesterdayScore": null,
-      "yesterdayChange": null,
-      "direction": "new",
-      "trendStatus": "actual_topic",
-      "appearCount": 1,
-      "signalType": "topic_trend",
-      "evidenceCount": 1,
-      "previousEvidenceCount": null,
-      "evidenceChange": null,
-      "topicSourceCount": 1,
-      "topicSources": [
-        "スポーツ"
-      ],
-      "realtimeCount": null,
-      "capturedAt": "2026-12-19T17:57:00+09:00",
-      "series": [
-        {
-          "time": "17:57",
-          "score": 64
-        }
-      ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E4%BD%90%E8%B3%80%E3%81%A7%E5%86%8D%E3%83%87%E3%83%93%E3%83%A5%E3%83%BC%E3%81%AE%E6%B0%B8%E9%87%8E%E7%8C%9B%E8%94%B5"
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E7%A6%8F%E5%B3%B6%E3%81%AE%E3%82%B4%E3%83%AB%E3%83%95%E5%A0%B4"
     },
     {
       "id": "ff5b67a75b2c",
@@ -1543,13 +1193,13 @@
       "previousRank": 11,
       "rankChange": 0,
       "score": 63,
-      "previousScore": 85,
-      "scoreChange": -22,
-      "yesterdayScore": null,
-      "yesterdayChange": null,
-      "direction": "down",
+      "previousScore": 63,
+      "scoreChange": 0,
+      "yesterdayScore": 63,
+      "yesterdayChange": 0,
+      "direction": "flat",
       "trendStatus": "flat",
-      "appearCount": 11,
+      "appearCount": 12,
       "signalType": "discovered_phrase",
       "evidenceCount": 4,
       "previousEvidenceCount": 4,
@@ -1557,12 +1207,8 @@
       "topicSourceCount": null,
       "topicSources": null,
       "realtimeCount": null,
-      "capturedAt": "2026-12-19T17:57:00+09:00",
+      "capturedAt": "2026-12-20T07:50:00+09:00",
       "series": [
-        {
-          "time": "13:35",
-          "score": 53
-        },
         {
           "time": "18:59",
           "score": 53
@@ -1582,15 +1228,122 @@
         {
           "time": "17:57",
           "score": 63
+        },
+        {
+          "time": "07:50",
+          "score": 63
         }
       ],
       "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E3%83%80%E3%83%B3%E3%82%B9%E3%83%81%E3%83%A3%E3%83%AC%E3%83%B3%E3%82%B8"
     },
     {
-      "id": "185fe62a36b1",
-      "keyword": "選手には失敗させて",
+      "id": "0f58d8b2fbc3",
+      "keyword": "連覇狙う明大と２季ぶり優勝目指す帝京大",
       "watchlist": "public_topic",
       "watchlistLabel": "スポーツ",
+      "rank": 15,
+      "previousRank": null,
+      "rankChange": null,
+      "score": 62,
+      "previousScore": null,
+      "scoreChange": 62,
+      "yesterdayScore": null,
+      "yesterdayChange": null,
+      "direction": "new",
+      "trendStatus": "actual_topic",
+      "appearCount": 1,
+      "signalType": "topic_trend",
+      "evidenceCount": 1,
+      "previousEvidenceCount": null,
+      "evidenceChange": null,
+      "topicSourceCount": 1,
+      "topicSources": [
+        "スポーツ"
+      ],
+      "realtimeCount": null,
+      "capturedAt": "2026-12-20T07:50:00+09:00",
+      "series": [
+        {
+          "time": "07:50",
+          "score": 62
+        }
+      ],
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E9%80%A3%E8%A6%87%E7%8B%99%E3%81%86%E6%98%8E%E5%A4%A7%E3%81%A8%EF%BC%92%E5%AD%A3%E3%81%B6%E3%82%8A%E5%84%AA%E5%8B%9D%E7%9B%AE%E6%8C%87%E3%81%99%E5%B8%9D%E4%BA%AC%E5%A4%A7"
+    },
+    {
+      "id": "a7b92f2c49f7",
+      "keyword": "Siriに求めていたのはこれなんですけど",
+      "watchlist": "public_topic",
+      "watchlistLabel": "総合話題",
+      "rank": 16,
+      "previousRank": null,
+      "rankChange": null,
+      "score": 62,
+      "previousScore": null,
+      "scoreChange": 62,
+      "yesterdayScore": null,
+      "yesterdayChange": null,
+      "direction": "new",
+      "trendStatus": "actual_topic",
+      "appearCount": 1,
+      "signalType": "topic_trend",
+      "evidenceCount": 2,
+      "previousEvidenceCount": null,
+      "evidenceChange": null,
+      "topicSourceCount": 2,
+      "topicSources": [
+        "総合話題",
+        "テクノロジー"
+      ],
+      "realtimeCount": null,
+      "capturedAt": "2026-12-20T07:50:00+09:00",
+      "series": [
+        {
+          "time": "07:50",
+          "score": 62
+        }
+      ],
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=Siri%E3%81%AB%E6%B1%82%E3%82%81%E3%81%A6%E3%81%84%E3%81%9F%E3%81%AE%E3%81%AF%E3%81%93%E3%82%8C%E3%81%AA%E3%82%93%E3%81%A7%E3%81%99%E3%81%91%E3%81%A9"
+    },
+    {
+      "id": "668a7c4a0e53",
+      "keyword": "石野純也のMobile Eye",
+      "watchlist": "public_topic",
+      "watchlistLabel": "テクノロジー",
+      "rank": 15,
+      "previousRank": null,
+      "rankChange": null,
+      "score": 60,
+      "previousScore": null,
+      "scoreChange": 60,
+      "yesterdayScore": null,
+      "yesterdayChange": null,
+      "direction": "new",
+      "trendStatus": "actual_topic",
+      "appearCount": 1,
+      "signalType": "topic_trend",
+      "evidenceCount": 1,
+      "previousEvidenceCount": null,
+      "evidenceChange": null,
+      "topicSourceCount": 1,
+      "topicSources": [
+        "テクノロジー"
+      ],
+      "realtimeCount": null,
+      "capturedAt": "2026-12-20T07:50:00+09:00",
+      "series": [
+        {
+          "time": "07:50",
+          "score": 60
+        }
+      ],
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E7%9F%B3%E9%87%8E%E7%B4%94%E4%B9%9F%E3%81%AEMobile%20Eye"
+    },
+    {
+      "id": "6c6098aa6901",
+      "keyword": "グランド・セフト・オートVI』",
+      "watchlist": "public_topic",
+      "watchlistLabel": "総合話題",
       "rank": 16,
       "previousRank": null,
       "rankChange": null,
@@ -1608,130 +1361,24 @@
       "evidenceChange": null,
       "topicSourceCount": 1,
       "topicSources": [
-        "スポーツ"
-      ],
-      "realtimeCount": null,
-      "capturedAt": "2026-12-19T17:57:00+09:00",
-      "series": [
-        {
-          "time": "17:57",
-          "score": 60
-        }
-      ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E9%81%B8%E6%89%8B%E3%81%AB%E3%81%AF%E5%A4%B1%E6%95%97%E3%81%95%E3%81%9B%E3%81%A6"
-    },
-    {
-      "id": "9c0579f5b671",
-      "keyword": "住宅ローン",
-      "watchlist": "public_topic",
-      "watchlistLabel": "ビジネス",
-      "rank": 15,
-      "previousRank": 11,
-      "rankChange": -4,
-      "score": 58,
-      "previousScore": 66,
-      "scoreChange": -8,
-      "yesterdayScore": null,
-      "yesterdayChange": null,
-      "direction": "down",
-      "trendStatus": "actual_topic",
-      "appearCount": 2,
-      "signalType": "topic_trend",
-      "evidenceCount": 1,
-      "previousEvidenceCount": 1,
-      "evidenceChange": 0,
-      "topicSourceCount": 1,
-      "topicSources": [
-        "ビジネス"
-      ],
-      "realtimeCount": null,
-      "capturedAt": "2026-12-19T17:57:00+09:00",
-      "series": [
-        {
-          "time": "13:35",
-          "score": 66
-        },
-        {
-          "time": "17:57",
-          "score": 58
-        }
-      ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E4%BD%8F%E5%AE%85%E3%83%AD%E3%83%BC%E3%83%B3"
-    },
-    {
-      "id": "44be5eaf6135",
-      "keyword": "36万円超の折りたたみiPhone",
-      "watchlist": "public_topic",
-      "watchlistLabel": "総合話題",
-      "rank": 18,
-      "previousRank": null,
-      "rankChange": null,
-      "score": 58,
-      "previousScore": null,
-      "scoreChange": 58,
-      "yesterdayScore": null,
-      "yesterdayChange": null,
-      "direction": "new",
-      "trendStatus": "actual_topic",
-      "appearCount": 1,
-      "signalType": "topic_trend",
-      "evidenceCount": 1,
-      "previousEvidenceCount": null,
-      "evidenceChange": null,
-      "topicSourceCount": 1,
-      "topicSources": [
         "総合話題"
       ],
       "realtimeCount": null,
-      "capturedAt": "2026-12-19T17:57:00+09:00",
+      "capturedAt": "2026-12-20T07:50:00+09:00",
       "series": [
         {
-          "time": "17:57",
-          "score": 58
+          "time": "07:50",
+          "score": 60
         }
       ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=36%E4%B8%87%E5%86%86%E8%B6%85%E3%81%AE%E6%8A%98%E3%82%8A%E3%81%9F%E3%81%9F%E3%81%BFiPhone"
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%89%E3%83%BB%E3%82%BB%E3%83%95%E3%83%88%E3%83%BB%E3%82%AA%E3%83%BC%E3%83%88VI%E3%80%8F"
     },
     {
-      "id": "60dac6a218b1",
-      "keyword": "神戸 vs 横浜FMの試合結果・データ",
-      "watchlist": "public_topic",
-      "watchlistLabel": "スポーツ",
-      "rank": 18,
-      "previousRank": null,
-      "rankChange": null,
-      "score": 58,
-      "previousScore": null,
-      "scoreChange": 58,
-      "yesterdayScore": null,
-      "yesterdayChange": null,
-      "direction": "new",
-      "trendStatus": "actual_topic",
-      "appearCount": 1,
-      "signalType": "topic_trend",
-      "evidenceCount": 1,
-      "previousEvidenceCount": null,
-      "evidenceChange": null,
-      "topicSourceCount": 1,
-      "topicSources": [
-        "スポーツ"
-      ],
-      "realtimeCount": null,
-      "capturedAt": "2026-12-19T17:57:00+09:00",
-      "series": [
-        {
-          "time": "17:57",
-          "score": 58
-        }
-      ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E7%A5%9E%E6%88%B8%20vs%20%E6%A8%AA%E6%B5%9CFM%E3%81%AE%E8%A9%A6%E5%90%88%E7%B5%90%E6%9E%9C%E3%83%BB%E3%83%87%E3%83%BC%E3%82%BF"
-    },
-    {
-      "id": "33514b9c72e7",
-      "keyword": "《ソニー65万円ウォークマン》最上位機",
+      "id": "041c03200a33",
+      "keyword": "AI出遅れApple",
       "watchlist": "public_topic",
       "watchlistLabel": "テクノロジー",
-      "rank": 18,
+      "rank": 16,
       "previousRank": null,
       "rankChange": null,
       "score": 58,
@@ -1751,18 +1398,120 @@
         "テクノロジー"
       ],
       "realtimeCount": null,
-      "capturedAt": "2026-12-19T17:57:00+09:00",
+      "capturedAt": "2026-12-20T07:50:00+09:00",
       "series": [
         {
-          "time": "17:57",
+          "time": "07:50",
           "score": 58
         }
       ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E3%80%8A%E3%82%BD%E3%83%8B%E3%83%BC65%E4%B8%87%E5%86%86%E3%82%A6%E3%82%A9%E3%83%BC%E3%82%AF%E3%83%9E%E3%83%B3%E3%80%8B%E6%9C%80%E4%B8%8A%E4%BD%8D%E6%A9%9F"
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=AI%E5%87%BA%E9%81%85%E3%82%8CApple"
     },
     {
-      "id": "dda6ee942d64",
-      "keyword": "内装は水平基調に一新",
+      "id": "b6d404a96f59",
+      "keyword": "iOS27.4でiPhone Duoのパスワード自動入力",
+      "watchlist": "public_topic",
+      "watchlistLabel": "総合話題",
+      "rank": 17,
+      "previousRank": null,
+      "rankChange": null,
+      "score": 58,
+      "previousScore": null,
+      "scoreChange": 58,
+      "yesterdayScore": null,
+      "yesterdayChange": null,
+      "direction": "new",
+      "trendStatus": "actual_topic",
+      "appearCount": 1,
+      "signalType": "topic_trend",
+      "evidenceCount": 1,
+      "previousEvidenceCount": null,
+      "evidenceChange": null,
+      "topicSourceCount": 1,
+      "topicSources": [
+        "総合話題"
+      ],
+      "realtimeCount": null,
+      "capturedAt": "2026-12-20T07:50:00+09:00",
+      "series": [
+        {
+          "time": "07:50",
+          "score": 58
+        }
+      ],
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=iOS27.4%E3%81%A7iPhone%20Duo%E3%81%AE%E3%83%91%E3%82%B9%E3%83%AF%E3%83%BC%E3%83%89%E8%87%AA%E5%8B%95%E5%85%A5%E5%8A%9B"
+    },
+    {
+      "id": "a85ca6c0602e",
+      "keyword": "坂元達裕",
+      "watchlist": "public_topic",
+      "watchlistLabel": "スポーツ",
+      "rank": 17,
+      "previousRank": null,
+      "rankChange": null,
+      "score": 58,
+      "previousScore": null,
+      "scoreChange": 58,
+      "yesterdayScore": null,
+      "yesterdayChange": null,
+      "direction": "new",
+      "trendStatus": "actual_topic",
+      "appearCount": 1,
+      "signalType": "topic_trend",
+      "evidenceCount": 1,
+      "previousEvidenceCount": null,
+      "evidenceChange": null,
+      "topicSourceCount": 1,
+      "topicSources": [
+        "スポーツ"
+      ],
+      "realtimeCount": null,
+      "capturedAt": "2026-12-20T07:50:00+09:00",
+      "series": [
+        {
+          "time": "07:50",
+          "score": 58
+        }
+      ],
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E5%9D%82%E5%85%83%E9%81%94%E8%A3%95"
+    },
+    {
+      "id": "83f6e28296f7",
+      "keyword": "トミーズ雅",
+      "watchlist": "public_topic",
+      "watchlistLabel": "テクノロジー",
+      "rank": 17,
+      "previousRank": null,
+      "rankChange": null,
+      "score": 58,
+      "previousScore": null,
+      "scoreChange": 58,
+      "yesterdayScore": null,
+      "yesterdayChange": null,
+      "direction": "new",
+      "trendStatus": "actual_topic",
+      "appearCount": 1,
+      "signalType": "topic_trend",
+      "evidenceCount": 1,
+      "previousEvidenceCount": null,
+      "evidenceChange": null,
+      "topicSourceCount": 1,
+      "topicSources": [
+        "テクノロジー"
+      ],
+      "realtimeCount": null,
+      "capturedAt": "2026-12-20T07:50:00+09:00",
+      "series": [
+        {
+          "time": "07:50",
+          "score": 58
+        }
+      ],
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E3%83%88%E3%83%9F%E3%83%BC%E3%82%BA%E9%9B%85"
+    },
+    {
+      "id": "c3ce0df9a27b",
+      "keyword": "［トキエア経営破綻］新潟県",
       "watchlist": "public_topic",
       "watchlistLabel": "ビジネス",
       "rank": 18,
@@ -1785,52 +1534,18 @@
         "ビジネス"
       ],
       "realtimeCount": null,
-      "capturedAt": "2026-12-19T17:57:00+09:00",
+      "capturedAt": "2026-12-20T07:50:00+09:00",
       "series": [
         {
-          "time": "17:57",
+          "time": "07:50",
           "score": 58
         }
       ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E5%86%85%E8%A3%85%E3%81%AF%E6%B0%B4%E5%B9%B3%E5%9F%BA%E8%AA%BF%E3%81%AB%E4%B8%80%E6%96%B0"
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%EF%BC%BB%E3%83%88%E3%82%AD%E3%82%A8%E3%82%A2%E7%B5%8C%E5%96%B6%E7%A0%B4%E7%B6%BB%EF%BC%BD%E6%96%B0%E6%BD%9F%E7%9C%8C"
     },
     {
-      "id": "8ba8a2984a89",
-      "keyword": "天の川銀河には1億個ものブラックホール",
-      "watchlist": "public_topic",
-      "watchlistLabel": "総合話題",
-      "rank": 19,
-      "previousRank": null,
-      "rankChange": null,
-      "score": 58,
-      "previousScore": null,
-      "scoreChange": 58,
-      "yesterdayScore": null,
-      "yesterdayChange": null,
-      "direction": "new",
-      "trendStatus": "actual_topic",
-      "appearCount": 1,
-      "signalType": "topic_trend",
-      "evidenceCount": 1,
-      "previousEvidenceCount": null,
-      "evidenceChange": null,
-      "topicSourceCount": 1,
-      "topicSources": [
-        "総合話題"
-      ],
-      "realtimeCount": null,
-      "capturedAt": "2026-12-19T17:57:00+09:00",
-      "series": [
-        {
-          "time": "17:57",
-          "score": 58
-        }
-      ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E5%A4%A9%E3%81%AE%E5%B7%9D%E9%8A%80%E6%B2%B3%E3%81%AB%E3%81%AF1%E5%84%84%E5%80%8B%E3%82%82%E3%81%AE%E3%83%96%E3%83%A9%E3%83%83%E3%82%AF%E3%83%9B%E3%83%BC%E3%83%AB"
-    },
-    {
-      "id": "851a959341f1",
-      "keyword": "空前メテオ",
+      "id": "131d6d398303",
+      "keyword": "浅田彰が選ぶ3展",
       "watchlist": "public_topic",
       "watchlistLabel": "エンタメ",
       "rank": 19,
@@ -1853,55 +1568,21 @@
         "エンタメ"
       ],
       "realtimeCount": null,
-      "capturedAt": "2026-12-19T17:57:00+09:00",
+      "capturedAt": "2026-12-20T07:50:00+09:00",
       "series": [
         {
-          "time": "17:57",
+          "time": "07:50",
           "score": 58
         }
       ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E7%A9%BA%E5%89%8D%E3%83%A1%E3%83%86%E3%82%AA"
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E6%B5%85%E7%94%B0%E5%BD%B0%E3%81%8C%E9%81%B8%E3%81%B63%E5%B1%95"
     },
     {
-      "id": "f545c3f3b277",
-      "keyword": "田口麗斗 レンジャーズと契約へ",
-      "watchlist": "public_topic",
-      "watchlistLabel": "スポーツ",
-      "rank": 20,
-      "previousRank": null,
-      "rankChange": null,
-      "score": 58,
-      "previousScore": null,
-      "scoreChange": 58,
-      "yesterdayScore": null,
-      "yesterdayChange": null,
-      "direction": "new",
-      "trendStatus": "actual_topic",
-      "appearCount": 1,
-      "signalType": "topic_trend",
-      "evidenceCount": 1,
-      "previousEvidenceCount": null,
-      "evidenceChange": null,
-      "topicSourceCount": 1,
-      "topicSources": [
-        "スポーツ"
-      ],
-      "realtimeCount": null,
-      "capturedAt": "2026-12-19T17:57:00+09:00",
-      "series": [
-        {
-          "time": "17:57",
-          "score": 58
-        }
-      ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E7%94%B0%E5%8F%A3%E9%BA%97%E6%96%97%20%E3%83%AC%E3%83%B3%E3%82%B8%E3%83%A3%E3%83%BC%E3%82%BA%E3%81%A8%E5%A5%91%E7%B4%84%E3%81%B8"
-    },
-    {
-      "id": "c61abcc54a94",
-      "keyword": "泥臭さゼロ",
+      "id": "69f025f5e788",
+      "keyword": "北陸新幹線",
       "watchlist": "public_topic",
       "watchlistLabel": "ビジネス",
-      "rank": 20,
+      "rank": 19,
       "previousRank": null,
       "rankChange": null,
       "score": 58,
@@ -1921,55 +1602,21 @@
         "ビジネス"
       ],
       "realtimeCount": null,
-      "capturedAt": "2026-12-19T17:57:00+09:00",
+      "capturedAt": "2026-12-20T07:50:00+09:00",
       "series": [
         {
-          "time": "17:57",
+          "time": "07:50",
           "score": 58
         }
       ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E6%B3%A5%E8%87%AD%E3%81%95%E3%82%BC%E3%83%AD"
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E5%8C%97%E9%99%B8%E6%96%B0%E5%B9%B9%E7%B7%9A"
     },
     {
-      "id": "05fadab2a3a5",
-      "keyword": "明治大",
-      "watchlist": "public_topic",
-      "watchlistLabel": "スポーツ",
-      "rank": 21,
-      "previousRank": null,
-      "rankChange": null,
-      "score": 58,
-      "previousScore": null,
-      "scoreChange": 58,
-      "yesterdayScore": null,
-      "yesterdayChange": null,
-      "direction": "new",
-      "trendStatus": "actual_topic",
-      "appearCount": 1,
-      "signalType": "topic_trend",
-      "evidenceCount": 1,
-      "previousEvidenceCount": null,
-      "evidenceChange": null,
-      "topicSourceCount": 1,
-      "topicSources": [
-        "スポーツ"
-      ],
-      "realtimeCount": null,
-      "capturedAt": "2026-12-19T17:57:00+09:00",
-      "series": [
-        {
-          "time": "17:57",
-          "score": 58
-        }
-      ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E6%98%8E%E6%B2%BB%E5%A4%A7"
-    },
-    {
-      "id": "900acdc2ad14",
-      "keyword": "Google 検索」",
+      "id": "e339d0e06345",
+      "keyword": "｢万策尽きてから",
       "watchlist": "public_topic",
       "watchlistLabel": "テクノロジー",
-      "rank": 21,
+      "rank": 20,
       "previousRank": null,
       "rankChange": null,
       "score": 58,
@@ -1989,143 +1636,29 @@
         "テクノロジー"
       ],
       "realtimeCount": null,
-      "capturedAt": "2026-12-19T17:57:00+09:00",
+      "capturedAt": "2026-12-20T07:50:00+09:00",
       "series": [
         {
-          "time": "17:57",
+          "time": "07:50",
           "score": 58
         }
       ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=Google%20%E6%A4%9C%E7%B4%A2%E3%80%8D"
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%EF%BD%A2%E4%B8%87%E7%AD%96%E5%B0%BD%E3%81%8D%E3%81%A6%E3%81%8B%E3%82%89"
     },
     {
-      "id": "5ceb33008201",
-      "keyword": "置き配後の盗難",
-      "watchlist": "public_topic",
-      "watchlistLabel": "ビジネス",
-      "rank": 21,
-      "previousRank": null,
-      "rankChange": null,
-      "score": 58,
-      "previousScore": null,
-      "scoreChange": 58,
-      "yesterdayScore": null,
-      "yesterdayChange": null,
-      "direction": "new",
-      "trendStatus": "actual_topic",
-      "appearCount": 1,
-      "signalType": "topic_trend",
-      "evidenceCount": 1,
-      "previousEvidenceCount": null,
-      "evidenceChange": null,
-      "topicSourceCount": 1,
-      "topicSources": [
-        "ビジネス"
-      ],
-      "realtimeCount": null,
-      "capturedAt": "2026-12-19T17:57:00+09:00",
-      "series": [
-        {
-          "time": "17:57",
-          "score": 58
-        }
-      ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E7%BD%AE%E3%81%8D%E9%85%8D%E5%BE%8C%E3%81%AE%E7%9B%97%E9%9B%A3"
-    },
-    {
-      "id": "d4aaa111e7b0",
-      "keyword": "箱根駅伝",
-      "watchlist": "public_topic",
-      "watchlistLabel": "スポーツ",
-      "rank": 23,
-      "previousRank": null,
-      "rankChange": null,
-      "score": 58,
-      "previousScore": null,
-      "scoreChange": 58,
-      "yesterdayScore": null,
-      "yesterdayChange": null,
-      "direction": "new",
-      "trendStatus": "actual_topic",
-      "appearCount": 1,
-      "signalType": "topic_trend",
-      "evidenceCount": 1,
-      "previousEvidenceCount": null,
-      "evidenceChange": null,
-      "topicSourceCount": 1,
-      "topicSources": [
-        "スポーツ"
-      ],
-      "realtimeCount": null,
-      "capturedAt": "2026-12-19T17:57:00+09:00",
-      "series": [
-        {
-          "time": "17:57",
-          "score": 58
-        }
-      ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E7%AE%B1%E6%A0%B9%E9%A7%85%E4%BC%9D"
-    },
-    {
-      "id": "a7d59e7c0921",
-      "keyword": "生成AI",
+      "id": "b7b8d8d86ed0",
+      "keyword": "iOS 27.3のSafariに隠れた新設定",
       "watchlist": "public_topic",
       "watchlistLabel": "テクノロジー",
-      "rank": 23,
-      "previousRank": 8,
-      "rankChange": -15,
+      "rank": 22,
+      "previousRank": 13,
+      "rankChange": -9,
       "score": 58,
-      "previousScore": 76,
-      "scoreChange": -18,
-      "yesterdayScore": 96,
-      "yesterdayChange": -38,
+      "previousScore": 64,
+      "scoreChange": -6,
+      "yesterdayScore": 64,
+      "yesterdayChange": -6,
       "direction": "down",
-      "trendStatus": "actual_topic",
-      "appearCount": 4,
-      "signalType": "topic_trend",
-      "evidenceCount": 1,
-      "previousEvidenceCount": 1,
-      "evidenceChange": 0,
-      "topicSourceCount": 1,
-      "topicSources": [
-        "テクノロジー"
-      ],
-      "realtimeCount": null,
-      "capturedAt": "2026-12-19T17:57:00+09:00",
-      "series": [
-        {
-          "time": "20:27",
-          "score": 66
-        },
-        {
-          "time": "18:15",
-          "score": 96
-        },
-        {
-          "time": "08:25",
-          "score": 76
-        },
-        {
-          "time": "17:57",
-          "score": 58
-        }
-      ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E7%94%9F%E6%88%90AI"
-    },
-    {
-      "id": "ee283f4a3dc7",
-      "keyword": "Muse Charm」",
-      "watchlist": "public_topic",
-      "watchlistLabel": "テクノロジー",
-      "rank": 24,
-      "previousRank": 23,
-      "rankChange": -1,
-      "score": 58,
-      "previousScore": 58,
-      "scoreChange": 0,
-      "yesterdayScore": null,
-      "yesterdayChange": null,
-      "direction": "flat",
       "trendStatus": "actual_topic",
       "appearCount": 2,
       "signalType": "topic_trend",
@@ -2137,25 +1670,25 @@
         "テクノロジー"
       ],
       "realtimeCount": null,
-      "capturedAt": "2026-12-19T17:57:00+09:00",
+      "capturedAt": "2026-12-20T07:50:00+09:00",
       "series": [
         {
-          "time": "08:25",
-          "score": 58
+          "time": "17:57",
+          "score": 64
         },
         {
-          "time": "17:57",
+          "time": "07:50",
           "score": 58
         }
       ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=Muse%20Charm%E3%80%8D"
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=iOS%2027.3%E3%81%AESafari%E3%81%AB%E9%9A%A0%E3%82%8C%E3%81%9F%E6%96%B0%E8%A8%AD%E5%AE%9A"
     },
     {
-      "id": "4aaddd3a5690",
-      "keyword": "岡崎慎司氏の引退試合に豪華OB",
+      "id": "491475bb5471",
+      "keyword": "埼玉パナソニックワイルドナイツ",
       "watchlist": "public_topic",
       "watchlistLabel": "スポーツ",
-      "rank": 25,
+      "rank": 23,
       "previousRank": null,
       "rankChange": null,
       "score": 58,
@@ -2175,22 +1708,556 @@
         "スポーツ"
       ],
       "realtimeCount": null,
-      "capturedAt": "2026-12-19T17:57:00+09:00",
+      "capturedAt": "2026-12-20T07:50:00+09:00",
+      "series": [
+        {
+          "time": "07:50",
+          "score": 58
+        }
+      ],
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E5%9F%BC%E7%8E%89%E3%83%91%E3%83%8A%E3%82%BD%E3%83%8B%E3%83%83%E3%82%AF%E3%83%AF%E3%82%A4%E3%83%AB%E3%83%89%E3%83%8A%E3%82%A4%E3%83%84"
+    },
+    {
+      "id": "dfce31fd4c0e",
+      "keyword": "曽野舜太",
+      "watchlist": "public_topic",
+      "watchlistLabel": "エンタメ",
+      "rank": 23,
+      "previousRank": null,
+      "rankChange": null,
+      "score": 58,
+      "previousScore": null,
+      "scoreChange": 58,
+      "yesterdayScore": null,
+      "yesterdayChange": null,
+      "direction": "new",
+      "trendStatus": "actual_topic",
+      "appearCount": 1,
+      "signalType": "topic_trend",
+      "evidenceCount": 1,
+      "previousEvidenceCount": null,
+      "evidenceChange": null,
+      "topicSourceCount": 1,
+      "topicSources": [
+        "エンタメ"
+      ],
+      "realtimeCount": null,
+      "capturedAt": "2026-12-20T07:50:00+09:00",
+      "series": [
+        {
+          "time": "07:50",
+          "score": 58
+        }
+      ],
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E6%9B%BD%E9%87%8E%E8%88%9C%E5%A4%AA"
+    },
+    {
+      "id": "6b8e882b8e03",
+      "keyword": "大谷翔平",
+      "watchlist": "public_topic",
+      "watchlistLabel": "スポーツ",
+      "rank": 24,
+      "previousRank": 19,
+      "rankChange": -5,
+      "score": 58,
+      "previousScore": 78,
+      "scoreChange": -20,
+      "yesterdayScore": 78,
+      "yesterdayChange": -20,
+      "direction": "down",
+      "trendStatus": "actual_topic",
+      "appearCount": 328,
+      "signalType": "topic_trend",
+      "evidenceCount": 1,
+      "previousEvidenceCount": 1,
+      "evidenceChange": 0,
+      "topicSourceCount": 1,
+      "topicSources": [
+        "スポーツ"
+      ],
+      "realtimeCount": null,
+      "capturedAt": "2026-12-20T07:50:00+09:00",
+      "series": [
+        {
+          "time": "20:27",
+          "score": 69
+        },
+        {
+          "time": "10:46",
+          "score": 96
+        },
+        {
+          "time": "05:11",
+          "score": 59
+        },
+        {
+          "time": "20:08",
+          "score": 59
+        },
+        {
+          "time": "17:57",
+          "score": 78
+        },
+        {
+          "time": "07:50",
+          "score": 58
+        }
+      ],
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E5%A4%A7%E8%B0%B7%E7%BF%94%E5%B9%B3"
+    },
+    {
+      "id": "ddba2c9277cd",
+      "keyword": "Gemini",
+      "watchlist": "public_topic",
+      "watchlistLabel": "テクノロジー",
+      "rank": 24,
+      "previousRank": 19,
+      "rankChange": -5,
+      "score": 58,
+      "previousScore": 64,
+      "scoreChange": -6,
+      "yesterdayScore": null,
+      "yesterdayChange": null,
+      "direction": "down",
+      "trendStatus": "actual_topic",
+      "appearCount": 60,
+      "signalType": "topic_trend",
+      "evidenceCount": 1,
+      "previousEvidenceCount": 1,
+      "evidenceChange": 0,
+      "topicSourceCount": 1,
+      "topicSources": [
+        "テクノロジー"
+      ],
+      "realtimeCount": null,
+      "capturedAt": "2026-12-20T07:50:00+09:00",
+      "series": [
+        {
+          "time": "13:35",
+          "score": 79
+        },
+        {
+          "time": "20:08",
+          "score": 58
+        },
+        {
+          "time": "23:55",
+          "score": 95
+        },
+        {
+          "time": "18:08",
+          "score": 59
+        },
+        {
+          "time": "08:24",
+          "score": 64
+        },
+        {
+          "time": "07:50",
+          "score": 58
+        }
+      ],
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=Gemini"
+    },
+    {
+      "id": "dbe0cdd16feb",
+      "keyword": "前回高校最高記録で初Vの学法石川",
+      "watchlist": "public_topic",
+      "watchlistLabel": "総合話題",
+      "rank": 26,
+      "previousRank": null,
+      "rankChange": null,
+      "score": 58,
+      "previousScore": null,
+      "scoreChange": 58,
+      "yesterdayScore": null,
+      "yesterdayChange": null,
+      "direction": "new",
+      "trendStatus": "actual_topic",
+      "appearCount": 1,
+      "signalType": "topic_trend",
+      "evidenceCount": 1,
+      "previousEvidenceCount": null,
+      "evidenceChange": null,
+      "topicSourceCount": 1,
+      "topicSources": [
+        "総合話題"
+      ],
+      "realtimeCount": null,
+      "capturedAt": "2026-12-20T07:50:00+09:00",
+      "series": [
+        {
+          "time": "07:50",
+          "score": 58
+        }
+      ],
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E5%89%8D%E5%9B%9E%E9%AB%98%E6%A0%A1%E6%9C%80%E9%AB%98%E8%A8%98%E9%8C%B2%E3%81%A7%E5%88%9DV%E3%81%AE%E5%AD%A6%E6%B3%95%E7%9F%B3%E5%B7%9D"
+    },
+    {
+      "id": "dda6ee942d64",
+      "keyword": "内装は水平基調に一新",
+      "watchlist": "public_topic",
+      "watchlistLabel": "ビジネス",
+      "rank": 26,
+      "previousRank": 18,
+      "rankChange": -8,
+      "score": 58,
+      "previousScore": 58,
+      "scoreChange": 0,
+      "yesterdayScore": 58,
+      "yesterdayChange": 0,
+      "direction": "flat",
+      "trendStatus": "actual_topic",
+      "appearCount": 2,
+      "signalType": "topic_trend",
+      "evidenceCount": 1,
+      "previousEvidenceCount": 1,
+      "evidenceChange": 0,
+      "topicSourceCount": 1,
+      "topicSources": [
+        "ビジネス"
+      ],
+      "realtimeCount": null,
+      "capturedAt": "2026-12-20T07:50:00+09:00",
       "series": [
         {
           "time": "17:57",
           "score": 58
+        },
+        {
+          "time": "07:50",
+          "score": 58
         }
       ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E5%B2%A1%E5%B4%8E%E6%85%8E%E5%8F%B8%E6%B0%8F%E3%81%AE%E5%BC%95%E9%80%80%E8%A9%A6%E5%90%88%E3%81%AB%E8%B1%AA%E8%8F%AFOB"
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E5%86%85%E8%A3%85%E3%81%AF%E6%B0%B4%E5%B9%B3%E5%9F%BA%E8%AA%BF%E3%81%AB%E4%B8%80%E6%96%B0"
+    },
+    {
+      "id": "500f6a41901b",
+      "keyword": "２０２３年に廃部の日大アメフト部",
+      "watchlist": "public_topic",
+      "watchlistLabel": "総合話題",
+      "rank": 27,
+      "previousRank": null,
+      "rankChange": null,
+      "score": 58,
+      "previousScore": null,
+      "scoreChange": 58,
+      "yesterdayScore": null,
+      "yesterdayChange": null,
+      "direction": "new",
+      "trendStatus": "actual_topic",
+      "appearCount": 1,
+      "signalType": "topic_trend",
+      "evidenceCount": 1,
+      "previousEvidenceCount": null,
+      "evidenceChange": null,
+      "topicSourceCount": 1,
+      "topicSources": [
+        "総合話題"
+      ],
+      "realtimeCount": null,
+      "capturedAt": "2026-12-20T07:50:00+09:00",
+      "series": [
+        {
+          "time": "07:50",
+          "score": 58
+        }
+      ],
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%EF%BC%92%EF%BC%90%EF%BC%92%EF%BC%93%E5%B9%B4%E3%81%AB%E5%BB%83%E9%83%A8%E3%81%AE%E6%97%A5%E5%A4%A7%E3%82%A2%E3%83%A1%E3%83%95%E3%83%88%E9%83%A8"
+    },
+    {
+      "id": "50d9d3eb1e12",
+      "keyword": "全日本選手権 男子4強出揃う",
+      "watchlist": "public_topic",
+      "watchlistLabel": "スポーツ",
+      "rank": 27,
+      "previousRank": 11,
+      "rankChange": -16,
+      "score": 58,
+      "previousScore": 70,
+      "scoreChange": -12,
+      "yesterdayScore": 70,
+      "yesterdayChange": -12,
+      "direction": "down",
+      "trendStatus": "actual_topic",
+      "appearCount": 2,
+      "signalType": "topic_trend",
+      "evidenceCount": 1,
+      "previousEvidenceCount": 1,
+      "evidenceChange": 0,
+      "topicSourceCount": 1,
+      "topicSources": [
+        "スポーツ"
+      ],
+      "realtimeCount": null,
+      "capturedAt": "2026-12-20T07:50:00+09:00",
+      "series": [
+        {
+          "time": "08:25",
+          "score": 70
+        },
+        {
+          "time": "07:50",
+          "score": 58
+        }
+      ],
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E5%85%A8%E6%97%A5%E6%9C%AC%E9%81%B8%E6%89%8B%E6%A8%A9%20%E7%94%B7%E5%AD%904%E5%BC%B7%E5%87%BA%E6%8F%83%E3%81%86"
+    },
+    {
+      "id": "c7c828a4ad63",
+      "keyword": "おじさん構文",
+      "watchlist": "sns_platform",
+      "watchlistLabel": "SNSトレンド",
+      "rank": 15,
+      "previousRank": 15,
+      "rankChange": 0,
+      "score": 53,
+      "previousScore": 52,
+      "scoreChange": 1,
+      "yesterdayScore": 52,
+      "yesterdayChange": 1,
+      "direction": "flat",
+      "trendStatus": "flat",
+      "appearCount": 5,
+      "signalType": "discovered_phrase",
+      "evidenceCount": 3,
+      "previousEvidenceCount": 3,
+      "evidenceChange": 0,
+      "topicSourceCount": null,
+      "topicSources": null,
+      "realtimeCount": null,
+      "capturedAt": "2026-12-20T07:50:00+09:00",
+      "series": [
+        {
+          "time": "18:59",
+          "score": 49
+        },
+        {
+          "time": "17:55",
+          "score": 50
+        },
+        {
+          "time": "18:23",
+          "score": 51
+        },
+        {
+          "time": "08:25",
+          "score": 52
+        },
+        {
+          "time": "07:50",
+          "score": 53
+        }
+      ],
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E3%81%8A%E3%81%98%E3%81%95%E3%82%93%E6%A7%8B%E6%96%87"
+    },
+    {
+      "id": "e0f4c498f3c1",
+      "keyword": "ダイアモンドを掘るミーム",
+      "watchlist": "sns_platform",
+      "watchlistLabel": "SNSトレンド",
+      "rank": 18,
+      "previousRank": 18,
+      "rankChange": 0,
+      "score": 45,
+      "previousScore": 45,
+      "scoreChange": 0,
+      "yesterdayScore": 45,
+      "yesterdayChange": 0,
+      "direction": "flat",
+      "trendStatus": "flat",
+      "appearCount": 6,
+      "signalType": "discovered_phrase",
+      "evidenceCount": 2,
+      "previousEvidenceCount": 2,
+      "evidenceChange": 0,
+      "topicSourceCount": null,
+      "topicSources": null,
+      "realtimeCount": null,
+      "capturedAt": "2026-12-20T07:50:00+09:00",
+      "series": [
+        {
+          "time": "10:31",
+          "score": 41
+        },
+        {
+          "time": "18:59",
+          "score": 42
+        },
+        {
+          "time": "17:55",
+          "score": 43
+        },
+        {
+          "time": "18:23",
+          "score": 44
+        },
+        {
+          "time": "08:25",
+          "score": 45
+        },
+        {
+          "time": "07:50",
+          "score": 45
+        }
+      ],
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E3%83%80%E3%82%A4%E3%82%A2%E3%83%A2%E3%83%B3%E3%83%89%E3%82%92%E6%8E%98%E3%82%8B%E3%83%9F%E3%83%BC%E3%83%A0"
+    },
+    {
+      "id": "df69d5eb7c4b",
+      "keyword": "あほぽてチャレンジ",
+      "watchlist": "sns_platform",
+      "watchlistLabel": "SNSトレンド",
+      "rank": 18,
+      "previousRank": 18,
+      "rankChange": 0,
+      "score": 45,
+      "previousScore": 44,
+      "scoreChange": 1,
+      "yesterdayScore": 44,
+      "yesterdayChange": 1,
+      "direction": "flat",
+      "trendStatus": "flat",
+      "appearCount": 5,
+      "signalType": "discovered_phrase",
+      "evidenceCount": 2,
+      "previousEvidenceCount": 2,
+      "evidenceChange": 0,
+      "topicSourceCount": null,
+      "topicSources": null,
+      "realtimeCount": null,
+      "capturedAt": "2026-12-20T07:50:00+09:00",
+      "series": [
+        {
+          "time": "10:31",
+          "score": 41
+        },
+        {
+          "time": "18:59",
+          "score": 42
+        },
+        {
+          "time": "18:23",
+          "score": 43
+        },
+        {
+          "time": "08:25",
+          "score": 44
+        },
+        {
+          "time": "07:50",
+          "score": 45
+        }
+      ],
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E3%81%82%E3%81%BB%E3%81%BD%E3%81%A6%E3%83%81%E3%83%A3%E3%83%AC%E3%83%B3%E3%82%B8"
+    },
+    {
+      "id": "c684a14aedd1",
+      "keyword": "どれみにょんダンスチャレンジ",
+      "watchlist": "sns_platform",
+      "watchlistLabel": "SNSトレンド",
+      "rank": 18,
+      "previousRank": 18,
+      "rankChange": 0,
+      "score": 45,
+      "previousScore": 44,
+      "scoreChange": 1,
+      "yesterdayScore": 44,
+      "yesterdayChange": 1,
+      "direction": "flat",
+      "trendStatus": "flat",
+      "appearCount": 5,
+      "signalType": "discovered_phrase",
+      "evidenceCount": 2,
+      "previousEvidenceCount": 2,
+      "evidenceChange": 0,
+      "topicSourceCount": null,
+      "topicSources": null,
+      "realtimeCount": null,
+      "capturedAt": "2026-12-20T07:50:00+09:00",
+      "series": [
+        {
+          "time": "10:31",
+          "score": 41
+        },
+        {
+          "time": "18:59",
+          "score": 42
+        },
+        {
+          "time": "18:23",
+          "score": 43
+        },
+        {
+          "time": "08:25",
+          "score": 44
+        },
+        {
+          "time": "07:50",
+          "score": 45
+        }
+      ],
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E3%81%A9%E3%82%8C%E3%81%BF%E3%81%AB%E3%82%87%E3%82%93%E3%83%80%E3%83%B3%E3%82%B9%E3%83%81%E3%83%A3%E3%83%AC%E3%83%B3%E3%82%B8"
+    },
+    {
+      "id": "d019d89fee67",
+      "keyword": "Jリーグ",
+      "watchlist": "sns_platform",
+      "watchlistLabel": "SNSトレンド",
+      "rank": 18,
+      "previousRank": 18,
+      "rankChange": 0,
+      "score": 45,
+      "previousScore": 45,
+      "scoreChange": 0,
+      "yesterdayScore": 45,
+      "yesterdayChange": 0,
+      "direction": "flat",
+      "trendStatus": "flat",
+      "appearCount": 14,
+      "signalType": "discovered_phrase",
+      "evidenceCount": 2,
+      "previousEvidenceCount": 2,
+      "evidenceChange": 0,
+      "topicSourceCount": null,
+      "topicSources": null,
+      "realtimeCount": null,
+      "capturedAt": "2026-12-20T07:50:00+09:00",
+      "series": [
+        {
+          "time": "21:50",
+          "score": 45
+        },
+        {
+          "time": "13:35",
+          "score": 45
+        },
+        {
+          "time": "18:59",
+          "score": 45
+        },
+        {
+          "time": "18:23",
+          "score": 45
+        },
+        {
+          "time": "08:25",
+          "score": 45
+        },
+        {
+          "time": "07:50",
+          "score": 45
+        }
+      ],
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=J%E3%83%AA%E3%83%BC%E3%82%B0"
     }
   ],
   "localObservations": [
     {
-      "id": "c083281ad976",
-      "keyword": "霧島温泉市場は12",
+      "id": "9b69890f1f30",
+      "keyword": "お店と施設の営業時間一覧大空食堂は9時オープンに",
       "query": "KagoshimaniaX 鹿児島 グルメ イベント SNS",
-      "sourceHeadline": "観光施設の年末年始の休業まとめ2026-2027｜霧島温泉市場は12/30〜1/2がお休み",
+      "sourceHeadline": "お店と施設の営業時間一覧（2026年12月1日〜）大空食堂は9時オープンに",
       "sourceLabel": "KagoshimaniaX",
       "observationSeed": "KagoshimaniaX",
       "localSection": "local_media",
@@ -2211,21 +2278,21 @@
       "previousEvidenceCount": null,
       "evidenceChange": null,
       "realtimeCount": null,
-      "capturedAt": "2026-12-19T17:57:00+09:00",
+      "capturedAt": "2026-12-20T07:50:00+09:00",
       "series": [
         {
-          "time": "17:57",
+          "time": "07:50",
           "score": 78
         }
       ],
-      "observeUrl": "https://kagoshimaniax.com/kirishima-nenmatsunenshi-kanko-2026-2027/",
-      "evidenceUrl": "https://search.yahoo.co.jp/realtime/search?p=%E9%9C%A7%E5%B3%B6%E6%B8%A9%E6%B3%89%E5%B8%82%E5%A0%B4%E3%81%AF12"
+      "observeUrl": "https://kagoshimaniax.com/kagoshima-airport-shop-hours-202612/",
+      "evidenceUrl": "https://search.yahoo.co.jp/realtime/search?p=%E3%81%8A%E5%BA%97%E3%81%A8%E6%96%BD%E8%A8%AD%E3%81%AE%E5%96%B6%E6%A5%AD%E6%99%82%E9%96%93%E4%B8%80%E8%A6%A7%E5%A4%A7%E7%A9%BA%E9%A3%9F%E5%A0%82%E3%81%AF9%E6%99%82%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%E3%81%AB"
     },
     {
-      "id": "dea127f6a02a",
-      "keyword": "虎っ鶏屋 IL PACIOCCONE",
+      "id": "aad2cf258bd7",
+      "keyword": "加治屋町ぶえんもゆかり２０２６年末情報を大人気とろ鯖定食とともに",
       "query": "KagoshimaniaX 鹿児島 グルメ イベント SNS",
-      "sourceHeadline": "大黒町「虎っ鶏屋 IL PACIOCCONE」でおしゃボリュームガパオライスとプリン！",
+      "sourceHeadline": "加治屋町ぶえんもゆかり２０２６年末情報を大人気とろ鯖定食とともに",
       "sourceLabel": "KagoshimaniaX",
       "observationSeed": "KagoshimaniaX",
       "localSection": "local_media",
@@ -2246,15 +2313,15 @@
       "previousEvidenceCount": null,
       "evidenceChange": null,
       "realtimeCount": null,
-      "capturedAt": "2026-12-19T17:57:00+09:00",
+      "capturedAt": "2026-12-20T07:50:00+09:00",
       "series": [
         {
-          "time": "17:57",
+          "time": "07:50",
           "score": 78
         }
       ],
-      "observeUrl": "https://kagoshimaniax.com/open-ilpacioccone/",
-      "evidenceUrl": "https://search.yahoo.co.jp/realtime/search?p=%E8%99%8E%E3%81%A3%E9%B6%8F%E5%B1%8B%20IL%20PACIOCCONE"
+      "observeUrl": "https://kagoshimaniax.com/buenmoyukari2026/",
+      "evidenceUrl": "https://search.yahoo.co.jp/realtime/search?p=%E5%8A%A0%E6%B2%BB%E5%B1%8B%E7%94%BA%E3%81%B6%E3%81%88%E3%82%93%E3%82%82%E3%82%86%E3%81%8B%E3%82%8A%EF%BC%92%EF%BC%90%EF%BC%92%EF%BC%96%E5%B9%B4%E6%9C%AB%E6%83%85%E5%A0%B1%E3%82%92%E5%A4%A7%E4%BA%BA%E6%B0%97%E3%81%A8%E3%82%8D%E9%AF%96%E5%AE%9A%E9%A3%9F%E3%81%A8%E3%81%A8%E3%82%82%E3%81%AB"
     },
     {
       "id": "bfa1e0d8adc3",
@@ -2280,7 +2347,7 @@
       "previousEvidenceCount": 1,
       "evidenceChange": 0,
       "realtimeCount": null,
-      "capturedAt": "2026-12-19T17:57:00+09:00",
+      "capturedAt": "2026-12-20T07:50:00+09:00",
       "series": [
         {
           "time": "18:15",
@@ -2292,6 +2359,10 @@
         },
         {
           "time": "17:57",
+          "score": 77
+        },
+        {
+          "time": "07:50",
           "score": 77
         }
       ],
@@ -2322,7 +2393,7 @@
       "previousEvidenceCount": 1,
       "evidenceChange": 0,
       "realtimeCount": null,
-      "capturedAt": "2026-12-19T17:57:00+09:00",
+      "capturedAt": "2026-12-20T07:50:00+09:00",
       "series": [
         {
           "time": "08:25",
@@ -2330,6 +2401,10 @@
         },
         {
           "time": "17:57",
+          "score": 77
+        },
+        {
+          "time": "07:50",
           "score": 77
         }
       ],
@@ -2351,19 +2426,23 @@
         "観光"
       ],
       "score": 77,
-      "previousScore": null,
-      "scoreChange": 77,
-      "direction": "new",
-      "trendStatus": "candidate",
+      "previousScore": 77,
+      "scoreChange": 0,
+      "direction": "flat",
+      "trendStatus": "flat",
       "signalType": "local_observation",
       "evidenceCount": 1,
-      "previousEvidenceCount": null,
-      "evidenceChange": null,
+      "previousEvidenceCount": 1,
+      "evidenceChange": 0,
       "realtimeCount": null,
-      "capturedAt": "2026-12-19T17:57:00+09:00",
+      "capturedAt": "2026-12-20T07:50:00+09:00",
       "series": [
         {
           "time": "17:57",
+          "score": 77
+        },
+        {
+          "time": "07:50",
           "score": 77
         }
       ],
@@ -2385,19 +2464,23 @@
         "観光"
       ],
       "score": 77,
-      "previousScore": null,
-      "scoreChange": 77,
-      "direction": "new",
-      "trendStatus": "candidate",
+      "previousScore": 77,
+      "scoreChange": 0,
+      "direction": "flat",
+      "trendStatus": "flat",
       "signalType": "local_observation",
       "evidenceCount": 1,
-      "previousEvidenceCount": null,
-      "evidenceChange": null,
+      "previousEvidenceCount": 1,
+      "evidenceChange": 0,
       "realtimeCount": null,
-      "capturedAt": "2026-12-19T17:57:00+09:00",
+      "capturedAt": "2026-12-20T07:50:00+09:00",
       "series": [
         {
           "time": "17:57",
+          "score": 77
+        },
+        {
+          "time": "07:50",
           "score": 77
         }
       ],
@@ -2419,19 +2502,23 @@
         "生活"
       ],
       "score": 77,
-      "previousScore": null,
-      "scoreChange": 77,
-      "direction": "new",
-      "trendStatus": "candidate",
+      "previousScore": 77,
+      "scoreChange": 0,
+      "direction": "flat",
+      "trendStatus": "flat",
       "signalType": "local_observation",
       "evidenceCount": 1,
-      "previousEvidenceCount": null,
-      "evidenceChange": null,
+      "previousEvidenceCount": 1,
+      "evidenceChange": 0,
       "realtimeCount": null,
-      "capturedAt": "2026-12-19T17:57:00+09:00",
+      "capturedAt": "2026-12-20T07:50:00+09:00",
       "series": [
         {
           "time": "17:57",
+          "score": 77
+        },
+        {
+          "time": "07:50",
           "score": 77
         }
       ],
@@ -2453,6 +2540,44 @@
         "生活"
       ],
       "score": 77,
+      "previousScore": 77,
+      "scoreChange": 0,
+      "direction": "flat",
+      "trendStatus": "flat",
+      "signalType": "local_observation",
+      "evidenceCount": 1,
+      "previousEvidenceCount": 1,
+      "evidenceChange": 0,
+      "realtimeCount": null,
+      "capturedAt": "2026-12-20T07:50:00+09:00",
+      "series": [
+        {
+          "time": "17:57",
+          "score": 77
+        },
+        {
+          "time": "07:50",
+          "score": 77
+        }
+      ],
+      "observeUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ybGlWVDlzRWFZWTIwVmo0WkpBdlZib3EzTGJHTTVrcnNnQlJxb1NFT3pEUHU4NUxFQXZ0UGEyLU9SQ0FOcFdUTko4MEpSd2o4cXowVm5YbUw0OVNJRXpN?oc=5",
+      "evidenceUrl": "https://search.yahoo.co.jp/realtime/search?p=%E5%A5%BD%E3%81%8D%E3%82%92%E4%BC%B8%E3%81%B0%E3%81%97%E6%8B%A1%E3%81%92"
+    },
+    {
+      "id": "c71d5e2885c6",
+      "keyword": "動物の親子は",
+      "query": "平川動物公園 親子 イベント",
+      "sourceHeadline": "動物の親子は、なぜ見た目が違う？",
+      "sourceLabel": "Googleローカルニュース",
+      "observationSeed": "平川動物公園",
+      "localSection": "local_facilities_events",
+      "localSectionTitle": "施設・イベント",
+      "localSectionDescription": "商業施設、屋内レジャー、スポーツ、地域行事",
+      "localTier": "A",
+      "tags": [
+        "親子"
+      ],
+      "score": 77,
       "previousScore": null,
       "scoreChange": 77,
       "direction": "new",
@@ -2462,15 +2587,15 @@
       "previousEvidenceCount": null,
       "evidenceChange": null,
       "realtimeCount": null,
-      "capturedAt": "2026-12-19T17:57:00+09:00",
+      "capturedAt": "2026-12-20T07:50:00+09:00",
       "series": [
         {
-          "time": "17:57",
+          "time": "07:50",
           "score": 77
         }
       ],
-      "observeUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ybGlWVDlzRWFZWTIwVmo0WkpBdlZib3EzTGJHTTVrcnNnQlJxb1NFT3pEUHU4NUxFQXZ0UGEyLU9SQ0FOcFdUTko4MEpSd2o4cXowVm5YbUw0OVNJRXpN?oc=5",
-      "evidenceUrl": "https://search.yahoo.co.jp/realtime/search?p=%E5%A5%BD%E3%81%8D%E3%82%92%E4%BC%B8%E3%81%B0%E3%81%97%E6%8B%A1%E3%81%92"
+      "observeUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE43ZmhpcXBEZEdTMVFkekpELUd6eVlRNGhQWk1vVGl6YUN6OGVVc0x2VlBXVXZGXzZuU3BDM1dhbnVQU05zUmFGVXVWZGpENEZldXVMNWZXZHdyX3BmQ21nLTVndXVyTjZ5Z2g0bWs2R3F5YWs?oc=5",
+      "evidenceUrl": "https://search.yahoo.co.jp/realtime/search?p=%E5%8B%95%E7%89%A9%E3%81%AE%E8%A6%AA%E5%AD%90%E3%81%AF"
     },
     {
       "id": "2bc95b5407f9",
@@ -2496,7 +2621,7 @@
       "previousEvidenceCount": 1,
       "evidenceChange": 0,
       "realtimeCount": null,
-      "capturedAt": "2026-12-19T17:57:00+09:00",
+      "capturedAt": "2026-12-20T07:50:00+09:00",
       "series": [
         {
           "time": "08:24",
@@ -2512,6 +2637,10 @@
         },
         {
           "time": "17:57",
+          "score": 76
+        },
+        {
+          "time": "07:50",
           "score": 76
         }
       ],
@@ -2533,8 +2662,8 @@
         "グルメ"
       ],
       "score": 76,
-      "previousScore": 77,
-      "scoreChange": -1,
+      "previousScore": 76,
+      "scoreChange": 0,
       "direction": "flat",
       "trendStatus": "flat",
       "signalType": "local_observation",
@@ -2542,12 +2671,8 @@
       "previousEvidenceCount": 1,
       "evidenceChange": 0,
       "realtimeCount": null,
-      "capturedAt": "2026-12-19T17:57:00+09:00",
+      "capturedAt": "2026-12-20T07:50:00+09:00",
       "series": [
-        {
-          "time": "10:19",
-          "score": 77
-        },
         {
           "time": "18:23",
           "score": 77
@@ -2566,6 +2691,10 @@
         },
         {
           "time": "17:57",
+          "score": 76
+        },
+        {
+          "time": "07:50",
           "score": 76
         }
       ],
@@ -2596,7 +2725,7 @@
       "previousEvidenceCount": 1,
       "evidenceChange": 0,
       "realtimeCount": null,
-      "capturedAt": "2026-12-19T17:57:00+09:00",
+      "capturedAt": "2026-12-20T07:50:00+09:00",
       "series": [
         {
           "time": "08:25",
@@ -2604,6 +2733,10 @@
         },
         {
           "time": "17:57",
+          "score": 76
+        },
+        {
+          "time": "07:50",
           "score": 76
         }
       ],
@@ -2625,8 +2758,8 @@
         "商業施設"
       ],
       "score": 75,
-      "previousScore": 76,
-      "scoreChange": -1,
+      "previousScore": 75,
+      "scoreChange": 0,
       "direction": "flat",
       "trendStatus": "flat",
       "signalType": "local_observation",
@@ -2634,12 +2767,8 @@
       "previousEvidenceCount": 1,
       "evidenceChange": 0,
       "realtimeCount": null,
-      "capturedAt": "2026-12-19T17:57:00+09:00",
+      "capturedAt": "2026-12-20T07:50:00+09:00",
       "series": [
-        {
-          "time": "10:19",
-          "score": 76
-        },
         {
           "time": "18:23",
           "score": 76
@@ -2658,6 +2787,10 @@
         },
         {
           "time": "17:57",
+          "score": 75
+        },
+        {
+          "time": "07:50",
           "score": 75
         }
       ],
@@ -2688,7 +2821,7 @@
       "previousEvidenceCount": 1,
       "evidenceChange": 0,
       "realtimeCount": null,
-      "capturedAt": "2026-12-19T17:57:00+09:00",
+      "capturedAt": "2026-12-20T07:50:00+09:00",
       "series": [
         {
           "time": "08:24",
@@ -2704,6 +2837,10 @@
         },
         {
           "time": "17:57",
+          "score": 75
+        },
+        {
+          "time": "07:50",
           "score": 75
         }
       ],
@@ -2725,19 +2862,23 @@
         "温泉"
       ],
       "score": 75,
-      "previousScore": null,
-      "scoreChange": 75,
-      "direction": "new",
-      "trendStatus": "candidate",
+      "previousScore": 75,
+      "scoreChange": 0,
+      "direction": "flat",
+      "trendStatus": "flat",
       "signalType": "local_observation",
       "evidenceCount": 1,
-      "previousEvidenceCount": null,
-      "evidenceChange": null,
+      "previousEvidenceCount": 1,
+      "evidenceChange": 0,
       "realtimeCount": null,
-      "capturedAt": "2026-12-19T17:57:00+09:00",
+      "capturedAt": "2026-12-20T07:50:00+09:00",
       "series": [
         {
           "time": "17:57",
+          "score": 75
+        },
+        {
+          "time": "07:50",
           "score": 75
         }
       ],
@@ -2746,61 +2887,61 @@
     }
   ],
   "context": {
-    "generatedAt": "2026-12-19T17:57:00+09:00",
+    "generatedAt": "2026-12-20T07:50:00+09:00",
     "weather": [
       {
         "id": "kagoshima",
         "label": "鹿児島",
-        "temperature": 14,
-        "high": 16,
-        "low": 11,
-        "precipitation": 88,
-        "wind": 11,
-        "weatherCode": 1,
-        "summary": "晴れ",
+        "temperature": 10,
+        "high": 12,
+        "low": 9,
+        "precipitation": 100,
+        "wind": 7,
+        "weatherCode": 55,
+        "summary": "霧雨",
         "status": "fresh"
       },
       {
         "id": "yakushima",
         "label": "屋久島",
-        "temperature": 18,
-        "high": 19,
-        "low": 17,
+        "temperature": 15,
+        "high": 18,
+        "low": 15,
         "precipitation": 100,
-        "wind": 30,
-        "weatherCode": 51,
-        "summary": "霧雨",
+        "wind": 44,
+        "weatherCode": 63,
+        "summary": "雨",
         "status": "fresh"
       },
       {
         "id": "amami",
         "label": "奄美",
-        "temperature": 20,
+        "temperature": 18,
         "high": 21,
-        "low": 19,
+        "low": 17,
         "precipitation": 100,
-        "wind": 15,
-        "weatherCode": 53,
-        "summary": "霧雨",
+        "wind": 31,
+        "weatherCode": 65,
+        "summary": "雨",
         "status": "fresh"
       },
       {
         "id": "tanegashima",
         "label": "種子島",
-        "temperature": 18,
-        "high": 19,
-        "low": 15,
+        "temperature": 13,
+        "high": 17,
+        "low": 13,
         "precipitation": 100,
-        "wind": 17,
-        "weatherCode": 3,
-        "summary": "くもり",
+        "wind": 24,
+        "weatherCode": 63,
+        "summary": "雨",
         "status": "fresh"
       }
     ],
     "anniversaries": [
       {
-        "date": "12-19",
-        "title": "イクラの日",
+        "date": "12-20",
+        "title": "FMヨコハマの日",
         "category": "認定記念日",
         "hint": "今日の投稿ネタ、朝礼・社内広報の一言、SNS文脈確認",
         "source": "日本記念日協会",
@@ -2809,8 +2950,8 @@
         "daysUntil": 0
       },
       {
-        "date": "12-19",
-        "title": "いいきゅうりの日＜４月を除く毎月１９日＞",
+        "date": "12-20",
+        "title": "こうふ開府の日",
         "category": "認定記念日",
         "hint": "今日の投稿ネタ、朝礼・社内広報の一言、SNS文脈確認",
         "source": "日本記念日協会",
@@ -2819,8 +2960,8 @@
         "daysUntil": 0
       },
       {
-        "date": "12-19",
-        "title": "信州・まつもと鍋の日",
+        "date": "12-20",
+        "title": "信州ワインブレッドの日",
         "category": "認定記念日",
         "hint": "今日の投稿ネタ、朝礼・社内広報の一言、SNS文脈確認",
         "source": "日本記念日協会",
@@ -2829,8 +2970,8 @@
         "daysUntil": 0
       },
       {
-        "date": "12-19",
-        "title": "まつ育の日",
+        "date": "12-20",
+        "title": "シチューライスの日",
         "category": "認定記念日",
         "hint": "今日の投稿ネタ、朝礼・社内広報の一言、SNS文脈確認",
         "source": "日本記念日協会",
@@ -2839,8 +2980,8 @@
         "daysUntil": 0
       },
       {
-        "date": "12-19",
-        "title": "オコパー・タコパーの日",
+        "date": "12-20",
+        "title": "発芽野菜の日",
         "category": "認定記念日",
         "hint": "今日の投稿ネタ、朝礼・社内広報の一言、SNS文脈確認",
         "source": "日本記念日協会",
@@ -2849,8 +2990,8 @@
         "daysUntil": 0
       },
       {
-        "date": "12-19",
-        "title": "クレープの日",
+        "date": "12-20",
+        "title": "ファイナルファンタジーの日",
         "category": "認定記念日",
         "hint": "今日の投稿ネタ、朝礼・社内広報の一言、SNS文脈確認",
         "source": "日本記念日協会",
@@ -2859,8 +3000,8 @@
         "daysUntil": 0
       },
       {
-        "date": "12-19",
-        "title": "松阪牛の日",
+        "date": "12-20",
+        "title": "サン生の日",
         "category": "認定記念日",
         "hint": "今日の投稿ネタ、朝礼・社内広報の一言、SNS文脈確認",
         "source": "日本記念日協会",
@@ -2869,8 +3010,8 @@
         "daysUntil": 0
       },
       {
-        "date": "12-19",
-        "title": "熟カレーの日",
+        "date": "12-20",
+        "title": "ノムラテーラーの日",
         "category": "認定記念日",
         "hint": "今日の投稿ネタ、朝礼・社内広報の一言、SNS文脈確認",
         "source": "日本記念日協会",
@@ -2879,8 +3020,8 @@
         "daysUntil": 0
       },
       {
-        "date": "12-19",
-        "title": "シュークリームの日",
+        "date": "12-20",
+        "title": "みんなで祝おう18歳の日",
         "category": "認定記念日",
         "hint": "今日の投稿ネタ、朝礼・社内広報の一言、SNS文脈確認",
         "source": "日本記念日協会",
@@ -2889,8 +3030,8 @@
         "daysUntil": 0
       },
       {
-        "date": "12-19",
-        "title": "ファイナルファンタジーの日",
+        "date": "12-20",
+        "title": "南関あげの日",
         "category": "認定記念日",
         "hint": "今日の投稿ネタ、朝礼・社内広報の一言、SNS文脈確認",
         "source": "日本記念日協会",
@@ -2899,8 +3040,8 @@
         "daysUntil": 0
       },
       {
-        "date": "12-19",
-        "title": "サン生の日",
+        "date": "12-20",
+        "title": "SRHRの日",
         "category": "認定記念日",
         "hint": "今日の投稿ネタ、朝礼・社内広報の一言、SNS文脈確認",
         "source": "日本記念日協会",
@@ -2909,8 +3050,8 @@
         "daysUntil": 0
       },
       {
-        "date": "12-19",
-        "title": "ノムラテーラーの日",
+        "date": "12-20",
+        "title": "ブルーシールサンデーの日",
         "category": "認定記念日",
         "hint": "今日の投稿ネタ、朝礼・社内広報の一言、SNS文脈確認",
         "source": "日本記念日協会",
@@ -2923,7 +3064,7 @@
         "title": "クリスマスイブ",
         "category": "季節",
         "hint": "イルミ、ギフト、限定企画",
-        "daysUntil": 5,
+        "daysUntil": 4,
         "source": "設定",
         "priority": 30
       },
@@ -2932,7 +3073,7 @@
         "title": "大晦日",
         "category": "季節",
         "hint": "振り返り、年越し、営業案内",
-        "daysUntil": 12,
+        "daysUntil": 11,
         "source": "設定",
         "priority": 30
       },
@@ -2941,7 +3082,7 @@
         "title": "元日",
         "category": "祝日",
         "hint": "年始投稿、初売り、抱負ネタ",
-        "daysUntil": 13,
+        "daysUntil": 12,
         "source": "設定",
         "priority": 30
       }
@@ -2952,14 +3093,14 @@
         "title": "元日",
         "category": "祝日",
         "hint": "祝日投稿、営業案内、地域イベント確認",
-        "daysUntil": 13
+        "daysUntil": 12
       },
       {
         "date": "2027-01-11",
         "title": "成人の日",
         "category": "祝日",
         "hint": "祝日投稿、営業案内、地域イベント確認",
-        "daysUntil": 23
+        "daysUntil": 22
       }
     ],
     "localEventSources": [
@@ -2983,12 +3124,12 @@
         "venue": "art space＆shop haru",
         "startDate": "2026-12-18",
         "endDate": "2026-12-20",
-        "daysUntil": -1,
+        "daysUntil": -2,
         "colorId": "",
         "sourceUrl": "https://haru-graphic.com/space/event/2026_yoshida.html",
         "sourceName": "walkerplus_kagoshima_exhibitions",
         "summary": "2025年、パブリックドメインの江戸の浮世絵や大正モダンのアートと出会い、独学でデジタル修復の道へ。美術館にもなかなか置いていない、知る人ぞ知る隠れた名作と、侘び寂びと和モダンの調和した世界を楽しもう。",
-        "priority": 426
+        "priority": 422
       },
       {
         "id": "ec508924bcad",
@@ -2998,12 +3139,27 @@
         "venue": "長島美術館",
         "startDate": "2026-12-12",
         "endDate": "2027-02-01",
-        "daysUntil": -7,
+        "daysUntil": -8,
         "colorId": "",
         "sourceUrl": "https://ngp.jp/nagashima-museum/",
         "sourceName": "walkerplus_kagoshima_exhibitions",
         "summary": "この冬、鹿児島を中心に活動している画家・絵本作家のコダマリ氏の企画展を開催。会場では、鉛筆画・水彩画・ペン画などで動物や自然、不思議な世界を描いた作品約60点を展示する。“生命”をテーマに、繊細なペンと水彩のにじみで描かれた、コダマリ氏のものがたりを会場で楽しんで。会期中はオリジナルグッズの販売や、イベントも開催。冬休み期間中の小･中学生と同伴の大人は2割引で鑑賞可能。",
-        "priority": 402
+        "priority": 398
+      },
+      {
+        "id": "f3f03cfb7845e386",
+        "title": "柳家花緑 みなみ寄席 柳家花緑 独演会",
+        "category": "公演",
+        "rank": "B",
+        "venue": "カクイックス交流センター",
+        "startDate": "2026-12-20",
+        "endDate": "2026-12-20",
+        "daysUntil": 0,
+        "colorId": "",
+        "sourceUrl": "https://kagoshima-onkyo.rgr.jp/organized/12828/",
+        "sourceName": "kagoshima_onkyo",
+        "summary": "柳家花緑 みなみ寄席 柳家花緑 独演会",
+        "priority": 395
       },
       {
         "id": "2e3c1a72f2506ab9",
@@ -3013,7 +3169,7 @@
         "venue": "宝山ホール",
         "startDate": "2027-01-24",
         "endDate": "2027-01-24",
-        "daysUntil": 36,
+        "daysUntil": 35,
         "colorId": "",
         "sourceUrl": "https://kagoshima-onkyo.rgr.jp/ticket/12963/",
         "sourceName": "kagoshima_onkyo",
@@ -3028,7 +3184,7 @@
         "venue": "宝山ホール",
         "startDate": "2027-01-30",
         "endDate": "2027-01-30",
-        "daysUntil": 42,
+        "daysUntil": 41,
         "colorId": "",
         "sourceUrl": "https://kagoshima-onkyo.rgr.jp/organized/12858/",
         "sourceName": "kagoshima_onkyo",
@@ -3043,7 +3199,7 @@
         "venue": "宝山ホール",
         "startDate": "2027-02-07",
         "endDate": "2027-02-07",
-        "daysUntil": 50,
+        "daysUntil": 49,
         "colorId": "",
         "sourceUrl": "https://kagoshima-onkyo.rgr.jp/organized/12911/",
         "sourceName": "kagoshima_onkyo",
@@ -3058,7 +3214,7 @@
         "venue": "谷山サザンホール",
         "startDate": "2027-02-14",
         "endDate": "2027-02-14",
-        "daysUntil": 57,
+        "daysUntil": 56,
         "colorId": "",
         "sourceUrl": "https://kagoshima-onkyo.rgr.jp/ticket/12834/",
         "sourceName": "kagoshima_onkyo",
@@ -3073,42 +3229,12 @@
         "venue": "プリンパホール",
         "startDate": "2027-02-18",
         "endDate": "2027-02-18",
-        "daysUntil": 61,
+        "daysUntil": 60,
         "colorId": "",
         "sourceUrl": "https://kagoshima-onkyo.rgr.jp/organized/13136/",
         "sourceName": "kagoshima_onkyo",
         "summary": "劇団飛行船マスクプレイミュージカル シンドバッドの大冒険",
         "priority": 395
-      },
-      {
-        "id": "f3f03cfb7845e386",
-        "title": "柳家花緑 みなみ寄席 柳家花緑 独演会",
-        "category": "公演",
-        "rank": "B",
-        "venue": "カクイックス交流センター",
-        "startDate": "2026-12-20",
-        "endDate": "2026-12-20",
-        "daysUntil": 1,
-        "colorId": "",
-        "sourceUrl": "https://kagoshima-onkyo.rgr.jp/organized/12828/",
-        "sourceName": "kagoshima_onkyo",
-        "summary": "柳家花緑 みなみ寄席 柳家花緑 独演会",
-        "priority": 391
-      },
-      {
-        "id": "a63668d149b5",
-        "title": "かごしま近代文学館企画展「Let’s go to the mountains! ~作家×山~」",
-        "category": "展示・展覧会",
-        "rank": "B",
-        "venue": "かごしま近代文学館 常設展示2階",
-        "startDate": "2026-12-09",
-        "endDate": "2027-06-09",
-        "daysUntil": -10,
-        "colorId": "",
-        "sourceUrl": "https://www.k-kb.or.jp/kinmeru/",
-        "sourceName": "walkerplus_kagoshima_exhibitions",
-        "summary": "山。故郷の山はと問われると、頭の中に浮かぶ山があるはず。生活とともにある山、有名な山、百名山と言われる山など。鹿児島は、現在も噴火を続ける桜島や霧島連山、低山ながらも作家・深田久弥の『百名山』に名を連ね、薩摩富士と呼ばれる開聞岳、世界遺産の屋久島にある宮之浦岳など数多くの山がある。今展では、鹿児島の山に魅了された作家たちや鹿児島ゆかりの山を愛した作家たちを紹介する。",
-        "priority": 390
       },
       {
         "id": "7b7626d41a70cc02",
@@ -3118,12 +3244,27 @@
         "venue": "宝山ホール",
         "startDate": "2026-12-22",
         "endDate": "2026-12-22",
-        "daysUntil": 3,
+        "daysUntil": 2,
         "colorId": "",
         "sourceUrl": "https://www.houzanhall.com/event/17368/",
         "sourceName": "houzan_hall",
         "summary": "C&K TOUR 2026-2027 「日本全国地元化計画 ~引き続きシンプルにライブします!でも3パターンあります!」",
-        "priority": 383
+        "priority": 387
+      },
+      {
+        "id": "a63668d149b5",
+        "title": "かごしま近代文学館企画展「Let’s go to the mountains! ~作家×山~」",
+        "category": "展示・展覧会",
+        "rank": "B",
+        "venue": "かごしま近代文学館 常設展示2階",
+        "startDate": "2026-12-09",
+        "endDate": "2027-06-09",
+        "daysUntil": -11,
+        "colorId": "",
+        "sourceUrl": "https://www.k-kb.or.jp/kinmeru/",
+        "sourceName": "walkerplus_kagoshima_exhibitions",
+        "summary": "山。故郷の山はと問われると、頭の中に浮かぶ山があるはず。生活とともにある山、有名な山、百名山と言われる山など。鹿児島は、現在も噴火を続ける桜島や霧島連山、低山ながらも作家・深田久弥の『百名山』に名を連ね、薩摩富士と呼ばれる開聞岳、世界遺産の屋久島にある宮之浦岳など数多くの山がある。今展では、鹿児島の山に魅了された作家たちや鹿児島ゆかりの山を愛した作家たちを紹介する。",
+        "priority": 386
       },
       {
         "id": "c1e9dc02a35c",
@@ -3133,12 +3274,12 @@
         "venue": "フラワーパークかごしま 屋内庭園",
         "startDate": "2026-11-27",
         "endDate": "2027-01-08",
-        "daysUntil": -22,
+        "daysUntil": -23,
         "colorId": "",
         "sourceUrl": "https://www.fp-k.org/",
         "sourceName": "walkerplus_kagoshima_exhibitions",
         "summary": "冬の代表的な花シクラメン。花色や形にいろいろなバリエーションがあり、鹿児島県内で生産された様々な品種を中心に紹介。1月9日（土）は、9時から展示品の即売会が開催される（無くなり次第終了）。",
-        "priority": 342
+        "priority": 338
       },
       {
         "id": "70e63d99ef1d",
@@ -3148,12 +3289,12 @@
         "venue": "上野原縄文の森 展示館企画展示室",
         "startDate": "2026-11-21",
         "endDate": "2027-03-07",
-        "daysUntil": -28,
+        "daysUntil": -29,
         "colorId": "",
         "sourceUrl": "https://www.jomon-no-mori.jp/jomon-no-mori/",
         "sourceName": "walkerplus_kagoshima_exhibitions",
         "summary": "発見当時、縄文時代の最古・最大級の遺跡として注目された上野原遺跡は、最初の発掘調査から今年で40年目となった。その間、約10,600年前の竪穴住居群は、国の史跡に指定され、見つかった約8,600年前の土器や石器、土偶など767点は、国の重要文化財に指定された。今回の企画展では、近年の研究成果を踏まえ、改めて上野原遺跡の発掘調査成果を振り返る。",
-        "priority": 318
+        "priority": 314
       },
       {
         "id": "f6b5c9fed9e6",
@@ -3163,7 +3304,7 @@
         "venue": "カクイックス交流センター(かごしま県民交流センター)",
         "startDate": "2026-11-07",
         "endDate": "2027-01-11",
-        "daysUntil": -42,
+        "daysUntil": -43,
         "colorId": "",
         "sourceUrl": "https://373news.com/corporation/service/event/osinoko-ten",
         "sourceName": "walkerplus_kagoshima_exhibitions",
@@ -3178,11 +3319,26 @@
         "venue": "かごしま近代文学館 常設展示2F 向田邦子の世界",
         "startDate": "2026-11-11",
         "endDate": "2027-03-15",
-        "daysUntil": -38,
+        "daysUntil": -39,
         "colorId": "",
         "sourceUrl": "https://www.k-kb.or.jp/kinmeru/",
         "sourceName": "walkerplus_kagoshima_exhibitions",
         "summary": "旅好きな作家として知られる向田邦子。国内、国外を問わず、興味のある場所へと旅に行った。異国の地は、足腰の丈夫なうちに、こういう所を見ておかないといけないと観光地ではない場所を好んだ。日本国内は、小旅行気分を味わえた鎌倉や自分のル―ツを探し求めた石川県能登島、故郷もどきの鹿児島、その他にも岐阜や広島など様々な場所を旅している。向田邦子が旅した足跡を一緒にたどろう！",
+        "priority": 300
+      },
+      {
+        "id": "f74626a1005ef1e0",
+        "title": "鹿児島県・子ども劇場55周年記念公演 前進座 創作歌舞伎 『戸隠紅葉噺』",
+        "category": "演劇・ミュージカル",
+        "rank": "B",
+        "venue": "宝山ホール",
+        "startDate": "2026-12-20",
+        "endDate": "2026-12-20",
+        "daysUntil": 0,
+        "colorId": "",
+        "sourceUrl": "https://www.houzanhall.com/event/17026/",
+        "sourceName": "houzan_hall",
+        "summary": "鹿児島県・子ども劇場55周年記念公演 前進座 創作歌舞伎 『戸隠紅葉噺』",
         "priority": 300
       },
       {
@@ -3193,7 +3349,7 @@
         "venue": "白波スタジアム",
         "startDate": "2027-02-20",
         "endDate": "2027-02-20",
-        "daysUntil": 63,
+        "daysUntil": 62,
         "colorId": "",
         "sourceUrl": "https://spocale.com/sports/2/game/352198",
         "sourceName": "spocale_places",
@@ -3208,7 +3364,7 @@
         "venue": "カクイックス交流センター",
         "startDate": "2027-03-05",
         "endDate": "2027-03-18",
-        "daysUntil": 76,
+        "daysUntil": 75,
         "colorId": "",
         "sourceUrl": "https://www.kyt-tv.com/information/nagashimashigeo/",
         "sourceName": "walkerplus_kagoshima_exhibitions",
@@ -3223,7 +3379,7 @@
         "venue": "白波スタジアム",
         "startDate": "2027-03-06",
         "endDate": "2027-03-06",
-        "daysUntil": 77,
+        "daysUntil": 76,
         "colorId": "",
         "sourceUrl": "https://spocale.com/sports/2/game/352218",
         "sourceName": "spocale_places",
@@ -3238,7 +3394,7 @@
         "venue": "白波スタジアム",
         "startDate": "2027-03-27",
         "endDate": "2027-03-27",
-        "daysUntil": 98,
+        "daysUntil": 97,
         "colorId": "2",
         "sourceUrl": "https://spocale.com/sports/2/game/352258",
         "sourceName": "spocale_places",
@@ -3253,27 +3409,12 @@
         "venue": "白波スタジアム",
         "startDate": "2027-04-10",
         "endDate": "2027-04-10",
-        "daysUntil": 112,
+        "daysUntil": 111,
         "colorId": "2",
         "sourceUrl": "https://spocale.com/sports/2/game/352278",
         "sourceName": "spocale_places",
         "summary": "【A/スポーツ】サッカー 鹿児島 VS 未定 FC大阪 J3 | 第31節 白波スタ 白波スタ｜白波スタジアム",
         "priority": 300
-      },
-      {
-        "id": "f74626a1005ef1e0",
-        "title": "鹿児島県・子ども劇場55周年記念公演 前進座 創作歌舞伎 『戸隠紅葉噺』",
-        "category": "演劇・ミュージカル",
-        "rank": "B",
-        "venue": "宝山ホール",
-        "startDate": "2026-12-20",
-        "endDate": "2026-12-20",
-        "daysUntil": 1,
-        "colorId": "",
-        "sourceUrl": "https://www.houzanhall.com/event/17026/",
-        "sourceName": "houzan_hall",
-        "summary": "鹿児島県・子ども劇場55周年記念公演 前進座 創作歌舞伎 『戸隠紅葉噺』",
-        "priority": 296
       },
       {
         "id": "9ca947b27020a203",
@@ -3283,12 +3424,12 @@
         "venue": "カクイックス交流センター",
         "startDate": "2027-01-17",
         "endDate": "2027-01-17",
-        "daysUntil": 29,
+        "daysUntil": 28,
         "colorId": "",
         "sourceUrl": "https://kagoshima-onkyo.rgr.jp/organized/12873/",
         "sourceName": "kagoshima_onkyo",
         "summary": "三遊亭兼好 おんきょう寄席 第3回 三遊亭兼好 独演会",
-        "priority": 279
+        "priority": 283
       },
       {
         "id": "e135a6ab5da7bb51",
@@ -3298,101 +3439,56 @@
         "venue": "宝山ホール",
         "startDate": "2026-12-27",
         "endDate": "2026-12-27",
-        "daysUntil": 8,
+        "daysUntil": 7,
         "colorId": "",
         "sourceUrl": "https://www.houzanhall.com/event/16834/",
         "sourceName": "houzan_hall",
         "summary": "第60回 鹿児島県小学校合奏祭",
-        "priority": 268
+        "priority": 272
       },
       {
-        "id": "6ff35f05bee6e80c",
-        "title": "PAHO GALLERY ニューヨークフェア Vol.1",
-        "category": "商業施設催事",
+        "id": "778e2b87a375a1eb",
+        "title": "DISCO CAFÉ Cat's REVIVAL 2026",
+        "category": "ホテル催事",
         "rank": "C",
-        "venue": "マルヤガーデンズ",
-        "startDate": "2026-12-19",
-        "endDate": "2026-12-28",
+        "venue": "城山ホテル鹿児島 クリスタルガーデン[2F]",
+        "startDate": "2026-12-20",
+        "endDate": "2026-12-20",
         "daysUntil": 0,
         "colorId": "",
-        "sourceUrl": "https://www.maruya-gardens.com/event/pahogalleryvol-1/",
-        "sourceName": "maruya_gardens",
-        "summary": "PAHO GALLERY ニューヨークフェア Vol.1",
+        "sourceUrl": "https://www.shiroyama-g.co.jp/event/detail_1424.html",
+        "sourceName": "shiroyama_hotel",
+        "summary": "DISCO CAFÉ Cat's REVIVAL 2026",
         "priority": 265
       },
       {
-        "id": "385d2e474a3d37e8",
-        "title": "レモンジャム子 POP UP STORE",
+        "id": "25da733b38fa892a",
+        "title": "【まるやの台所】オーガニックで簡単、ヘルシーな料理を!(初心者向け)",
         "category": "商業施設催事",
         "rank": "C",
         "venue": "マルヤガーデンズ",
-        "startDate": "2026-12-19",
-        "endDate": "2026-12-19",
+        "startDate": "2026-12-20",
+        "endDate": "2026-12-20",
         "daysUntil": 0,
         "colorId": "",
-        "sourceUrl": "https://www.maruya-gardens.com/event/lemonjamco/",
+        "sourceUrl": "https://www.maruya-gardens.com/event/glutenfree/",
         "sourceName": "maruya_gardens",
-        "summary": "レモンジャム子 POP UP STORE",
+        "summary": "【まるやの台所】オーガニックで簡単、ヘルシーな料理を!(初心者向け)",
         "priority": 265
       },
       {
-        "id": "d089b83686acc825",
-        "title": "LOVECHROME(ラブクロム)体験会 コスメキッチン",
-        "category": "商業施設催事",
-        "rank": "C",
-        "venue": "マルヤガーデンズ",
-        "startDate": "2026-12-19",
-        "endDate": "2026-12-19",
-        "daysUntil": 0,
-        "colorId": "",
-        "sourceUrl": "https://www.maruya-gardens.com/event/lovechrome%ef%bc%88%e3%83%a9%e3%83%96%e3%82%af%e3%83%ad%e3%83%a0%ef%bc%89%e4%bd%93%e9%a8%93%e4%bc%9a/",
-        "sourceName": "maruya_gardens",
-        "summary": "LOVECHROME(ラブクロム)体験会 コスメキッチン",
-        "priority": 265
-      },
-      {
-        "id": "6c2d5045308a2839",
-        "title": "【クリスマスイベント】Wonder Christmas Garden",
-        "category": "商業施設催事",
-        "rank": "C",
-        "venue": "マルヤガーデンズ",
-        "startDate": "2026-12-19",
-        "endDate": "2026-12-19",
-        "daysUntil": 0,
-        "colorId": "",
-        "sourceUrl": "https://www.maruya-gardens.com/event/wonder-christmas-garden/",
-        "sourceName": "maruya_gardens",
-        "summary": "【クリスマスイベント】Wonder Christmas Garden",
-        "priority": 265
-      },
-      {
-        "id": "ac63ac9b3fd6f763",
-        "title": "ふるさと考古歴史館 クリスマスお楽しみ会",
+        "id": "4f4bfc724039342b",
+        "title": "冬の所蔵品展ギャラリートーク",
         "category": "展示",
         "rank": "C",
-        "venue": "常設展示室 ほか",
-        "startDate": "2026-12-19",
-        "endDate": "2026-12-19",
+        "venue": "常設展示室",
+        "startDate": "2026-12-20",
+        "endDate": "2026-12-20",
         "daysUntil": 0,
         "colorId": "",
         "sourceUrl": "https://www.city.kagoshima.lg.jp/soumu/shichoshitu/kouhou/shise/koho/documents/0812.xlsx",
         "sourceName": "kagoshima_city_excel",
-        "summary": "ふるさと考古歴史館 クリスマスお楽しみ会",
-        "priority": 265
-      },
-      {
-        "id": "a18695adabae5008",
-        "title": "おでかけランチタイムコンサートinかごしま環境未来館",
-        "category": "公演",
-        "rank": "C",
-        "venue": "かごしま環境未来館",
-        "startDate": "2026-12-19",
-        "endDate": "2026-12-19",
-        "daysUntil": 0,
-        "colorId": "",
-        "sourceUrl": "https://www.city.kagoshima.lg.jp/soumu/shichoshitu/kouhou/shise/koho/documents/0812.xlsx",
-        "sourceName": "kagoshima_city_excel",
-        "summary": "おでかけランチタイムコンサートinかごしま環境未来館",
+        "summary": "冬の所蔵品展ギャラリートーク",
         "priority": 265
       },
       {
@@ -3403,7 +3499,7 @@
         "venue": "CAPARVOホール",
         "startDate": "2027-01-29",
         "endDate": "2027-01-29",
-        "daysUntil": 41,
+        "daysUntil": 40,
         "colorId": "",
         "sourceUrl": "https://kagoshima-onkyo.rgr.jp/organized/12351/",
         "sourceName": "kagoshima_onkyo",
@@ -3418,7 +3514,7 @@
         "venue": "カクイックス交流センター",
         "startDate": "2027-02-07",
         "endDate": "2027-02-07",
-        "daysUntil": 50,
+        "daysUntil": 49,
         "colorId": "",
         "sourceUrl": "https://kagoshima-onkyo.rgr.jp/organized/12897/",
         "sourceName": "kagoshima_onkyo",
@@ -3433,7 +3529,7 @@
         "venue": "カクイックス交流センター",
         "startDate": "2027-02-13",
         "endDate": "2027-02-13",
-        "daysUntil": 56,
+        "daysUntil": 55,
         "colorId": "",
         "sourceUrl": "https://kagoshima-onkyo.rgr.jp/organized/13040/",
         "sourceName": "kagoshima_onkyo",
@@ -3448,7 +3544,7 @@
         "venue": "カクイックス交流センター",
         "startDate": "2027-02-14",
         "endDate": "2027-02-14",
-        "daysUntil": 57,
+        "daysUntil": 56,
         "colorId": "",
         "sourceUrl": "https://kagoshima-onkyo.rgr.jp/organized/12943/",
         "sourceName": "kagoshima_onkyo",
@@ -3463,7 +3559,7 @@
         "venue": "新富町文化会館",
         "startDate": "2027-02-14",
         "endDate": "2027-02-14",
-        "daysUntil": 57,
+        "daysUntil": 56,
         "colorId": "",
         "sourceUrl": "https://kagoshima-onkyo.rgr.jp/organized/13045/",
         "sourceName": "kagoshima_onkyo",
@@ -3478,7 +3574,7 @@
         "venue": "プリンパホール",
         "startDate": "2027-02-28",
         "endDate": "2027-02-28",
-        "daysUntil": 71,
+        "daysUntil": 70,
         "colorId": "",
         "sourceUrl": "https://kagoshima-onkyo.rgr.jp/ticket/13082/",
         "sourceName": "kagoshima_onkyo",
@@ -3493,7 +3589,7 @@
         "venue": "カクイックス交流センター",
         "startDate": "2027-03-09",
         "endDate": "2027-03-09",
-        "daysUntil": 80,
+        "daysUntil": 79,
         "colorId": "",
         "sourceUrl": "https://kagoshima-onkyo.rgr.jp/organized/12953/",
         "sourceName": "kagoshima_onkyo",
@@ -3501,93 +3597,93 @@
         "priority": 265
       },
       {
-        "id": "49b50c48355a8e34",
-        "title": "さつまの刀-900年の匠のしごと-",
-        "category": "鹿児島市イベント",
-        "rank": "B",
-        "venue": "",
-        "startDate": "2026-12-10",
-        "endDate": "2027-02-28",
-        "daysUntil": -9,
-        "colorId": "",
-        "sourceUrl": "https://www.pref.kagoshima.jp/reimeikan/kikakuten_swordsofsatsuma.html",
-        "sourceName": "kagoshima_yokanavi",
-        "summary": "さつまの刀-900年の匠のしごと-",
-        "priority": 264
-      },
-      {
-        "id": "091e05e98c349cb3",
-        "title": "nosh×kakolatte×joze Christmas POP UP",
+        "id": "6ff35f05bee6e80c",
+        "title": "PAHO GALLERY ニューヨークフェア Vol.1",
         "category": "商業施設催事",
         "rank": "C",
         "venue": "マルヤガーデンズ",
-        "startDate": "2026-12-18",
-        "endDate": "2026-12-20",
+        "startDate": "2026-12-19",
+        "endDate": "2026-12-28",
         "daysUntil": -1,
         "colorId": "",
-        "sourceUrl": "https://www.maruya-gardens.com/event/noshxkakolattexjoze-christmas-pop-up/",
+        "sourceUrl": "https://www.maruya-gardens.com/event/pahogalleryvol-1/",
         "sourceName": "maruya_gardens",
-        "summary": "nosh×kakolatte×joze Christmas POP UP",
+        "summary": "PAHO GALLERY ニューヨークフェア Vol.1",
         "priority": 261
       },
       {
-        "id": "d51334ac15873eb3",
-        "title": "ひと口1円 円ブリオかごしま基金箱回収",
+        "id": "385d2e474a3d37e8",
+        "title": "レモンジャム子 POP UP STORE",
         "category": "商業施設催事",
         "rank": "C",
         "venue": "マルヤガーデンズ",
-        "startDate": "2026-12-18",
-        "endDate": "2026-12-18",
+        "startDate": "2026-12-19",
+        "endDate": "2026-12-19",
         "daysUntil": -1,
         "colorId": "",
-        "sourceUrl": "https://www.maruya-gardens.com/event/enburio/",
+        "sourceUrl": "https://www.maruya-gardens.com/event/lemonjamco/",
         "sourceName": "maruya_gardens",
-        "summary": "ひと口1円 円ブリオかごしま基金箱回収",
+        "summary": "レモンジャム子 POP UP STORE",
         "priority": 261
       },
       {
-        "id": "778e2b87a375a1eb",
-        "title": "DISCO CAFÉ Cat's REVIVAL 2026",
-        "category": "ホテル催事",
-        "rank": "C",
-        "venue": "城山ホテル鹿児島 クリスタルガーデン[2F]",
-        "startDate": "2026-12-20",
-        "endDate": "2026-12-20",
-        "daysUntil": 1,
-        "colorId": "",
-        "sourceUrl": "https://www.shiroyama-g.co.jp/event/detail_1424.html",
-        "sourceName": "shiroyama_hotel",
-        "summary": "DISCO CAFÉ Cat's REVIVAL 2026",
-        "priority": 261
-      },
-      {
-        "id": "25da733b38fa892a",
-        "title": "【まるやの台所】オーガニックで簡単、ヘルシーな料理を!(初心者向け)",
+        "id": "d089b83686acc825",
+        "title": "LOVECHROME(ラブクロム)体験会 コスメキッチン",
         "category": "商業施設催事",
         "rank": "C",
         "venue": "マルヤガーデンズ",
-        "startDate": "2026-12-20",
-        "endDate": "2026-12-20",
-        "daysUntil": 1,
+        "startDate": "2026-12-19",
+        "endDate": "2026-12-19",
+        "daysUntil": -1,
         "colorId": "",
-        "sourceUrl": "https://www.maruya-gardens.com/event/glutenfree/",
+        "sourceUrl": "https://www.maruya-gardens.com/event/lovechrome%ef%bc%88%e3%83%a9%e3%83%96%e3%82%af%e3%83%ad%e3%83%a0%ef%bc%89%e4%bd%93%e9%a8%93%e4%bc%9a/",
         "sourceName": "maruya_gardens",
-        "summary": "【まるやの台所】オーガニックで簡単、ヘルシーな料理を!(初心者向け)",
+        "summary": "LOVECHROME(ラブクロム)体験会 コスメキッチン",
         "priority": 261
       },
       {
-        "id": "4f4bfc724039342b",
-        "title": "冬の所蔵品展ギャラリートーク",
+        "id": "6c2d5045308a2839",
+        "title": "【クリスマスイベント】Wonder Christmas Garden",
+        "category": "商業施設催事",
+        "rank": "C",
+        "venue": "マルヤガーデンズ",
+        "startDate": "2026-12-19",
+        "endDate": "2026-12-19",
+        "daysUntil": -1,
+        "colorId": "",
+        "sourceUrl": "https://www.maruya-gardens.com/event/wonder-christmas-garden/",
+        "sourceName": "maruya_gardens",
+        "summary": "【クリスマスイベント】Wonder Christmas Garden",
+        "priority": 261
+      },
+      {
+        "id": "ac63ac9b3fd6f763",
+        "title": "ふるさと考古歴史館 クリスマスお楽しみ会",
         "category": "展示",
         "rank": "C",
-        "venue": "常設展示室",
-        "startDate": "2026-12-20",
-        "endDate": "2026-12-20",
-        "daysUntil": 1,
+        "venue": "常設展示室 ほか",
+        "startDate": "2026-12-19",
+        "endDate": "2026-12-19",
+        "daysUntil": -1,
         "colorId": "",
         "sourceUrl": "https://www.city.kagoshima.lg.jp/soumu/shichoshitu/kouhou/shise/koho/documents/0812.xlsx",
         "sourceName": "kagoshima_city_excel",
-        "summary": "冬の所蔵品展ギャラリートーク",
+        "summary": "ふるさと考古歴史館 クリスマスお楽しみ会",
+        "priority": 261
+      },
+      {
+        "id": "a18695adabae5008",
+        "title": "おでかけランチタイムコンサートinかごしま環境未来館",
+        "category": "公演",
+        "rank": "C",
+        "venue": "かごしま環境未来館",
+        "startDate": "2026-12-19",
+        "endDate": "2026-12-19",
+        "daysUntil": -1,
+        "colorId": "",
+        "sourceUrl": "https://www.city.kagoshima.lg.jp/soumu/shichoshitu/kouhou/shise/koho/documents/0812.xlsx",
+        "sourceName": "kagoshima_city_excel",
+        "summary": "おでかけランチタイムコンサートinかごしま環境未来館",
         "priority": 261
       },
       {
@@ -3598,12 +3694,12 @@
         "venue": "城山ホテル鹿児島",
         "startDate": "2026-12-21",
         "endDate": "2026-12-21",
-        "daysUntil": 2,
+        "daysUntil": 1,
         "colorId": "",
         "sourceUrl": "https://www.shiroyama-g.co.jp/event/detail_845.html",
         "sourceName": "shiroyama_hotel",
         "summary": "SHIROYAMAロビーコンサート",
-        "priority": 257
+        "priority": 261
       },
       {
         "id": "d62107438d4ccc88",
@@ -3613,12 +3709,12 @@
         "venue": "マルヤガーデンズ",
         "startDate": "2026-12-21",
         "endDate": "2026-12-21",
-        "daysUntil": 2,
+        "daysUntil": 1,
         "colorId": "",
         "sourceUrl": "https://www.maruya-gardens.com/event/%e3%80%90%e3%81%be%e3%82%8b%e3%82%84%e3%81%ae%e5%8f%b0%e6%89%80%e3%80%91%e5%ad%a3%e7%af%80%e3%82%92%e6%84%9f%e3%81%98%e3%82%8b%e3%81%8a%e6%96%99%e7%90%86%e6%95%99%e5%ae%a4/",
         "sourceName": "maruya_gardens",
         "summary": "【まるやの台所】季節を感じるお料理教室",
-        "priority": 257
+        "priority": 261
       },
       {
         "id": "702073b933d5ef88",
@@ -3628,11 +3724,41 @@
         "venue": "マルヤガーデンズ",
         "startDate": "2026-12-21",
         "endDate": "2026-12-21",
-        "daysUntil": 2,
+        "daysUntil": 1,
         "colorId": "",
         "sourceUrl": "https://www.maruya-gardens.com/event/kisetunonouryuzin/",
         "sourceName": "maruya_gardens",
         "summary": "能を謡う_龍神編",
+        "priority": 261
+      },
+      {
+        "id": "49b50c48355a8e34",
+        "title": "さつまの刀-900年の匠のしごと-",
+        "category": "鹿児島市イベント",
+        "rank": "B",
+        "venue": "",
+        "startDate": "2026-12-10",
+        "endDate": "2027-02-28",
+        "daysUntil": -10,
+        "colorId": "",
+        "sourceUrl": "https://www.pref.kagoshima.jp/reimeikan/kikakuten_swordsofsatsuma.html",
+        "sourceName": "kagoshima_yokanavi",
+        "summary": "さつまの刀-900年の匠のしごと-",
+        "priority": 260
+      },
+      {
+        "id": "091e05e98c349cb3",
+        "title": "nosh×kakolatte×joze Christmas POP UP",
+        "category": "商業施設催事",
+        "rank": "C",
+        "venue": "マルヤガーデンズ",
+        "startDate": "2026-12-18",
+        "endDate": "2026-12-20",
+        "daysUntil": -2,
+        "colorId": "",
+        "sourceUrl": "https://www.maruya-gardens.com/event/noshxkakolattexjoze-christmas-pop-up/",
+        "sourceName": "maruya_gardens",
+        "summary": "nosh×kakolatte×joze Christmas POP UP",
         "priority": 257
       },
       {
@@ -3643,12 +3769,12 @@
         "venue": "マルヤガーデンズ",
         "startDate": "2026-12-22",
         "endDate": "2026-12-22",
-        "daysUntil": 3,
+        "daysUntil": 2,
         "colorId": "",
         "sourceUrl": "https://www.maruya-gardens.com/event/niwatukino/",
         "sourceName": "maruya_gardens",
         "summary": "【まるやの台所】お家でも再現できてシンプルなのに本格派!一生使える発酵料理教室",
-        "priority": 253
+        "priority": 257
       },
       {
         "id": "4b37bbaa19822f5d",
@@ -3658,12 +3784,12 @@
         "venue": "地下展示室",
         "startDate": "2026-12-22",
         "endDate": "2026-12-27",
-        "daysUntil": 3,
+        "daysUntil": 2,
         "colorId": "",
         "sourceUrl": "https://www.city.kagoshima.lg.jp/soumu/shichoshitu/kouhou/shise/koho/documents/0812.xlsx",
         "sourceName": "kagoshima_city_excel",
         "summary": "アトリエポポロ展覧会(27日まで)",
-        "priority": 253
+        "priority": 257
       },
       {
         "id": "8281b812f9958bf8",
@@ -3673,42 +3799,12 @@
         "venue": "地下展示室",
         "startDate": "2026-12-22",
         "endDate": "2026-12-27",
-        "daysUntil": 3,
+        "daysUntil": 2,
         "colorId": "",
         "sourceUrl": "https://www.city.kagoshima.lg.jp/soumu/shichoshitu/kouhou/shise/koho/documents/0812.xlsx",
         "sourceName": "kagoshima_city_excel",
         "summary": "500展(27日まで)",
-        "priority": 253
-      },
-      {
-        "id": "3c85ac3d0173e890",
-        "title": "ショップニュース 2026/12/15〜2026/12/23 【期間限定SHOP】miimriim popupshop<雑貨>",
-        "category": "商業施設催事",
-        "rank": "C",
-        "venue": "アミュプラザ鹿児島",
-        "startDate": "2026-12-15",
-        "endDate": "2026-12-23",
-        "daysUntil": -4,
-        "colorId": "",
-        "sourceUrl": "https://amu.jrkagoshimacity.com/newsevent/detail/?cd=002294",
-        "sourceName": "amu_plaza",
-        "summary": "ショップニュース 2026/12/15〜2026/12/23 【期間限定SHOP】miimriim popupshop<雑貨>",
-        "priority": 249
-      },
-      {
-        "id": "1ace8d3613bed39d",
-        "title": "ゼロカーボンシティかごしま企画展「むかしも!いまも!これからも!!あそんで学ぶゼロカーボン」(来年1月11日まで)",
-        "category": "展示",
-        "rank": "C",
-        "venue": "かごしま環境未来館",
-        "startDate": "2026-12-15",
-        "endDate": "2027-01-11",
-        "daysUntil": -4,
-        "colorId": "",
-        "sourceUrl": "https://www.city.kagoshima.lg.jp/soumu/shichoshitu/kouhou/shise/koho/documents/0812.xlsx",
-        "sourceName": "kagoshima_city_excel",
-        "summary": "ゼロカーボンシティかごしま企画展「むかしも!いまも!これからも!!あそんで学ぶゼロカーボン」(来年1月11日まで)",
-        "priority": 249
+        "priority": 257
       },
       {
         "id": "03a2ee2ad4f9aaa0",
@@ -3718,12 +3814,12 @@
         "venue": "城山ホテル鹿児島",
         "startDate": "2026-12-23",
         "endDate": "2026-12-24",
-        "daysUntil": 4,
+        "daysUntil": 3,
         "colorId": "",
         "sourceUrl": "https://www.shiroyama-g.co.jp/event/detail_395.html",
         "sourceName": "shiroyama_hotel",
         "summary": "SHIROYAMA MEMBERS CLUB会員様限定 お得なサービスデー",
-        "priority": 249
+        "priority": 253
       },
       {
         "id": "10794cbe58932462",
@@ -3733,12 +3829,12 @@
         "venue": "マルヤガーデンズ",
         "startDate": "2026-12-23",
         "endDate": "2026-12-25",
-        "daysUntil": 4,
+        "daysUntil": 3,
         "colorId": "",
         "sourceUrl": "https://www.maruya-gardens.com/event/event_main_event_foryouandforme/",
         "sourceName": "maruya_gardens",
         "summary": "for you and for me",
-        "priority": 249
+        "priority": 253
       },
       {
         "id": "81faae54330409e2",
@@ -3748,12 +3844,12 @@
         "venue": "マルヤガーデンズ",
         "startDate": "2026-12-23",
         "endDate": "2026-12-23",
-        "daysUntil": 4,
+        "daysUntil": 3,
         "colorId": "",
         "sourceUrl": "https://www.maruya-gardens.com/event/mandorin/",
         "sourceName": "maruya_gardens",
         "summary": "高橋和彦 マンドリンスクール",
-        "priority": 249
+        "priority": 253
       },
       {
         "id": "5671c4dd52792d54",
@@ -3763,12 +3859,12 @@
         "venue": "市立図書館",
         "startDate": "2026-12-23",
         "endDate": "2026-12-23",
-        "daysUntil": 4,
+        "daysUntil": 3,
         "colorId": "",
         "sourceUrl": "https://www.city.kagoshima.lg.jp/soumu/shichoshitu/kouhou/shise/koho/documents/0812.xlsx",
         "sourceName": "kagoshima_city_excel",
         "summary": "おでかけランチタイムコンサートin鹿児島市立図書館",
-        "priority": 249
+        "priority": 253
       },
       {
         "id": "7199b680fc5445b5",
@@ -3778,27 +3874,42 @@
         "venue": "1階展示室",
         "startDate": "2026-12-24",
         "endDate": "2027-01-31",
-        "daysUntil": 5,
+        "daysUntil": 4,
         "colorId": "",
         "sourceUrl": "https://www.city.kagoshima.lg.jp/soumu/shichoshitu/kouhou/shise/koho/documents/0812.xlsx",
         "sourceName": "kagoshima_city_excel",
         "summary": "シルバニアファミリー展 40th(来年1月31日まで)",
+        "priority": 249
+      },
+      {
+        "id": "3c85ac3d0173e890",
+        "title": "ショップニュース 2026/12/15〜2026/12/23 【期間限定SHOP】miimriim popupshop<雑貨>",
+        "category": "商業施設催事",
+        "rank": "C",
+        "venue": "アミュプラザ鹿児島",
+        "startDate": "2026-12-15",
+        "endDate": "2026-12-23",
+        "daysUntil": -5,
+        "colorId": "",
+        "sourceUrl": "https://amu.jrkagoshimacity.com/newsevent/detail/?cd=002294",
+        "sourceName": "amu_plaza",
+        "summary": "ショップニュース 2026/12/15〜2026/12/23 【期間限定SHOP】miimriim popupshop<雑貨>",
         "priority": 245
       },
       {
-        "id": "a267e22d682fca40",
-        "title": "【2026】クリスマスファンタジーナイト2026inかのやばら園",
-        "category": "観光",
-        "rank": "B",
-        "venue": "大隅エリア",
-        "startDate": "2026-12-05",
-        "endDate": "2026-12-27",
-        "daysUntil": -14,
+        "id": "1ace8d3613bed39d",
+        "title": "ゼロカーボンシティかごしま企画展「むかしも!いまも!これからも!!あそんで学ぶゼロカーボン」(来年1月11日まで)",
+        "category": "展示",
+        "rank": "C",
+        "venue": "かごしま環境未来館",
+        "startDate": "2026-12-15",
+        "endDate": "2027-01-11",
+        "daysUntil": -5,
         "colorId": "",
-        "sourceUrl": "https://www.kagoshima-kankou.com/event/70003",
-        "sourceName": "kagoshima_kankou",
-        "summary": "【2026】クリスマスファンタジーナイト2026inかのやばら園",
-        "priority": 244
+        "sourceUrl": "https://www.city.kagoshima.lg.jp/soumu/shichoshitu/kouhou/shise/koho/documents/0812.xlsx",
+        "sourceName": "kagoshima_city_excel",
+        "summary": "ゼロカーボンシティかごしま企画展「むかしも!いまも!これからも!!あそんで学ぶゼロカーボン」(来年1月11日まで)",
+        "priority": 245
       },
       {
         "id": "d9a17be58e8acdba",
@@ -3808,12 +3919,12 @@
         "venue": "市民アートギャラリー",
         "startDate": "2026-12-25",
         "endDate": "2026-12-25",
-        "daysUntil": 6,
+        "daysUntil": 5,
         "colorId": "",
         "sourceUrl": "https://www.city.kagoshima.lg.jp/soumu/shichoshitu/kouhou/shise/koho/documents/0812.xlsx",
         "sourceName": "kagoshima_city_excel",
         "summary": "ランチタイムコンサート(25日も)",
-        "priority": 241
+        "priority": 245
       },
       {
         "id": "aefd54c257ecba7a",
@@ -3823,12 +3934,12 @@
         "venue": "アミュプラザ鹿児島",
         "startDate": "2026-12-25",
         "endDate": "2026-12-31",
-        "daysUntil": 6,
+        "daysUntil": 5,
         "colorId": "",
         "sourceUrl": "https://amu.jrkagoshimacity.com/newsevent/detail/?cd=002438",
         "sourceName": "amu_plaza",
         "summary": "ショップニュース 2026/12/25〜2026/12/31 【期間限定SHOP】クリエイティブ花咲<雑貨>",
-        "priority": 241
+        "priority": 245
       },
       {
         "id": "64c418ab52fcc328",
@@ -3838,27 +3949,12 @@
         "venue": "マルヤガーデンズ",
         "startDate": "2026-12-25",
         "endDate": "2026-12-25",
-        "daysUntil": 6,
+        "daysUntil": 5,
         "colorId": "",
         "sourceUrl": "https://www.maruya-gardens.com/event/%e5%8c%97%e9%87%8e%e3%82%a8%e3%83%bc%e3%82%b9%e5%85%a8%e5%93%8110%ef%bc%85off/",
         "sourceName": "maruya_gardens",
         "summary": "北野エース全品10%OFF グロサリー 北野エース",
-        "priority": 241
-      },
-      {
-        "id": "e114eac8dd80bed8",
-        "title": "写真展「いのち豊かなかごしまの海」(来年2月28日まで)",
-        "category": "展示",
-        "rank": "C",
-        "venue": "かごしま水族館",
-        "startDate": "2026-12-12",
-        "endDate": "2027-02-28",
-        "daysUntil": -7,
-        "colorId": "",
-        "sourceUrl": "https://www.city.kagoshima.lg.jp/soumu/shichoshitu/kouhou/shise/koho/documents/0812.xlsx",
-        "sourceName": "kagoshima_city_excel",
-        "summary": "写真展「いのち豊かなかごしまの海」(来年2月28日まで)",
-        "priority": 237
+        "priority": 245
       },
       {
         "id": "1e2d3141a5d018c9",
@@ -3868,57 +3964,27 @@
         "venue": "企画展示室",
         "startDate": "2026-12-26",
         "endDate": "2026-12-26",
-        "daysUntil": 7,
+        "daysUntil": 6,
         "colorId": "",
         "sourceUrl": "https://www.city.kagoshima.lg.jp/soumu/shichoshitu/kouhou/shise/koho/documents/0812.xlsx",
         "sourceName": "kagoshima_city_excel",
         "summary": "谷口午二展ギャラリートーク",
-        "priority": 237
+        "priority": 241
       },
       {
-        "id": "7ef587fdf83d4d3d",
-        "title": "鈴木のりたけ「大ピンチ展!」",
-        "category": "鹿児島市イベント",
+        "id": "a267e22d682fca40",
+        "title": "【2026】クリスマスファンタジーナイト2026inかのやばら園",
+        "category": "観光",
         "rank": "B",
-        "venue": "",
-        "startDate": "2026-12-03",
-        "endDate": "2027-01-11",
-        "daysUntil": -16,
+        "venue": "大隅エリア",
+        "startDate": "2026-12-05",
+        "endDate": "2026-12-27",
+        "daysUntil": -15,
         "colorId": "",
-        "sourceUrl": "https://www.kts-tv.co.jp/event/daipinchi-ten/#about",
-        "sourceName": "kagoshima_yokanavi",
-        "summary": "鈴木のりたけ「大ピンチ展!」",
-        "priority": 236
-      },
-      {
-        "id": "a81b9597bae8b392",
-        "title": "ショップニュース 2026/12/11〜2026/12/20 【期間限定SHOP】扇隆庵 <和菓子>",
-        "category": "商業施設催事",
-        "rank": "C",
-        "venue": "アミュプラザ鹿児島",
-        "startDate": "2026-12-11",
-        "endDate": "2026-12-20",
-        "daysUntil": -8,
-        "colorId": "",
-        "sourceUrl": "https://amu.jrkagoshimacity.com/newsevent/detail/?cd=002273",
-        "sourceName": "amu_plaza",
-        "summary": "ショップニュース 2026/12/11〜2026/12/20 【期間限定SHOP】扇隆庵 <和菓子>",
-        "priority": 233
-      },
-      {
-        "id": "0815354dbfd0f9dc",
-        "title": "第77回鹿児島県高校美術展(19日まで)",
-        "category": "展示",
-        "rank": "C",
-        "venue": "1階展示室、地下展示室",
-        "startDate": "2026-12-11",
-        "endDate": "2026-12-19",
-        "daysUntil": -8,
-        "colorId": "",
-        "sourceUrl": "https://www.city.kagoshima.lg.jp/soumu/shichoshitu/kouhou/shise/koho/documents/0812.xlsx",
-        "sourceName": "kagoshima_city_excel",
-        "summary": "第77回鹿児島県高校美術展(19日まで)",
-        "priority": 233
+        "sourceUrl": "https://www.kagoshima-kankou.com/event/70003",
+        "sourceName": "kagoshima_kankou",
+        "summary": "【2026】クリスマスファンタジーナイト2026inかのやばら園",
+        "priority": 240
       },
       {
         "id": "8d0eabc31397830b",
@@ -3928,12 +3994,12 @@
         "venue": "マルヤガーデンズ",
         "startDate": "2026-12-27",
         "endDate": "2026-12-27",
-        "daysUntil": 8,
+        "daysUntil": 7,
         "colorId": "",
         "sourceUrl": "https://www.maruya-gardens.com/event/shisei/",
         "sourceName": "maruya_gardens",
         "summary": "大人のパーソナル姿勢調律",
-        "priority": 233
+        "priority": 237
       },
       {
         "id": "3b061c028a55be49",
@@ -3943,12 +4009,12 @@
         "venue": "マルヤガーデンズ",
         "startDate": "2026-12-27",
         "endDate": "2026-12-27",
-        "daysUntil": 8,
+        "daysUntil": 7,
         "colorId": "",
         "sourceUrl": "https://www.maruya-gardens.com/event/asantesa-na/",
         "sourceName": "maruya_gardens",
         "summary": "あさんてさーな文章教室",
-        "priority": 233
+        "priority": 237
       },
       {
         "id": "86c0147f38e61977",
@@ -3958,11 +4024,26 @@
         "venue": "マルヤガーデンズ",
         "startDate": "2026-12-27",
         "endDate": "2026-12-27",
-        "daysUntil": 8,
+        "daysUntil": 7,
         "colorId": "",
         "sourceUrl": "https://www.maruya-gardens.com/event/le-plan-de-ak/",
         "sourceName": "maruya_gardens",
         "summary": "Le plan de AK の焼き菓子販売",
+        "priority": 237
+      },
+      {
+        "id": "e114eac8dd80bed8",
+        "title": "写真展「いのち豊かなかごしまの海」(来年2月28日まで)",
+        "category": "展示",
+        "rank": "C",
+        "venue": "かごしま水族館",
+        "startDate": "2026-12-12",
+        "endDate": "2027-02-28",
+        "daysUntil": -8,
+        "colorId": "",
+        "sourceUrl": "https://www.city.kagoshima.lg.jp/soumu/shichoshitu/kouhou/shise/koho/documents/0812.xlsx",
+        "sourceName": "kagoshima_city_excel",
+        "summary": "写真展「いのち豊かなかごしまの海」(来年2月28日まで)",
         "priority": 233
       },
       {
@@ -3973,11 +4054,71 @@
         "venue": "城山ホテル鹿児島 】ガーネット(4階) 新春書き初めコーナー 新しい一年の願いを筆に込めて",
         "startDate": "2026-12-28",
         "endDate": "2027-01-06",
-        "daysUntil": 9,
+        "daysUntil": 8,
         "colorId": "",
         "sourceUrl": "https://www.shiroyama-g.co.jp/event/detail_1425.html",
         "sourceName": "shiroyama_hotel",
         "summary": "2027 城山で迎えるお正月",
+        "priority": 233
+      },
+      {
+        "id": "7ef587fdf83d4d3d",
+        "title": "鈴木のりたけ「大ピンチ展!」",
+        "category": "鹿児島市イベント",
+        "rank": "B",
+        "venue": "",
+        "startDate": "2026-12-03",
+        "endDate": "2027-01-11",
+        "daysUntil": -17,
+        "colorId": "",
+        "sourceUrl": "https://www.kts-tv.co.jp/event/daipinchi-ten/#about",
+        "sourceName": "kagoshima_yokanavi",
+        "summary": "鈴木のりたけ「大ピンチ展!」",
+        "priority": 232
+      },
+      {
+        "id": "a81b9597bae8b392",
+        "title": "ショップニュース 2026/12/11〜2026/12/20 【期間限定SHOP】扇隆庵 <和菓子>",
+        "category": "商業施設催事",
+        "rank": "C",
+        "venue": "アミュプラザ鹿児島",
+        "startDate": "2026-12-11",
+        "endDate": "2026-12-20",
+        "daysUntil": -9,
+        "colorId": "",
+        "sourceUrl": "https://amu.jrkagoshimacity.com/newsevent/detail/?cd=002273",
+        "sourceName": "amu_plaza",
+        "summary": "ショップニュース 2026/12/11〜2026/12/20 【期間限定SHOP】扇隆庵 <和菓子>",
+        "priority": 229
+      },
+      {
+        "id": "0815354dbfd0f9dc",
+        "title": "第77回鹿児島県高校美術展(19日まで)",
+        "category": "展示",
+        "rank": "C",
+        "venue": "1階展示室、地下展示室",
+        "startDate": "2026-12-11",
+        "endDate": "2026-12-19",
+        "daysUntil": -9,
+        "colorId": "",
+        "sourceUrl": "https://www.city.kagoshima.lg.jp/soumu/shichoshitu/kouhou/shise/koho/documents/0812.xlsx",
+        "sourceName": "kagoshima_city_excel",
+        "summary": "第77回鹿児島県高校美術展(19日まで)",
+        "priority": 229
+      },
+      {
+        "id": "fcbc364549e65b64",
+        "title": "【出張ドリップ】熊本八代 ENDELEA COFFEE",
+        "category": "商業施設催事",
+        "rank": "C",
+        "venue": "マルヤガーデンズ",
+        "startDate": "2026-12-29",
+        "endDate": "2026-12-29",
+        "daysUntil": 9,
+        "colorId": "",
+        "sourceUrl": "https://www.maruya-gardens.com/event/%e3%80%90%e5%87%ba%e5%bc%b5%e3%83%89%e3%83%aa%e3%83%83%e3%83%97%e3%80%91%e7%86%8a%e6%9c%ac%e5%85%ab%e4%bb%a3-endelea-coffee/",
+        "sourceName": "maruya_gardens",
+        "summary": "【出張ドリップ】熊本八代 ENDELEA COFFEE",
         "priority": 229
       },
       {
@@ -3988,12 +4129,12 @@
         "venue": "霧島・姶良エリア",
         "startDate": "2026-12-01",
         "endDate": "2027-01-31",
-        "daysUntil": -18,
+        "daysUntil": -19,
         "colorId": "",
         "sourceUrl": "https://www.kagoshima-kankou.com/event/70522",
         "sourceName": "kagoshima_kankou",
         "summary": "【2026】第5回 曽木の滝イルミネーション",
-        "priority": 228
+        "priority": 224
       },
       {
         "id": "deeae1ddcc0b4370",
@@ -4003,12 +4144,12 @@
         "venue": "中薩摩エリア",
         "startDate": "2026-12-01",
         "endDate": "2027-01-31",
-        "daysUntil": -18,
+        "daysUntil": -19,
         "colorId": "",
         "sourceUrl": "https://www.kagoshima-kankou.com/event/51963",
         "sourceName": "kagoshima_kankou",
         "summary": "みなと大通り公園イルミネーション",
-        "priority": 228
+        "priority": 224
       },
       {
         "id": "78e484dd4606f768",
@@ -4018,12 +4159,12 @@
         "venue": "アミュプラザ鹿児島",
         "startDate": "2026-12-09",
         "endDate": "2026-12-20",
-        "daysUntil": -10,
+        "daysUntil": -11,
         "colorId": "",
         "sourceUrl": "https://amu.jrkagoshimacity.com/newsevent/detail/?cd=002376",
         "sourceName": "amu_plaza",
         "summary": "ショップニュース 2026/12/09〜2026/12/20 【期間限定SHOP】LA・PANADERIA DOTS/ブレッツェリア<洋菓子>",
-        "priority": 225
+        "priority": 221
       },
       {
         "id": "3da3d77940b41977",
@@ -4033,42 +4174,12 @@
         "venue": "かごしま近代文学館",
         "startDate": "2026-12-09",
         "endDate": "2027-06-21",
-        "daysUntil": -10,
+        "daysUntil": -11,
         "colorId": "",
         "sourceUrl": "https://www.city.kagoshima.lg.jp/soumu/shichoshitu/kouhou/shise/koho/documents/0812.xlsx",
         "sourceName": "kagoshima_city_excel",
         "summary": "近代文学館企画展「Let's go to the moutains!~作家×山~」(来年6月21日まで)",
-        "priority": 225
-      },
-      {
-        "id": "fcbc364549e65b64",
-        "title": "【出張ドリップ】熊本八代 ENDELEA COFFEE",
-        "category": "商業施設催事",
-        "rank": "C",
-        "venue": "マルヤガーデンズ",
-        "startDate": "2026-12-29",
-        "endDate": "2026-12-29",
-        "daysUntil": 10,
-        "colorId": "",
-        "sourceUrl": "https://www.maruya-gardens.com/event/%e3%80%90%e5%87%ba%e5%bc%b5%e3%83%89%e3%83%aa%e3%83%83%e3%83%97%e3%80%91%e7%86%8a%e6%9c%ac%e5%85%ab%e4%bb%a3-endelea-coffee/",
-        "sourceName": "maruya_gardens",
-        "summary": "【出張ドリップ】熊本八代 ENDELEA COFFEE",
-        "priority": 225
-      },
-      {
-        "id": "5d8d54ba95e3b487",
-        "title": "ショップニュース 2026/12/07〜2026/12/23 【期間限定ショップ】TSUTSUMU<洋菓子>",
-        "category": "商業施設催事",
-        "rank": "C",
-        "venue": "アミュプラザ鹿児島",
-        "startDate": "2026-12-07",
-        "endDate": "2026-12-23",
-        "daysUntil": -12,
-        "colorId": "",
-        "sourceUrl": "https://amu.jrkagoshimacity.com/newsevent/detail/?cd=002437",
-        "sourceName": "amu_plaza",
-        "summary": "ショップニュース 2026/12/07〜2026/12/23 【期間限定ショップ】TSUTSUMU<洋菓子>",
-        "priority": 217
+        "priority": 221
       },
       {
         "id": "4f7be161fb48ff35",
@@ -4078,12 +4189,27 @@
         "venue": "城山ホテル鹿児島 アメジスト(2階) または 開聞(2階)",
         "startDate": "2026-12-31",
         "endDate": "2027-01-01",
-        "daysUntil": 12,
+        "daysUntil": 11,
         "colorId": "",
         "sourceUrl": "https://www.shiroyama-g.co.jp/event/detail_1465.html",
         "sourceName": "shiroyama_hotel",
         "summary": "【宿泊者限定】年末年始郷土料理ダイニング 2026-2027",
-        "priority": 217
+        "priority": 221
+      },
+      {
+        "id": "5d8d54ba95e3b487",
+        "title": "ショップニュース 2026/12/07〜2026/12/23 【期間限定ショップ】TSUTSUMU<洋菓子>",
+        "category": "商業施設催事",
+        "rank": "C",
+        "venue": "アミュプラザ鹿児島",
+        "startDate": "2026-12-07",
+        "endDate": "2026-12-23",
+        "daysUntil": -13,
+        "colorId": "",
+        "sourceUrl": "https://amu.jrkagoshimacity.com/newsevent/detail/?cd=002437",
+        "sourceName": "amu_plaza",
+        "summary": "ショップニュース 2026/12/07〜2026/12/23 【期間限定ショップ】TSUTSUMU<洋菓子>",
+        "priority": 213
       },
       {
         "id": "56b6ed107f307420",
@@ -4093,12 +4219,12 @@
         "venue": "マルヤガーデンズ",
         "startDate": "2026-12-05",
         "endDate": "2026-12-27",
-        "daysUntil": -14,
+        "daysUntil": -15,
         "colorId": "",
         "sourceUrl": "https://www.maruya-gardens.com/event/yamamotorika/",
         "sourceName": "maruya_gardens",
         "summary": "【vol.63】山元梨香 絵画展 zenzaiマージナルギャラリー",
-        "priority": 209
+        "priority": 205
       },
       {
         "id": "89f5faff56e5a94e",
@@ -4108,12 +4234,12 @@
         "venue": "マルヤガーデンズ",
         "startDate": "2026-12-05",
         "endDate": "2026-12-26",
-        "daysUntil": -14,
+        "daysUntil": -15,
         "colorId": "",
         "sourceUrl": "https://www.maruya-gardens.com/event/rose-bud-2026-holiday-collection/",
         "sourceName": "maruya_gardens",
         "summary": "ROSE BUD 2026 HOLIDAY COLLECTION ローズバッド",
-        "priority": 209
+        "priority": 205
       },
       {
         "id": "ec588ee97a5f2afe",
@@ -4123,12 +4249,12 @@
         "venue": "平川動物公園",
         "startDate": "2026-12-05",
         "endDate": "2027-01-31",
-        "daysUntil": -14,
+        "daysUntil": -15,
         "colorId": "",
         "sourceUrl": "https://www.city.kagoshima.lg.jp/soumu/shichoshitu/kouhou/shise/koho/documents/0812.xlsx",
         "sourceName": "kagoshima_city_excel",
         "summary": "動物たちの裏の顔写真展...飼育員は見た(来年1月31日まで)",
-        "priority": 209
+        "priority": 205
       },
       {
         "id": "0d07978d5608c262",
@@ -4138,12 +4264,12 @@
         "venue": "アミュプラザ鹿児島",
         "startDate": "2026-12-04",
         "endDate": "2026-12-25",
-        "daysUntil": -15,
+        "daysUntil": -16,
         "colorId": "",
         "sourceUrl": "https://amu.jrkagoshimacity.com/newsevent/detail/?cd=002426",
         "sourceName": "amu_plaza",
         "summary": "鹿児島クリスマスマーケット2026",
-        "priority": 205
+        "priority": 201
       },
       {
         "id": "3f65b3be98e6378c",
@@ -4153,12 +4279,12 @@
         "venue": "マルヤガーデンズ",
         "startDate": "2026-12-04",
         "endDate": "2026-12-27",
-        "daysUntil": -15,
+        "daysUntil": -16,
         "colorId": "",
         "sourceUrl": "https://www.maruya-gardens.com/event/tom-ford-eyewear-special-trunk-show/",
         "sourceName": "maruya_gardens",
         "summary": "TOM FORD EYEWEAR SPECIAL TRUNK SHOW ディーアイ カゴシマ",
-        "priority": 205
+        "priority": 201
       },
       {
         "id": "3bf1b54541544730",
@@ -4168,12 +4294,12 @@
         "venue": "4階展示場",
         "startDate": "2026-12-02",
         "endDate": "2027-01-18",
-        "daysUntil": -17,
+        "daysUntil": -18,
         "colorId": "",
         "sourceUrl": "https://www.city.kagoshima.lg.jp/soumu/shichoshitu/kouhou/shise/koho/documents/0812.xlsx",
         "sourceName": "kagoshima_city_excel",
         "summary": "培養肉巡回展(来年1月18日まで) ※12月14日~21日を除く",
-        "priority": 197
+        "priority": 193
       },
       {
         "id": "10dfc3fbcd2581f8",
@@ -4183,12 +4309,12 @@
         "venue": "企画展示室",
         "startDate": "2026-12-01",
         "endDate": "2026-12-20",
-        "daysUntil": -18,
+        "daysUntil": -19,
         "colorId": "",
         "sourceUrl": "https://www.city.kagoshima.lg.jp/soumu/shichoshitu/kouhou/shise/koho/documents/0812.xlsx",
         "sourceName": "kagoshima_city_excel",
         "summary": "特別企画展「剥かれた石~市内出土の石の器物」(12月20日まで)",
-        "priority": 193
+        "priority": 189
       },
       {
         "id": "41c222e358d27edb",
@@ -4198,12 +4324,12 @@
         "venue": "企画展示室",
         "startDate": "2026-12-01",
         "endDate": "2027-01-17",
-        "daysUntil": -18,
+        "daysUntil": -19,
         "colorId": "",
         "sourceUrl": "https://www.city.kagoshima.lg.jp/soumu/shichoshitu/kouhou/shise/koho/documents/0812.xlsx",
         "sourceName": "kagoshima_city_excel",
         "summary": "小企画展 谷口午二展 春風駘蕩-絵と人のあいだ-(来年1月17日まで)",
-        "priority": 193
+        "priority": 189
       },
       {
         "id": "7419ddbc344c3649",
@@ -4213,12 +4339,12 @@
         "venue": "常設展示室",
         "startDate": "2026-12-01",
         "endDate": "2027-02-14",
-        "daysUntil": -18,
+        "daysUntil": -19,
         "colorId": "",
         "sourceUrl": "https://www.city.kagoshima.lg.jp/soumu/shichoshitu/kouhou/shise/koho/documents/0812.xlsx",
         "sourceName": "kagoshima_city_excel",
         "summary": "冬の所蔵品展 特集:谷口午二をめぐる鹿児島の作家たち(来年2月14日まで)",
-        "priority": 193
+        "priority": 189
       },
       {
         "id": "6e13a0410fca7516",
@@ -4228,12 +4354,12 @@
         "venue": "マルヤガーデンズ",
         "startDate": "2026-12-01",
         "endDate": "2026-12-31",
-        "daysUntil": -18,
+        "daysUntil": -19,
         "colorId": "",
         "sourceUrl": "https://www.maruya-gardens.com/event/%e6%96%b0%e4%bd%9c%e3%82%a2%e3%82%a4%e3%83%86%e3%83%a0/",
         "sourceName": "maruya_gardens",
         "summary": "新作アイテム ルートートギャラリー",
-        "priority": 193
+        "priority": 189
       },
       {
         "id": "c7d1df71e3e2a222",
@@ -4243,12 +4369,12 @@
         "venue": "マルヤガーデンズ",
         "startDate": "2026-12-01",
         "endDate": "2026-12-27",
-        "daysUntil": -18,
+        "daysUntil": -19,
         "colorId": "",
         "sourceUrl": "https://www.maruya-gardens.com/event/%e3%81%9d%e3%81%ae%e4%bf%9d%e9%99%ba%e6%9b%b8%e9%a1%9e%e3%80%81%e5%bf%85%e8%a6%81%e3%81%aa%e3%82%82%e3%81%ae%e4%b8%8d%e8%a6%81%e3%81%aa%e3%82%82%e3%81%ae%e4%bb%95%e5%88%86%e3%81%91%e3%81%97%e3%81%be/",
         "sourceName": "maruya_gardens",
         "summary": "その保険書類、必要なもの不要なもの仕分けします ほけんの110番",
-        "priority": 193
+        "priority": 189
       },
       {
         "id": "c3000daacc247def",
@@ -4258,7 +4384,7 @@
         "venue": "",
         "startDate": "2026-07-18",
         "endDate": "2026-12-31",
-        "daysUntil": -154,
+        "daysUntil": -155,
         "colorId": "",
         "sourceUrl": "https://www.kagoshima-kankou.com/event/71090",
         "sourceName": "kagoshima_kankou",
@@ -4273,7 +4399,7 @@
         "venue": "",
         "startDate": "2026-08-12",
         "endDate": "2027-01-11",
-        "daysUntil": -129,
+        "daysUntil": -130,
         "colorId": "",
         "sourceUrl": "https://www.pref.kagoshima.jp/ab10/kyoiku-bunka/bunka/shinko/rekishibunkazone_stamp.html",
         "sourceName": "kagoshima_yokanavi",
@@ -4288,7 +4414,7 @@
         "venue": "北薩摩エリア",
         "startDate": "2026-09-01",
         "endDate": "2027-01-31",
-        "daysUntil": -109,
+        "daysUntil": -110,
         "colorId": "",
         "sourceUrl": "https://www.kagoshima-kankou.com/event/71123",
         "sourceName": "kagoshima_kankou",
@@ -4303,7 +4429,7 @@
         "venue": "",
         "startDate": "2026-09-19",
         "endDate": "2027-02-28",
-        "daysUntil": -91,
+        "daysUntil": -92,
         "colorId": "",
         "sourceUrl": "https://www.city.kagoshima.lg.jp/kan-suishin/shisetsu/kanko/inoue3.html",
         "sourceName": "kagoshima_yokanavi",
@@ -4318,7 +4444,7 @@
         "venue": "",
         "startDate": "2026-10-01",
         "endDate": "2027-01-31",
-        "daysUntil": -79,
+        "daysUntil": -80,
         "colorId": "",
         "sourceUrl": "https://fuchigami.qlear.net/wanoku-stamprally2026_eventsite/top",
         "sourceName": "kagoshima_yokanavi",
@@ -4333,7 +4459,7 @@
         "venue": "南薩摩エリア",
         "startDate": "2026-10-24",
         "endDate": "2027-02-28",
-        "daysUntil": -56,
+        "daysUntil": -57,
         "colorId": "",
         "sourceUrl": "https://www.kagoshima-kankou.com/event/71145",
         "sourceName": "kagoshima_kankou",
@@ -4348,7 +4474,7 @@
         "venue": "中薩摩エリア",
         "startDate": "2026-10-31",
         "endDate": "2026-12-28",
-        "daysUntil": -49,
+        "daysUntil": -50,
         "colorId": "",
         "sourceUrl": "https://www.kagoshima-kankou.com/event/70915",
         "sourceName": "kagoshima_kankou",
@@ -4363,7 +4489,7 @@
         "venue": "北薩摩エリア",
         "startDate": "2026-11-01",
         "endDate": "2027-03-14",
-        "daysUntil": -48,
+        "daysUntil": -49,
         "colorId": "",
         "sourceUrl": "https://www.kagoshima-kankou.com/event/53634",
         "sourceName": "kagoshima_kankou",
@@ -4378,7 +4504,7 @@
         "venue": "大隅エリア",
         "startDate": "2026-11-03",
         "endDate": "2027-01-31",
-        "daysUntil": -46,
+        "daysUntil": -47,
         "colorId": "",
         "sourceUrl": "https://www.kagoshima-kankou.com/event/71141",
         "sourceName": "kagoshima_kankou",
@@ -4393,7 +4519,7 @@
         "venue": "中薩摩エリア",
         "startDate": "2026-11-06",
         "endDate": "2027-01-04",
-        "daysUntil": -43,
+        "daysUntil": -44,
         "colorId": "",
         "sourceUrl": "https://www.kagoshima-kankou.com/event/52806",
         "sourceName": "kagoshima_kankou",
@@ -4408,11 +4534,26 @@
         "venue": "",
         "startDate": "2026-11-06",
         "endDate": "2027-01-04",
-        "daysUntil": -43,
+        "daysUntil": -44,
         "colorId": "",
         "sourceUrl": "https://www.jrkagoshimacity.com/newsevent/detail/?cd=002407",
         "sourceName": "kagoshima_yokanavi",
         "summary": "アミュプラザ鹿児島 KAGOSHIMA CENTRAL ARC",
+        "priority": 170
+      },
+      {
+        "id": "6626e969a26a917b",
+        "title": "LUMI Satsuma 2026",
+        "category": "観光",
+        "rank": "B",
+        "venue": "中薩摩エリア",
+        "startDate": "2026-11-07",
+        "endDate": "2027-01-11",
+        "daysUntil": -43,
+        "colorId": "",
+        "sourceUrl": "https://www.kagoshima-kankou.com/event/70521",
+        "sourceName": "kagoshima_kankou",
+        "summary": "LUMI Satsuma 2026",
         "priority": 170
       }
     ]
