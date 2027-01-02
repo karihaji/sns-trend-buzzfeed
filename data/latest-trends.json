@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2027-01-02T10:06:00+09:00",
-  "trendUpdatedAt": "2027-01-02T10:06:00+09:00",
+  "updatedAt": "2027-01-02T18:58:00+09:00",
+  "trendUpdatedAt": "2027-01-02T18:58:00+09:00",
   "trendCollection": {
     "status": "fresh",
-    "attemptedAt": "2027-01-02T10:06:00+09:00",
+    "attemptedAt": "2027-01-02T18:58:00+09:00",
     "collectedItems": 60,
     "publishedItems": 60,
     "retainedFrom": null
@@ -12,8 +12,8 @@
   "note": "Google Trends RSSと公開RSS検索から候補フレーズを抽出し、ウォッチリストと除外語でSNS投稿向けテーマに絞り込んでいます。",
   "items": [
     {
-      "id": "76399be27763",
-      "keyword": "浜口京子",
+      "id": "9af1bce42baa",
+      "keyword": "マックポーク",
       "watchlist": "actual_public_trend",
       "watchlistLabel": "実トレンド",
       "rank": 1,
@@ -36,18 +36,18 @@
         "検索急上昇"
       ],
       "realtimeCount": null,
-      "capturedAt": "2027-01-02T10:06:00+09:00",
+      "capturedAt": "2027-01-02T18:58:00+09:00",
       "series": [
         {
-          "time": "10:06",
+          "time": "18:58",
           "score": 100
         }
       ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E6%B5%9C%E5%8F%A3%E4%BA%AC%E5%AD%90"
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E3%83%9E%E3%83%83%E3%82%AF%E3%83%9D%E3%83%BC%E3%82%AF"
     },
     {
-      "id": "550c0d9bab4b",
-      "keyword": "バックス 対 シクサーズ",
+      "id": "7ad9c624422f",
+      "keyword": "福西崇史",
       "watchlist": "actual_public_trend",
       "watchlistLabel": "実トレンド",
       "rank": 1,
@@ -70,18 +70,86 @@
         "検索急上昇"
       ],
       "realtimeCount": null,
-      "capturedAt": "2027-01-02T10:06:00+09:00",
+      "capturedAt": "2027-01-02T18:58:00+09:00",
       "series": [
         {
-          "time": "10:06",
+          "time": "18:58",
           "score": 100
         }
       ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E3%83%90%E3%83%83%E3%82%AF%E3%82%B9%20%E5%AF%BE%20%E3%82%B7%E3%82%AF%E3%82%B5%E3%83%BC%E3%82%BA"
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E7%A6%8F%E8%A5%BF%E5%B4%87%E5%8F%B2"
     },
     {
-      "id": "0f4998616d38",
-      "keyword": "東洋大学 駅伝",
+      "id": "733516e253be",
+      "keyword": "矢部浩之",
+      "watchlist": "actual_public_trend",
+      "watchlistLabel": "実トレンド",
+      "rank": 1,
+      "previousRank": null,
+      "rankChange": null,
+      "score": 100,
+      "previousScore": null,
+      "scoreChange": 100,
+      "yesterdayScore": null,
+      "yesterdayChange": null,
+      "direction": "new",
+      "trendStatus": "actual_trend",
+      "appearCount": 1,
+      "signalType": "daily_trend",
+      "evidenceCount": 3,
+      "previousEvidenceCount": null,
+      "evidenceChange": null,
+      "topicSourceCount": 1,
+      "topicSources": [
+        "検索急上昇"
+      ],
+      "realtimeCount": null,
+      "capturedAt": "2027-01-02T18:58:00+09:00",
+      "series": [
+        {
+          "time": "18:58",
+          "score": 100
+        }
+      ],
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E7%9F%A2%E9%83%A8%E6%B5%A9%E4%B9%8B"
+    },
+    {
+      "id": "ee54b7c0134c",
+      "keyword": "ドジャース",
+      "watchlist": "actual_public_trend",
+      "watchlistLabel": "実トレンド",
+      "rank": 1,
+      "previousRank": null,
+      "rankChange": null,
+      "score": 100,
+      "previousScore": null,
+      "scoreChange": 100,
+      "yesterdayScore": null,
+      "yesterdayChange": null,
+      "direction": "new",
+      "trendStatus": "actual_trend",
+      "appearCount": 1,
+      "signalType": "daily_trend",
+      "evidenceCount": 3,
+      "previousEvidenceCount": null,
+      "evidenceChange": null,
+      "topicSourceCount": 1,
+      "topicSources": [
+        "検索急上昇"
+      ],
+      "realtimeCount": null,
+      "capturedAt": "2027-01-02T18:58:00+09:00",
+      "series": [
+        {
+          "time": "18:58",
+          "score": 100
+        }
+      ],
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E3%83%89%E3%82%B8%E3%83%A3%E3%83%BC%E3%82%B9"
+    },
+    {
+      "id": "0d8a9eec6796",
+      "keyword": "亀梨 和也",
       "watchlist": "actual_public_trend",
       "watchlistLabel": "実トレンド",
       "rank": 2,
@@ -104,18 +172,18 @@
         "検索急上昇"
       ],
       "realtimeCount": null,
-      "capturedAt": "2027-01-02T10:06:00+09:00",
+      "capturedAt": "2027-01-02T18:58:00+09:00",
       "series": [
         {
-          "time": "10:06",
+          "time": "18:58",
           "score": 100
         }
       ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E6%9D%B1%E6%B4%8B%E5%A4%A7%E5%AD%A6%20%E9%A7%85%E4%BC%9D"
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E4%BA%80%E6%A2%A8%20%E5%92%8C%E4%B9%9F"
     },
     {
-      "id": "e8910f6e3ffa",
-      "keyword": "妻夫木聡",
+      "id": "0ee1eb54d10e",
+      "keyword": "アメリカ横断ウルトラクイズ 2027",
       "watchlist": "actual_public_trend",
       "watchlistLabel": "実トレンド",
       "rank": 3,
@@ -138,18 +206,18 @@
         "検索急上昇"
       ],
       "realtimeCount": null,
-      "capturedAt": "2027-01-02T10:06:00+09:00",
+      "capturedAt": "2027-01-02T18:58:00+09:00",
       "series": [
         {
-          "time": "10:06",
+          "time": "18:58",
           "score": 100
         }
       ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E5%A6%BB%E5%A4%AB%E6%9C%A8%E8%81%A1"
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E3%82%A2%E3%83%A1%E3%83%AA%E3%82%AB%E6%A8%AA%E6%96%AD%E3%82%A6%E3%83%AB%E3%83%88%E3%83%A9%E3%82%AF%E3%82%A4%E3%82%BA%202027"
     },
     {
-      "id": "82ef51ad42de",
-      "keyword": "ロサンゼルス・ドジャース",
+      "id": "8f8cc3504e98",
+      "keyword": "三浦知良",
       "watchlist": "actual_public_trend",
       "watchlistLabel": "実トレンド",
       "rank": 4,
@@ -172,18 +240,18 @@
         "検索急上昇"
       ],
       "realtimeCount": null,
-      "capturedAt": "2027-01-02T10:06:00+09:00",
+      "capturedAt": "2027-01-02T18:58:00+09:00",
       "series": [
         {
-          "time": "10:06",
+          "time": "18:58",
           "score": 100
         }
       ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E3%83%AD%E3%82%B5%E3%83%B3%E3%82%BC%E3%83%AB%E3%82%B9%E3%83%BB%E3%83%89%E3%82%B8%E3%83%A3%E3%83%BC%E3%82%B9"
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E4%B8%89%E6%B5%A6%E7%9F%A5%E8%89%AF"
     },
     {
-      "id": "eb37bafca7e9",
-      "keyword": "the alfee",
+      "id": "41cf7d1f57f2",
+      "keyword": "小栗忠順",
       "watchlist": "actual_public_trend",
       "watchlistLabel": "実トレンド",
       "rank": 5,
@@ -206,120 +274,18 @@
         "検索急上昇"
       ],
       "realtimeCount": null,
-      "capturedAt": "2027-01-02T10:06:00+09:00",
+      "capturedAt": "2027-01-02T18:58:00+09:00",
       "series": [
         {
-          "time": "10:06",
+          "time": "18:58",
           "score": 100
         }
       ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=the%20alfee"
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E5%B0%8F%E6%A0%97%E5%BF%A0%E9%A0%86"
     },
     {
-      "id": "c1093ebb545a",
-      "keyword": "権太坂",
-      "watchlist": "actual_public_trend",
-      "watchlistLabel": "Xで話題",
-      "rank": 7,
-      "previousRank": null,
-      "rankChange": null,
-      "score": 100,
-      "previousScore": null,
-      "scoreChange": 100,
-      "yesterdayScore": null,
-      "yesterdayChange": null,
-      "direction": "new",
-      "trendStatus": "actual_trend",
-      "appearCount": 1,
-      "signalType": "yahoo_realtime",
-      "evidenceCount": 6,
-      "previousEvidenceCount": null,
-      "evidenceChange": null,
-      "topicSourceCount": 1,
-      "topicSources": [
-        "Yahoo!リアルタイム検索"
-      ],
-      "realtimeCount": 177,
-      "capturedAt": "2027-01-02T10:06:00+09:00",
-      "series": [
-        {
-          "time": "10:06",
-          "score": 100
-        }
-      ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search/matome/194fe4bd4cc24bacb349a6cb00761d1a-1798851300?rkf=1&ifr=tl_matometl"
-    },
-    {
-      "id": "c1e90ff91089",
-      "keyword": "山梨学院中学高等学校",
-      "watchlist": "actual_public_trend",
-      "watchlistLabel": "Xで話題",
-      "rank": 10,
-      "previousRank": null,
-      "rankChange": null,
-      "score": 100,
-      "previousScore": null,
-      "scoreChange": 100,
-      "yesterdayScore": null,
-      "yesterdayChange": null,
-      "direction": "new",
-      "trendStatus": "actual_trend",
-      "appearCount": 1,
-      "signalType": "yahoo_realtime",
-      "evidenceCount": 9,
-      "previousEvidenceCount": null,
-      "evidenceChange": null,
-      "topicSourceCount": 1,
-      "topicSources": [
-        "Yahoo!リアルタイム検索"
-      ],
-      "realtimeCount": 681,
-      "capturedAt": "2027-01-02T10:06:00+09:00",
-      "series": [
-        {
-          "time": "10:06",
-          "score": 100
-        }
-      ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search/matome/2e30c6db79b642d0839223292c1ec608-1798851600?rkf=1&ifr=tl_matometl"
-    },
-    {
-      "id": "631447d97736",
-      "keyword": "ja&apos;kobi gillespie",
-      "watchlist": "actual_public_trend",
-      "watchlistLabel": "実トレンド",
-      "rank": 6,
-      "previousRank": null,
-      "rankChange": null,
-      "score": 99,
-      "previousScore": null,
-      "scoreChange": 99,
-      "yesterdayScore": null,
-      "yesterdayChange": null,
-      "direction": "new",
-      "trendStatus": "actual_trend",
-      "appearCount": 1,
-      "signalType": "daily_trend",
-      "evidenceCount": 3,
-      "previousEvidenceCount": null,
-      "evidenceChange": null,
-      "topicSourceCount": 1,
-      "topicSources": [
-        "検索急上昇"
-      ],
-      "realtimeCount": null,
-      "capturedAt": "2027-01-02T10:06:00+09:00",
-      "series": [
-        {
-          "time": "10:06",
-          "score": 99
-        }
-      ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=ja%26apos%3Bkobi%20gillespie"
-    },
-    {
-      "id": "0af7539a1890",
-      "keyword": "箱根駅伝 レクサス",
+      "id": "c1e0b5014095",
+      "keyword": "加藤浩次",
       "watchlist": "actual_public_trend",
       "watchlistLabel": "実トレンド",
       "rank": 7,
@@ -342,96 +308,28 @@
         "検索急上昇"
       ],
       "realtimeCount": null,
-      "capturedAt": "2027-01-02T10:06:00+09:00",
+      "capturedAt": "2027-01-02T18:58:00+09:00",
       "series": [
         {
-          "time": "10:06",
+          "time": "18:58",
           "score": 97
         }
       ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E7%AE%B1%E6%A0%B9%E9%A7%85%E4%BC%9D%20%E3%83%AC%E3%82%AF%E3%82%B5%E3%82%B9"
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E5%8A%A0%E8%97%A4%E6%B5%A9%E6%AC%A1"
     },
     {
-      "id": "322331d1baed",
-      "keyword": "大学駅伝",
-      "watchlist": "actual_public_trend",
-      "watchlistLabel": "Xで話題",
-      "rank": 11,
-      "previousRank": null,
-      "rankChange": null,
-      "score": 97,
-      "previousScore": null,
-      "scoreChange": 97,
-      "yesterdayScore": null,
-      "yesterdayChange": null,
-      "direction": "new",
-      "trendStatus": "actual_trend",
-      "appearCount": 1,
-      "signalType": "yahoo_realtime",
-      "evidenceCount": 6,
-      "previousEvidenceCount": null,
-      "evidenceChange": null,
-      "topicSourceCount": 1,
-      "topicSources": [
-        "Yahoo!リアルタイム検索"
-      ],
-      "realtimeCount": 345,
-      "capturedAt": "2027-01-02T10:06:00+09:00",
-      "series": [
-        {
-          "time": "10:06",
-          "score": 97
-        }
-      ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search/matome/cbe68608b9cf4751bb2ee84b86161315-1798851300?rkf=1&ifr=tl_matometl"
-    },
-    {
-      "id": "2bf507241279",
-      "keyword": "ヴィクター・キムタイ",
-      "watchlist": "actual_public_trend",
-      "watchlistLabel": "Xで話題",
-      "rank": 11,
-      "previousRank": null,
-      "rankChange": null,
-      "score": 97,
-      "previousScore": null,
-      "scoreChange": 97,
-      "yesterdayScore": null,
-      "yesterdayChange": null,
-      "direction": "new",
-      "trendStatus": "actual_trend",
-      "appearCount": 1,
-      "signalType": "yahoo_realtime",
-      "evidenceCount": 6,
-      "previousEvidenceCount": null,
-      "evidenceChange": null,
-      "topicSourceCount": 1,
-      "topicSources": [
-        "Yahoo!リアルタイム検索"
-      ],
-      "realtimeCount": 81,
-      "capturedAt": "2027-01-02T10:06:00+09:00",
-      "series": [
-        {
-          "time": "10:06",
-          "score": 97
-        }
-      ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search/matome/a80a12a2ad534aa8ab542b6b6d82166d-1798851300?rkf=1&ifr=tl_matometl"
-    },
-    {
-      "id": "503c0c3571a4",
-      "keyword": "23億通あった元日の年賀状",
+      "id": "49ac70b7642f",
+      "keyword": "福井県内",
       "watchlist": "public_topic",
       "watchlistLabel": "総合話題",
       "rank": 1,
-      "previousRank": 4,
-      "rankChange": 3,
+      "previousRank": 2,
+      "rankChange": 1,
       "score": 96,
-      "previousScore": 80,
-      "scoreChange": 16,
-      "yesterdayScore": 80,
-      "yesterdayChange": 16,
+      "previousScore": 88,
+      "scoreChange": 8,
+      "yesterdayScore": null,
+      "yesterdayChange": null,
       "direction": "up",
       "trendStatus": "actual_topic",
       "appearCount": 2,
@@ -445,319 +343,109 @@
         "ビジネス"
       ],
       "realtimeCount": null,
-      "capturedAt": "2027-01-02T10:06:00+09:00",
+      "capturedAt": "2027-01-02T18:58:00+09:00",
       "series": [
         {
-          "time": "19:47",
-          "score": 80
+          "time": "10:06",
+          "score": 88
         },
         {
-          "time": "10:06",
+          "time": "18:58",
           "score": 96
         }
       ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=23%E5%84%84%E9%80%9A%E3%81%82%E3%81%A3%E3%81%9F%E5%85%83%E6%97%A5%E3%81%AE%E5%B9%B4%E8%B3%80%E7%8A%B6"
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E7%A6%8F%E4%BA%95%E7%9C%8C%E5%86%85"
     },
     {
-      "id": "c78b8cdc969a",
-      "keyword": "テスラ",
+      "id": "1e9fdda3f8ae",
+      "keyword": "静岡学園",
       "watchlist": "public_topic",
-      "watchlistLabel": "テクノロジー",
+      "watchlistLabel": "総合話題",
       "rank": 1,
-      "previousRank": 1,
-      "rankChange": 0,
+      "previousRank": 15,
+      "rankChange": 14,
       "score": 96,
-      "previousScore": 96,
-      "scoreChange": 0,
-      "yesterdayScore": 96,
-      "yesterdayChange": 0,
-      "direction": "flat",
+      "previousScore": 62,
+      "scoreChange": 34,
+      "yesterdayScore": null,
+      "yesterdayChange": null,
+      "direction": "up",
       "trendStatus": "actual_topic",
-      "appearCount": 3,
+      "appearCount": 2,
+      "signalType": "topic_trend",
+      "evidenceCount": 2,
+      "previousEvidenceCount": 1,
+      "evidenceChange": 1,
+      "topicSourceCount": 2,
+      "topicSources": [
+        "総合話題",
+        "スポーツ"
+      ],
+      "realtimeCount": null,
+      "capturedAt": "2027-01-02T18:58:00+09:00",
+      "series": [
+        {
+          "time": "19:21",
+          "score": 62
+        },
+        {
+          "time": "18:58",
+          "score": 96
+        }
+      ],
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E9%9D%99%E5%B2%A1%E5%AD%A6%E5%9C%92"
+    },
+    {
+      "id": "fd5c61ffcded",
+      "keyword": "アングル",
+      "watchlist": "public_topic",
+      "watchlistLabel": "ビジネス",
+      "rank": 2,
+      "previousRank": 22,
+      "rankChange": 20,
+      "score": 96,
+      "previousScore": 58,
+      "scoreChange": 38,
+      "yesterdayScore": null,
+      "yesterdayChange": null,
+      "direction": "up",
+      "trendStatus": "actual_topic",
+      "appearCount": 2,
       "signalType": "topic_trend",
       "evidenceCount": 1,
       "previousEvidenceCount": 1,
       "evidenceChange": 0,
       "topicSourceCount": 1,
       "topicSources": [
-        "テクノロジー"
-      ],
-      "realtimeCount": null,
-      "capturedAt": "2027-01-02T10:06:00+09:00",
-      "series": [
-        {
-          "time": "10:14",
-          "score": 84
-        },
-        {
-          "time": "19:47",
-          "score": 96
-        },
-        {
-          "time": "10:06",
-          "score": 96
-        }
-      ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E3%83%86%E3%82%B9%E3%83%A9"
-    },
-    {
-      "id": "8aaf8ea6a018",
-      "keyword": "中国AI法 国家安全脅かす情報生成を禁止",
-      "watchlist": "public_topic",
-      "watchlistLabel": "総合話題",
-      "rank": 1,
-      "previousRank": null,
-      "rankChange": null,
-      "score": 92,
-      "previousScore": null,
-      "scoreChange": 92,
-      "yesterdayScore": null,
-      "yesterdayChange": null,
-      "direction": "new",
-      "trendStatus": "actual_topic",
-      "appearCount": 1,
-      "signalType": "topic_trend",
-      "evidenceCount": 2,
-      "previousEvidenceCount": null,
-      "evidenceChange": null,
-      "topicSourceCount": 2,
-      "topicSources": [
-        "総合話題",
         "ビジネス"
       ],
       "realtimeCount": null,
-      "capturedAt": "2027-01-02T10:06:00+09:00",
+      "capturedAt": "2027-01-02T18:58:00+09:00",
       "series": [
         {
           "time": "10:06",
-          "score": 92
-        }
-      ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E4%B8%AD%E5%9B%BDAI%E6%B3%95%20%E5%9B%BD%E5%AE%B6%E5%AE%89%E5%85%A8%E8%84%85%E3%81%8B%E3%81%99%E6%83%85%E5%A0%B1%E7%94%9F%E6%88%90%E3%82%92%E7%A6%81%E6%AD%A2"
-    },
-    {
-      "id": "2ebe05c74302",
-      "keyword": "アジアで低下する日本の存在感",
-      "watchlist": "public_topic",
-      "watchlistLabel": "総合話題",
-      "rank": 1,
-      "previousRank": null,
-      "rankChange": null,
-      "score": 92,
-      "previousScore": null,
-      "scoreChange": 92,
-      "yesterdayScore": null,
-      "yesterdayChange": null,
-      "direction": "new",
-      "trendStatus": "actual_topic",
-      "appearCount": 1,
-      "signalType": "topic_trend",
-      "evidenceCount": 2,
-      "previousEvidenceCount": null,
-      "evidenceChange": null,
-      "topicSourceCount": 2,
-      "topicSources": [
-        "総合話題",
-        "ビジネス"
-      ],
-      "realtimeCount": null,
-      "capturedAt": "2027-01-02T10:06:00+09:00",
-      "series": [
+          "score": 58
+        },
         {
-          "time": "10:06",
-          "score": 92
+          "time": "18:58",
+          "score": 96
         }
       ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E3%82%A2%E3%82%B8%E3%82%A2%E3%81%A7%E4%BD%8E%E4%B8%8B%E3%81%99%E3%82%8B%E6%97%A5%E6%9C%AC%E3%81%AE%E5%AD%98%E5%9C%A8%E6%84%9F"
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E3%82%A2%E3%83%B3%E3%82%B0%E3%83%AB"
     },
     {
-      "id": "be89775134fd",
-      "keyword": "菊池風磨",
-      "watchlist": "public_topic",
-      "watchlistLabel": "総合話題",
-      "rank": 1,
-      "previousRank": null,
-      "rankChange": null,
-      "score": 92,
-      "previousScore": null,
-      "scoreChange": 92,
-      "yesterdayScore": null,
-      "yesterdayChange": null,
-      "direction": "new",
-      "trendStatus": "actual_topic",
-      "appearCount": 1,
-      "signalType": "topic_trend",
-      "evidenceCount": 2,
-      "previousEvidenceCount": null,
-      "evidenceChange": null,
-      "topicSourceCount": 2,
-      "topicSources": [
-        "総合話題",
-        "エンタメ"
-      ],
-      "realtimeCount": null,
-      "capturedAt": "2027-01-02T10:06:00+09:00",
-      "series": [
-        {
-          "time": "10:06",
-          "score": 92
-        }
-      ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E8%8F%8A%E6%B1%A0%E9%A2%A8%E7%A3%A8"
-    },
-    {
-      "id": "614dfa6b4840",
-      "keyword": "箱根 異例のスローペースで始まる",
-      "watchlist": "public_topic",
-      "watchlistLabel": "総合話題",
-      "rank": 1,
-      "previousRank": null,
-      "rankChange": null,
-      "score": 92,
-      "previousScore": null,
-      "scoreChange": 92,
-      "yesterdayScore": null,
-      "yesterdayChange": null,
-      "direction": "new",
-      "trendStatus": "actual_topic",
-      "appearCount": 1,
-      "signalType": "topic_trend",
-      "evidenceCount": 2,
-      "previousEvidenceCount": null,
-      "evidenceChange": null,
-      "topicSourceCount": 2,
-      "topicSources": [
-        "総合話題",
-        "スポーツ"
-      ],
-      "realtimeCount": null,
-      "capturedAt": "2027-01-02T10:06:00+09:00",
-      "series": [
-        {
-          "time": "10:06",
-          "score": 92
-        }
-      ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E7%AE%B1%E6%A0%B9%20%E7%95%B0%E4%BE%8B%E3%81%AE%E3%82%B9%E3%83%AD%E3%83%BC%E3%83%9A%E3%83%BC%E3%82%B9%E3%81%A7%E5%A7%8B%E3%81%BE%E3%82%8B"
-    },
-    {
-      "id": "6f5424322a64",
-      "keyword": "新年幕開けたプレミアリーグ!!リーズ",
-      "watchlist": "public_topic",
-      "watchlistLabel": "総合話題",
-      "rank": 1,
-      "previousRank": null,
-      "rankChange": null,
-      "score": 92,
-      "previousScore": null,
-      "scoreChange": 92,
-      "yesterdayScore": null,
-      "yesterdayChange": null,
-      "direction": "new",
-      "trendStatus": "actual_topic",
-      "appearCount": 1,
-      "signalType": "topic_trend",
-      "evidenceCount": 2,
-      "previousEvidenceCount": null,
-      "evidenceChange": null,
-      "topicSourceCount": 2,
-      "topicSources": [
-        "総合話題",
-        "スポーツ"
-      ],
-      "realtimeCount": null,
-      "capturedAt": "2027-01-02T10:06:00+09:00",
-      "series": [
-        {
-          "time": "10:06",
-          "score": 92
-        }
-      ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E6%96%B0%E5%B9%B4%E5%B9%95%E9%96%8B%E3%81%91%E3%81%9F%E3%83%97%E3%83%AC%E3%83%9F%E3%82%A2%E3%83%AA%E3%83%BC%E3%82%B0!!%E3%83%AA%E3%83%BC%E3%82%BA"
-    },
-    {
-      "id": "a360c7e9e479",
-      "keyword": "サッカー天皇杯 鹿島アントラーズ",
-      "watchlist": "public_topic",
-      "watchlistLabel": "総合話題",
-      "rank": 1,
-      "previousRank": null,
-      "rankChange": null,
-      "score": 92,
-      "previousScore": null,
-      "scoreChange": 92,
-      "yesterdayScore": null,
-      "yesterdayChange": null,
-      "direction": "new",
-      "trendStatus": "actual_topic",
-      "appearCount": 1,
-      "signalType": "topic_trend",
-      "evidenceCount": 2,
-      "previousEvidenceCount": null,
-      "evidenceChange": null,
-      "topicSourceCount": 2,
-      "topicSources": [
-        "総合話題",
-        "スポーツ"
-      ],
-      "realtimeCount": null,
-      "capturedAt": "2027-01-02T10:06:00+09:00",
-      "series": [
-        {
-          "time": "10:06",
-          "score": 92
-        }
-      ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E3%82%B5%E3%83%83%E3%82%AB%E3%83%BC%E5%A4%A9%E7%9A%87%E6%9D%AF%20%E9%B9%BF%E5%B3%B6%E3%82%A2%E3%83%B3%E3%83%88%E3%83%A9%E3%83%BC%E3%82%BA"
-    },
-    {
-      "id": "dada5d8d2cc7",
-      "keyword": "朝寝坊",
-      "watchlist": "public_topic",
-      "watchlistLabel": "総合話題",
-      "rank": 1,
-      "previousRank": null,
-      "rankChange": null,
-      "score": 92,
-      "previousScore": null,
-      "scoreChange": 92,
-      "yesterdayScore": null,
-      "yesterdayChange": null,
-      "direction": "new",
-      "trendStatus": "actual_topic",
-      "appearCount": 1,
-      "signalType": "topic_trend",
-      "evidenceCount": 2,
-      "previousEvidenceCount": null,
-      "evidenceChange": null,
-      "topicSourceCount": 2,
-      "topicSources": [
-        "総合話題",
-        "スポーツ"
-      ],
-      "realtimeCount": null,
-      "capturedAt": "2027-01-02T10:06:00+09:00",
-      "series": [
-        {
-          "time": "10:06",
-          "score": 92
-        }
-      ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E6%9C%9D%E5%AF%9D%E5%9D%8A"
-    },
-    {
-      "id": "c5080b605f21",
-      "keyword": "国産MPU性能10倍超",
+      "id": "4e5cc37c6f95",
+      "keyword": "AIに勝てる最強の資格",
       "watchlist": "public_topic",
       "watchlistLabel": "テクノロジー",
-      "rank": 3,
-      "previousRank": 4,
-      "rankChange": 1,
-      "score": 92,
-      "previousScore": 82,
-      "scoreChange": 10,
-      "yesterdayScore": 82,
-      "yesterdayChange": 10,
+      "rank": 8,
+      "previousRank": 24,
+      "rankChange": 16,
+      "score": 96,
+      "previousScore": 58,
+      "scoreChange": 38,
+      "yesterdayScore": null,
+      "yesterdayChange": null,
       "direction": "up",
       "trendStatus": "actual_topic",
       "appearCount": 2,
@@ -770,30 +458,208 @@
         "テクノロジー"
       ],
       "realtimeCount": null,
-      "capturedAt": "2027-01-02T10:06:00+09:00",
+      "capturedAt": "2027-01-02T18:58:00+09:00",
       "series": [
         {
-          "time": "19:47",
-          "score": 82
+          "time": "10:06",
+          "score": 58
         },
         {
-          "time": "10:06",
-          "score": 92
+          "time": "18:58",
+          "score": 96
         }
       ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E5%9B%BD%E7%94%A3MPU%E6%80%A7%E8%83%BD10%E5%80%8D%E8%B6%85"
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=AI%E3%81%AB%E5%8B%9D%E3%81%A6%E3%82%8B%E6%9C%80%E5%BC%B7%E3%81%AE%E8%B3%87%E6%A0%BC"
     },
     {
-      "id": "c0e00879136d",
-      "keyword": "吉沢亮",
+      "id": "37534360f974",
+      "keyword": "そごう・西武や三越伊勢丹",
       "watchlist": "public_topic",
-      "watchlistLabel": "エンタメ",
+      "watchlistLabel": "総合話題",
       "rank": 1,
       "previousRank": null,
       "rankChange": null,
-      "score": 89,
+      "score": 92,
       "previousScore": null,
-      "scoreChange": 89,
+      "scoreChange": 92,
+      "yesterdayScore": null,
+      "yesterdayChange": null,
+      "direction": "new",
+      "trendStatus": "actual_topic",
+      "appearCount": 1,
+      "signalType": "topic_trend",
+      "evidenceCount": 2,
+      "previousEvidenceCount": null,
+      "evidenceChange": null,
+      "topicSourceCount": 2,
+      "topicSources": [
+        "総合話題",
+        "ビジネス"
+      ],
+      "realtimeCount": null,
+      "capturedAt": "2027-01-02T18:58:00+09:00",
+      "series": [
+        {
+          "time": "18:58",
+          "score": 92
+        }
+      ],
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E3%81%9D%E3%81%94%E3%81%86%E3%83%BB%E8%A5%BF%E6%AD%A6%E3%82%84%E4%B8%89%E8%B6%8A%E4%BC%8A%E5%8B%A2%E4%B8%B9"
+    },
+    {
+      "id": "a37b5f3474f4",
+      "keyword": "紅白歌合戦第2部の視聴率",
+      "watchlist": "public_topic",
+      "watchlistLabel": "総合話題",
+      "rank": 1,
+      "previousRank": null,
+      "rankChange": null,
+      "score": 92,
+      "previousScore": null,
+      "scoreChange": 92,
+      "yesterdayScore": null,
+      "yesterdayChange": null,
+      "direction": "new",
+      "trendStatus": "actual_topic",
+      "appearCount": 1,
+      "signalType": "topic_trend",
+      "evidenceCount": 2,
+      "previousEvidenceCount": null,
+      "evidenceChange": null,
+      "topicSourceCount": 2,
+      "topicSources": [
+        "総合話題",
+        "エンタメ"
+      ],
+      "realtimeCount": null,
+      "capturedAt": "2027-01-02T18:58:00+09:00",
+      "series": [
+        {
+          "time": "18:58",
+          "score": 92
+        }
+      ],
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E7%B4%85%E7%99%BD%E6%AD%8C%E5%90%88%E6%88%A6%E7%AC%AC2%E9%83%A8%E3%81%AE%E8%A6%96%E8%81%B4%E7%8E%87"
+    },
+    {
+      "id": "09b1bfd63d1d",
+      "keyword": "箱根駅伝 早稲田大",
+      "watchlist": "public_topic",
+      "watchlistLabel": "総合話題",
+      "rank": 1,
+      "previousRank": null,
+      "rankChange": null,
+      "score": 92,
+      "previousScore": null,
+      "scoreChange": 92,
+      "yesterdayScore": null,
+      "yesterdayChange": null,
+      "direction": "new",
+      "trendStatus": "actual_topic",
+      "appearCount": 1,
+      "signalType": "topic_trend",
+      "evidenceCount": 2,
+      "previousEvidenceCount": null,
+      "evidenceChange": null,
+      "topicSourceCount": 2,
+      "topicSources": [
+        "総合話題",
+        "スポーツ"
+      ],
+      "realtimeCount": null,
+      "capturedAt": "2027-01-02T18:58:00+09:00",
+      "series": [
+        {
+          "time": "18:58",
+          "score": 92
+        }
+      ],
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E7%AE%B1%E6%A0%B9%E9%A7%85%E4%BC%9D%20%E6%97%A9%E7%A8%B2%E7%94%B0%E5%A4%A7"
+    },
+    {
+      "id": "d8822f878cf1",
+      "keyword": "早稲田",
+      "watchlist": "public_topic",
+      "watchlistLabel": "総合話題",
+      "rank": 1,
+      "previousRank": null,
+      "rankChange": null,
+      "score": 92,
+      "previousScore": null,
+      "scoreChange": 92,
+      "yesterdayScore": null,
+      "yesterdayChange": null,
+      "direction": "new",
+      "trendStatus": "actual_topic",
+      "appearCount": 1,
+      "signalType": "topic_trend",
+      "evidenceCount": 2,
+      "previousEvidenceCount": null,
+      "evidenceChange": null,
+      "topicSourceCount": 2,
+      "topicSources": [
+        "総合話題",
+        "スポーツ"
+      ],
+      "realtimeCount": null,
+      "capturedAt": "2027-01-02T18:58:00+09:00",
+      "series": [
+        {
+          "time": "18:58",
+          "score": 92
+        }
+      ],
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E6%97%A9%E7%A8%B2%E7%94%B0"
+    },
+    {
+      "id": "b06cfe89c282",
+      "keyword": "ドンキAI社員",
+      "watchlist": "public_topic",
+      "watchlistLabel": "テクノロジー",
+      "rank": 11,
+      "previousRank": 22,
+      "rankChange": 11,
+      "score": 91,
+      "previousScore": 58,
+      "scoreChange": 33,
+      "yesterdayScore": null,
+      "yesterdayChange": null,
+      "direction": "up",
+      "trendStatus": "actual_topic",
+      "appearCount": 2,
+      "signalType": "topic_trend",
+      "evidenceCount": 1,
+      "previousEvidenceCount": 1,
+      "evidenceChange": 0,
+      "topicSourceCount": 1,
+      "topicSources": [
+        "テクノロジー"
+      ],
+      "realtimeCount": null,
+      "capturedAt": "2027-01-02T18:58:00+09:00",
+      "series": [
+        {
+          "time": "10:06",
+          "score": 58
+        },
+        {
+          "time": "18:58",
+          "score": 91
+        }
+      ],
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E3%83%89%E3%83%B3%E3%82%ADAI%E7%A4%BE%E5%93%A1"
+    },
+    {
+      "id": "126d91e0bf77",
+      "keyword": "日本海側 3日朝にかけ大雪ピーク",
+      "watchlist": "public_topic",
+      "watchlistLabel": "総合話題",
+      "rank": 1,
+      "previousRank": null,
+      "rankChange": null,
+      "score": 90,
+      "previousScore": null,
+      "scoreChange": 90,
       "yesterdayScore": null,
       "yesterdayChange": null,
       "direction": "new",
@@ -805,24 +671,59 @@
       "evidenceChange": null,
       "topicSourceCount": 1,
       "topicSources": [
-        "エンタメ"
+        "総合話題"
       ],
       "realtimeCount": null,
-      "capturedAt": "2027-01-02T10:06:00+09:00",
+      "capturedAt": "2027-01-02T18:58:00+09:00",
       "series": [
         {
-          "time": "10:06",
-          "score": 89
+          "time": "18:58",
+          "score": 90
         }
       ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E5%90%89%E6%B2%A2%E4%BA%AE"
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E6%97%A5%E6%9C%AC%E6%B5%B7%E5%81%B4%203%E6%97%A5%E6%9C%9D%E3%81%AB%E3%81%8B%E3%81%91%E5%A4%A7%E9%9B%AA%E3%83%94%E3%83%BC%E3%82%AF"
     },
     {
-      "id": "49ac70b7642f",
-      "keyword": "福井県内",
+      "id": "4a41a4ae0a2a",
+      "keyword": "全部入りアンドロイド",
       "watchlist": "public_topic",
       "watchlistLabel": "総合話題",
       "rank": 2,
+      "previousRank": null,
+      "rankChange": null,
+      "score": 90,
+      "previousScore": null,
+      "scoreChange": 90,
+      "yesterdayScore": null,
+      "yesterdayChange": null,
+      "direction": "new",
+      "trendStatus": "actual_topic",
+      "appearCount": 1,
+      "signalType": "topic_trend",
+      "evidenceCount": 2,
+      "previousEvidenceCount": null,
+      "evidenceChange": null,
+      "topicSourceCount": 2,
+      "topicSources": [
+        "総合話題",
+        "テクノロジー"
+      ],
+      "realtimeCount": null,
+      "capturedAt": "2027-01-02T18:58:00+09:00",
+      "series": [
+        {
+          "time": "18:58",
+          "score": 90
+        }
+      ],
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E5%85%A8%E9%83%A8%E5%85%A5%E3%82%8A%E3%82%A2%E3%83%B3%E3%83%89%E3%83%AD%E3%82%A4%E3%83%89"
+    },
+    {
+      "id": "5a4cbc5bddb4",
+      "keyword": "自作PCで始めるローカルLLM 第1回 ～なぜ今",
+      "watchlist": "public_topic",
+      "watchlistLabel": "テクノロジー",
+      "rank": 1,
       "previousRank": null,
       "rankChange": null,
       "score": 88,
@@ -839,65 +740,61 @@
       "evidenceChange": null,
       "topicSourceCount": 1,
       "topicSources": [
-        "総合話題"
+        "テクノロジー"
       ],
       "realtimeCount": null,
-      "capturedAt": "2027-01-02T10:06:00+09:00",
+      "capturedAt": "2027-01-02T18:58:00+09:00",
       "series": [
         {
-          "time": "10:06",
+          "time": "18:58",
           "score": 88
         }
       ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E7%A6%8F%E4%BA%95%E7%9C%8C%E5%86%85"
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E8%87%AA%E4%BD%9CPC%E3%81%A7%E5%A7%8B%E3%82%81%E3%82%8B%E3%83%AD%E3%83%BC%E3%82%AB%E3%83%ABLLM%20%E7%AC%AC1%E5%9B%9E%20%EF%BD%9E%E3%81%AA%E3%81%9C%E4%BB%8A"
     },
     {
-      "id": "5761549e54a2",
-      "keyword": "大晦日もうどん店にぎわう 香川",
+      "id": "a5ba0dcbb7e5",
+      "keyword": "渋谷 貴金属店で強盗 店内の防犯カメラに一部始終 2人組",
       "watchlist": "public_topic",
-      "watchlistLabel": "ビジネス",
-      "rank": 12,
-      "previousRank": 16,
-      "rankChange": 4,
-      "score": 86,
+      "watchlistLabel": "テクノロジー",
+      "rank": 13,
+      "previousRank": 20,
+      "rankChange": 7,
+      "score": 87,
       "previousScore": 58,
-      "scoreChange": 28,
-      "yesterdayScore": 58,
-      "yesterdayChange": 28,
+      "scoreChange": 29,
+      "yesterdayScore": null,
+      "yesterdayChange": null,
       "direction": "up",
       "trendStatus": "actual_topic",
-      "appearCount": 3,
+      "appearCount": 2,
       "signalType": "topic_trend",
       "evidenceCount": 1,
       "previousEvidenceCount": 1,
       "evidenceChange": 0,
       "topicSourceCount": 1,
       "topicSources": [
-        "ビジネス"
+        "テクノロジー"
       ],
       "realtimeCount": null,
-      "capturedAt": "2027-01-02T10:06:00+09:00",
+      "capturedAt": "2027-01-02T18:58:00+09:00",
       "series": [
         {
-          "time": "10:14",
-          "score": 74
-        },
-        {
-          "time": "19:47",
+          "time": "10:06",
           "score": 58
         },
         {
-          "time": "10:06",
-          "score": 86
+          "time": "18:58",
+          "score": 87
         }
       ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E5%A4%A7%E6%99%A6%E6%97%A5%E3%82%82%E3%81%86%E3%81%A9%E3%82%93%E5%BA%97%E3%81%AB%E3%81%8E%E3%82%8F%E3%81%86%20%E9%A6%99%E5%B7%9D"
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E6%B8%8B%E8%B0%B7%20%E8%B2%B4%E9%87%91%E5%B1%9E%E5%BA%97%E3%81%A7%E5%BC%B7%E7%9B%97%20%E5%BA%97%E5%86%85%E3%81%AE%E9%98%B2%E7%8A%AF%E3%82%AB%E3%83%A1%E3%83%A9%E3%81%AB%E4%B8%80%E9%83%A8%E5%A7%8B%E7%B5%82%202%E4%BA%BA%E7%B5%84"
     },
     {
-      "id": "2bef54dc6d93",
-      "keyword": "3日にかけ日本海側中心に大雪警戒",
+      "id": "d1100020f193",
+      "keyword": "米子北",
       "watchlist": "public_topic",
-      "watchlistLabel": "総合話題",
+      "watchlistLabel": "スポーツ",
       "rank": 4,
       "previousRank": null,
       "rankChange": null,
@@ -915,62 +812,58 @@
       "evidenceChange": null,
       "topicSourceCount": 1,
       "topicSources": [
-        "総合話題"
+        "スポーツ"
       ],
       "realtimeCount": null,
-      "capturedAt": "2027-01-02T10:06:00+09:00",
+      "capturedAt": "2027-01-02T18:58:00+09:00",
       "series": [
         {
-          "time": "10:06",
+          "time": "18:58",
           "score": 84
         }
       ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=3%E6%97%A5%E3%81%AB%E3%81%8B%E3%81%91%E6%97%A5%E6%9C%AC%E6%B5%B7%E5%81%B4%E4%B8%AD%E5%BF%83%E3%81%AB%E5%A4%A7%E9%9B%AA%E8%AD%A6%E6%88%92"
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E7%B1%B3%E5%AD%90%E5%8C%97"
     },
     {
-      "id": "46ffc571d127",
-      "keyword": "AIの進化を不気味なほど当てた報告書",
+      "id": "9b2b240d7fa1",
+      "keyword": "浜田雅功家",
       "watchlist": "public_topic",
-      "watchlistLabel": "テクノロジー",
-      "rank": 1,
-      "previousRank": 1,
-      "rankChange": 0,
+      "watchlistLabel": "エンタメ",
+      "rank": 4,
+      "previousRank": null,
+      "rankChange": null,
       "score": 83,
-      "previousScore": 90,
-      "scoreChange": -7,
-      "yesterdayScore": 90,
-      "yesterdayChange": -7,
-      "direction": "down",
+      "previousScore": null,
+      "scoreChange": 83,
+      "yesterdayScore": null,
+      "yesterdayChange": null,
+      "direction": "new",
       "trendStatus": "actual_topic",
-      "appearCount": 2,
+      "appearCount": 1,
       "signalType": "topic_trend",
       "evidenceCount": 1,
-      "previousEvidenceCount": 2,
-      "evidenceChange": -1,
+      "previousEvidenceCount": null,
+      "evidenceChange": null,
       "topicSourceCount": 1,
       "topicSources": [
-        "テクノロジー"
+        "エンタメ"
       ],
       "realtimeCount": null,
-      "capturedAt": "2027-01-02T10:06:00+09:00",
+      "capturedAt": "2027-01-02T18:58:00+09:00",
       "series": [
         {
-          "time": "19:47",
-          "score": 90
-        },
-        {
-          "time": "10:06",
+          "time": "18:58",
           "score": 83
         }
       ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=AI%E3%81%AE%E9%80%B2%E5%8C%96%E3%82%92%E4%B8%8D%E6%B0%97%E5%91%B3%E3%81%AA%E3%81%BB%E3%81%A9%E5%BD%93%E3%81%A6%E3%81%9F%E5%A0%B1%E5%91%8A%E6%9B%B8"
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E6%B5%9C%E7%94%B0%E9%9B%85%E5%8A%9F%E5%AE%B6"
     },
     {
-      "id": "611ed094c5b8",
-      "keyword": "東武鉄道",
+      "id": "8f471fa9e5cd",
+      "keyword": "ヘリとか飛んでるくらいデカいやつ",
       "watchlist": "public_topic",
-      "watchlistLabel": "ビジネス",
-      "rank": 3,
+      "watchlistLabel": "テクノロジー",
+      "rank": 4,
       "previousRank": null,
       "rankChange": null,
       "score": 82,
@@ -987,24 +880,194 @@
       "evidenceChange": null,
       "topicSourceCount": 1,
       "topicSources": [
-        "ビジネス"
+        "テクノロジー"
       ],
       "realtimeCount": null,
-      "capturedAt": "2027-01-02T10:06:00+09:00",
+      "capturedAt": "2027-01-02T18:58:00+09:00",
       "series": [
         {
-          "time": "10:06",
+          "time": "18:58",
           "score": 82
         }
       ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E6%9D%B1%E6%AD%A6%E9%89%84%E9%81%93"
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E3%83%98%E3%83%AA%E3%81%A8%E3%81%8B%E9%A3%9B%E3%82%93%E3%81%A7%E3%82%8B%E3%81%8F%E3%82%89%E3%81%84%E3%83%87%E3%82%AB%E3%81%84%E3%82%84%E3%81%A4"
     },
     {
-      "id": "f94e2dbe29b5",
-      "keyword": "関越道の通行止め解除まで3時間以上の見込み 3日も弥彦線",
+      "id": "3b58880a27c4",
+      "keyword": "鹿島は歓喜をさらなる力に",
       "watchlist": "public_topic",
-      "watchlistLabel": "総合話題",
-      "rank": 6,
+      "watchlistLabel": "スポーツ",
+      "rank": 5,
+      "previousRank": null,
+      "rankChange": null,
+      "score": 82,
+      "previousScore": null,
+      "scoreChange": 82,
+      "yesterdayScore": null,
+      "yesterdayChange": null,
+      "direction": "new",
+      "trendStatus": "actual_topic",
+      "appearCount": 1,
+      "signalType": "topic_trend",
+      "evidenceCount": 1,
+      "previousEvidenceCount": null,
+      "evidenceChange": null,
+      "topicSourceCount": 1,
+      "topicSources": [
+        "スポーツ"
+      ],
+      "realtimeCount": null,
+      "capturedAt": "2027-01-02T18:58:00+09:00",
+      "series": [
+        {
+          "time": "18:58",
+          "score": 82
+        }
+      ],
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E9%B9%BF%E5%B3%B6%E3%81%AF%E6%AD%93%E5%96%9C%E3%82%92%E3%81%95%E3%82%89%E3%81%AA%E3%82%8B%E5%8A%9B%E3%81%AB"
+    },
+    {
+      "id": "5eb70be33953",
+      "keyword": "ピンク・レディー未唯mie",
+      "watchlist": "public_topic",
+      "watchlistLabel": "エンタメ",
+      "rank": 5,
+      "previousRank": null,
+      "rankChange": null,
+      "score": 81,
+      "previousScore": null,
+      "scoreChange": 81,
+      "yesterdayScore": null,
+      "yesterdayChange": null,
+      "direction": "new",
+      "trendStatus": "actual_topic",
+      "appearCount": 1,
+      "signalType": "topic_trend",
+      "evidenceCount": 1,
+      "previousEvidenceCount": null,
+      "evidenceChange": null,
+      "topicSourceCount": 1,
+      "topicSources": [
+        "エンタメ"
+      ],
+      "realtimeCount": null,
+      "capturedAt": "2027-01-02T18:58:00+09:00",
+      "series": [
+        {
+          "time": "18:58",
+          "score": 81
+        }
+      ],
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E3%83%94%E3%83%B3%E3%82%AF%E3%83%BB%E3%83%AC%E3%83%87%E3%82%A3%E3%83%BC%E6%9C%AA%E5%94%AFmie"
+    },
+    {
+      "id": "99933c615be6",
+      "keyword": "千井野空翔",
+      "watchlist": "actual_public_trend",
+      "watchlistLabel": "Xで話題",
+      "rank": 15,
+      "previousRank": null,
+      "rankChange": null,
+      "score": 81,
+      "previousScore": null,
+      "scoreChange": 81,
+      "yesterdayScore": null,
+      "yesterdayChange": null,
+      "direction": "new",
+      "trendStatus": "actual_trend",
+      "appearCount": 1,
+      "signalType": "yahoo_realtime",
+      "evidenceCount": 2,
+      "previousEvidenceCount": null,
+      "evidenceChange": null,
+      "topicSourceCount": 1,
+      "topicSources": [
+        "Yahoo!リアルタイム検索"
+      ],
+      "realtimeCount": 46,
+      "capturedAt": "2027-01-02T18:58:00+09:00",
+      "series": [
+        {
+          "time": "18:58",
+          "score": 81
+        }
+      ],
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search/matome/post/001-ba9c5c14f5c378c14de1cd85?rkf=1&ifr=tl_matometl"
+    },
+    {
+      "id": "c80c2a85f066",
+      "keyword": "平尾帆夏",
+      "watchlist": "actual_public_trend",
+      "watchlistLabel": "Xで話題",
+      "rank": 15,
+      "previousRank": null,
+      "rankChange": null,
+      "score": 81,
+      "previousScore": null,
+      "scoreChange": 81,
+      "yesterdayScore": null,
+      "yesterdayChange": null,
+      "direction": "new",
+      "trendStatus": "actual_trend",
+      "appearCount": 1,
+      "signalType": "yahoo_realtime",
+      "evidenceCount": 2,
+      "previousEvidenceCount": null,
+      "evidenceChange": null,
+      "topicSourceCount": 1,
+      "topicSources": [
+        "Yahoo!リアルタイム検索"
+      ],
+      "realtimeCount": 64,
+      "capturedAt": "2027-01-02T18:58:00+09:00",
+      "series": [
+        {
+          "time": "18:58",
+          "score": 81
+        }
+      ],
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search/matome/post/002-6a461061517c626110346399?rkf=1&ifr=tl_matometl"
+    },
+    {
+      "id": "e2b5099798da",
+      "keyword": "ゆらっさ新年祝福投稿にファンが熱狂的称賛",
+      "watchlist": "actual_public_trend",
+      "watchlistLabel": "Xで話題",
+      "rank": 15,
+      "previousRank": null,
+      "rankChange": null,
+      "score": 81,
+      "previousScore": null,
+      "scoreChange": 81,
+      "yesterdayScore": null,
+      "yesterdayChange": null,
+      "direction": "new",
+      "trendStatus": "actual_trend",
+      "appearCount": 1,
+      "signalType": "yahoo_realtime",
+      "evidenceCount": 2,
+      "previousEvidenceCount": null,
+      "evidenceChange": null,
+      "topicSourceCount": 1,
+      "topicSources": [
+        "Yahoo!リアルタイム検索"
+      ],
+      "realtimeCount": 40,
+      "capturedAt": "2027-01-02T18:58:00+09:00",
+      "series": [
+        {
+          "time": "18:58",
+          "score": 81
+        }
+      ],
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search/matome/post/001-0da40f55a90432cff05fe5ca?rkf=1&ifr=tl_matometl"
+    },
+    {
+      "id": "ac4406f9a54d",
+      "keyword": "大雪による予防的通行止め・同時通行止め解除のお知らせ",
+      "watchlist": "public_topic",
+      "watchlistLabel": "ビジネス",
+      "rank": 4,
       "previousRank": null,
       "rankChange": null,
       "score": 80,
@@ -1021,24 +1084,24 @@
       "evidenceChange": null,
       "topicSourceCount": 1,
       "topicSources": [
-        "総合話題"
+        "ビジネス"
       ],
       "realtimeCount": null,
-      "capturedAt": "2027-01-02T10:06:00+09:00",
+      "capturedAt": "2027-01-02T18:58:00+09:00",
       "series": [
         {
-          "time": "10:06",
+          "time": "18:58",
           "score": 80
         }
       ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E9%96%A2%E8%B6%8A%E9%81%93%E3%81%AE%E9%80%9A%E8%A1%8C%E6%AD%A2%E3%82%81%E8%A7%A3%E9%99%A4%E3%81%BE%E3%81%A73%E6%99%82%E9%96%93%E4%BB%A5%E4%B8%8A%E3%81%AE%E8%A6%8B%E8%BE%BC%E3%81%BF%203%E6%97%A5%E3%82%82%E5%BC%A5%E5%BD%A6%E7%B7%9A"
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E5%A4%A7%E9%9B%AA%E3%81%AB%E3%82%88%E3%82%8B%E4%BA%88%E9%98%B2%E7%9A%84%E9%80%9A%E8%A1%8C%E6%AD%A2%E3%82%81%E3%83%BB%E5%90%8C%E6%99%82%E9%80%9A%E8%A1%8C%E6%AD%A2%E3%82%81%E8%A7%A3%E9%99%A4%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B"
     },
     {
-      "id": "91afce578329",
-      "keyword": "常翔学園",
+      "id": "0c6a99a2075f",
+      "keyword": "日本海側中心に大雪 新幹線・飛行機遅れる恐れ）",
       "watchlist": "public_topic",
-      "watchlistLabel": "スポーツ",
-      "rank": 7,
+      "watchlistLabel": "ビジネス",
+      "rank": 5,
       "previousRank": null,
       "rankChange": null,
       "score": 78,
@@ -1055,21 +1118,21 @@
       "evidenceChange": null,
       "topicSourceCount": 1,
       "topicSources": [
-        "スポーツ"
+        "ビジネス"
       ],
       "realtimeCount": null,
-      "capturedAt": "2027-01-02T10:06:00+09:00",
+      "capturedAt": "2027-01-02T18:58:00+09:00",
       "series": [
         {
-          "time": "10:06",
+          "time": "18:58",
           "score": 78
         }
       ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E5%B8%B8%E7%BF%94%E5%AD%A6%E5%9C%92"
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E6%97%A5%E6%9C%AC%E6%B5%B7%E5%81%B4%E4%B8%AD%E5%BF%83%E3%81%AB%E5%A4%A7%E9%9B%AA%20%E6%96%B0%E5%B9%B9%E7%B7%9A%E3%83%BB%E9%A3%9B%E8%A1%8C%E6%A9%9F%E9%81%85%E3%82%8C%E3%82%8B%E6%81%90%E3%82%8C%EF%BC%89"
     },
     {
-      "id": "c9f95de64a80",
-      "keyword": "スバルの名車",
+      "id": "6ab293c2a941",
+      "keyword": "選手と伴走する謎の大型SUVはなに？ 監督21名",
       "watchlist": "public_topic",
       "watchlistLabel": "ビジネス",
       "rank": 6,
@@ -1092,18 +1155,18 @@
         "ビジネス"
       ],
       "realtimeCount": null,
-      "capturedAt": "2027-01-02T10:06:00+09:00",
+      "capturedAt": "2027-01-02T18:58:00+09:00",
       "series": [
         {
-          "time": "10:06",
+          "time": "18:58",
           "score": 76
         }
       ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E3%82%B9%E3%83%90%E3%83%AB%E3%81%AE%E5%90%8D%E8%BB%8A"
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E9%81%B8%E6%89%8B%E3%81%A8%E4%BC%B4%E8%B5%B0%E3%81%99%E3%82%8B%E8%AC%8E%E3%81%AE%E5%A4%A7%E5%9E%8BSUV%E3%81%AF%E3%81%AA%E3%81%AB%EF%BC%9F%20%E7%9B%A3%E7%9D%A321%E5%90%8D"
     },
     {
-      "id": "d5f2a0069830",
-      "keyword": "AI参謀",
+      "id": "2d7ceacb11b5",
+      "keyword": "AI参謀7割",
       "watchlist": "public_topic",
       "watchlistLabel": "テクノロジー",
       "rank": 7,
@@ -1126,31 +1189,31 @@
         "テクノロジー"
       ],
       "realtimeCount": null,
-      "capturedAt": "2027-01-02T10:06:00+09:00",
+      "capturedAt": "2027-01-02T18:58:00+09:00",
       "series": [
         {
-          "time": "10:06",
+          "time": "18:58",
           "score": 76
         }
       ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=AI%E5%8F%82%E8%AC%80"
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=AI%E5%8F%82%E8%AC%807%E5%89%B2"
     },
     {
-      "id": "612aaee50641",
-      "keyword": "26年の漏洩情報は前年の23倍 集計",
+      "id": "99dfb796f6d2",
+      "keyword": "孫正義氏",
       "watchlist": "public_topic",
       "watchlistLabel": "テクノロジー",
-      "rank": 8,
-      "previousRank": 7,
-      "rankChange": -1,
+      "rank": 15,
+      "previousRank": 17,
+      "rankChange": 2,
       "score": 76,
-      "previousScore": 76,
-      "scoreChange": 0,
-      "yesterdayScore": 76,
-      "yesterdayChange": 0,
-      "direction": "flat",
+      "previousScore": 58,
+      "scoreChange": 18,
+      "yesterdayScore": 66,
+      "yesterdayChange": 10,
+      "direction": "up",
       "trendStatus": "actual_topic",
-      "appearCount": 2,
+      "appearCount": 3,
       "signalType": "topic_trend",
       "evidenceCount": 1,
       "previousEvidenceCount": 1,
@@ -1160,24 +1223,62 @@
         "テクノロジー"
       ],
       "realtimeCount": null,
-      "capturedAt": "2027-01-02T10:06:00+09:00",
+      "capturedAt": "2027-01-02T18:58:00+09:00",
       "series": [
         {
           "time": "19:47",
-          "score": 76
+          "score": 66
         },
         {
           "time": "10:06",
+          "score": 58
+        },
+        {
+          "time": "18:58",
           "score": 76
         }
       ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=26%E5%B9%B4%E3%81%AE%E6%BC%8F%E6%B4%A9%E6%83%85%E5%A0%B1%E3%81%AF%E5%89%8D%E5%B9%B4%E3%81%AE23%E5%80%8D%20%E9%9B%86%E8%A8%88"
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E5%AD%AB%E6%AD%A3%E7%BE%A9%E6%B0%8F"
     },
     {
-      "id": "0f209f89ca7c",
-      "keyword": "引退の井岡一翔",
+      "id": "cf739d7e2ed5",
+      "keyword": "恒例の仙台初売り",
       "watchlist": "public_topic",
-      "watchlistLabel": "スポーツ",
+      "watchlistLabel": "ビジネス",
+      "rank": 7,
+      "previousRank": null,
+      "rankChange": null,
+      "score": 74,
+      "previousScore": null,
+      "scoreChange": 74,
+      "yesterdayScore": null,
+      "yesterdayChange": null,
+      "direction": "new",
+      "trendStatus": "actual_topic",
+      "appearCount": 1,
+      "signalType": "topic_trend",
+      "evidenceCount": 1,
+      "previousEvidenceCount": null,
+      "evidenceChange": null,
+      "topicSourceCount": 1,
+      "topicSources": [
+        "ビジネス"
+      ],
+      "realtimeCount": null,
+      "capturedAt": "2027-01-02T18:58:00+09:00",
+      "series": [
+        {
+          "time": "18:58",
+          "score": 74
+        }
+      ],
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E6%81%92%E4%BE%8B%E3%81%AE%E4%BB%99%E5%8F%B0%E5%88%9D%E5%A3%B2%E3%82%8A"
+    },
+    {
+      "id": "2d3014b97933",
+      "keyword": "金正恩総書記",
+      "watchlist": "public_topic",
+      "watchlistLabel": "総合話題",
       "rank": 9,
       "previousRank": null,
       "rankChange": null,
@@ -1195,34 +1296,34 @@
       "evidenceChange": null,
       "topicSourceCount": 1,
       "topicSources": [
-        "スポーツ"
+        "総合話題"
       ],
       "realtimeCount": null,
-      "capturedAt": "2027-01-02T10:06:00+09:00",
+      "capturedAt": "2027-01-02T18:58:00+09:00",
       "series": [
         {
-          "time": "10:06",
+          "time": "18:58",
           "score": 74
         }
       ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E5%BC%95%E9%80%80%E3%81%AE%E4%BA%95%E5%B2%A1%E4%B8%80%E7%BF%94"
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E9%87%91%E6%AD%A3%E6%81%A9%E7%B7%8F%E6%9B%B8%E8%A8%98"
     },
     {
-      "id": "3b36e240007e",
-      "keyword": "イーロン・マスクの純資産",
+      "id": "22df1a31b639",
+      "keyword": "OpenAIのAI",
       "watchlist": "public_topic",
       "watchlistLabel": "テクノロジー",
-      "rank": 9,
-      "previousRank": 8,
-      "rankChange": -1,
-      "score": 74,
-      "previousScore": 74,
-      "scoreChange": 0,
-      "yesterdayScore": 74,
-      "yesterdayChange": 0,
-      "direction": "flat",
+      "rank": 18,
+      "previousRank": 21,
+      "rankChange": 3,
+      "score": 73,
+      "previousScore": 58,
+      "scoreChange": 15,
+      "yesterdayScore": 58,
+      "yesterdayChange": 15,
+      "direction": "up",
       "trendStatus": "actual_topic",
-      "appearCount": 2,
+      "appearCount": 3,
       "signalType": "topic_trend",
       "evidenceCount": 1,
       "previousEvidenceCount": 1,
@@ -1232,30 +1333,34 @@
         "テクノロジー"
       ],
       "realtimeCount": null,
-      "capturedAt": "2027-01-02T10:06:00+09:00",
+      "capturedAt": "2027-01-02T18:58:00+09:00",
       "series": [
         {
           "time": "19:47",
-          "score": 74
+          "score": 58
         },
         {
           "time": "10:06",
-          "score": 74
+          "score": 58
+        },
+        {
+          "time": "18:58",
+          "score": 73
         }
       ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E3%82%A4%E3%83%BC%E3%83%AD%E3%83%B3%E3%83%BB%E3%83%9E%E3%82%B9%E3%82%AF%E3%81%AE%E7%B4%94%E8%B3%87%E7%94%A3"
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=OpenAI%E3%81%AEAI"
     },
     {
-      "id": "e1cf9b090e5b",
-      "keyword": "イエメンの反政府勢力フーシ",
+      "id": "f23cbf0ea71d",
+      "keyword": "うまる役 声優の田中あいみ",
       "watchlist": "public_topic",
-      "watchlistLabel": "総合話題",
+      "watchlistLabel": "エンタメ",
       "rank": 10,
       "previousRank": null,
       "rankChange": null,
-      "score": 72,
+      "score": 71,
       "previousScore": null,
-      "scoreChange": 72,
+      "scoreChange": 71,
       "yesterdayScore": null,
       "yesterdayChange": null,
       "direction": "new",
@@ -1267,21 +1372,21 @@
       "evidenceChange": null,
       "topicSourceCount": 1,
       "topicSources": [
-        "総合話題"
+        "エンタメ"
       ],
       "realtimeCount": null,
-      "capturedAt": "2027-01-02T10:06:00+09:00",
+      "capturedAt": "2027-01-02T18:58:00+09:00",
       "series": [
         {
-          "time": "10:06",
-          "score": 72
+          "time": "18:58",
+          "score": 71
         }
       ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E3%82%A4%E3%82%A8%E3%83%A1%E3%83%B3%E3%81%AE%E5%8F%8D%E6%94%BF%E5%BA%9C%E5%8B%A2%E5%8A%9B%E3%83%95%E3%83%BC%E3%82%B7"
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E3%81%86%E3%81%BE%E3%82%8B%E5%BD%B9%20%E5%A3%B0%E5%84%AA%E3%81%AE%E7%94%B0%E4%B8%AD%E3%81%82%E3%81%84%E3%81%BF"
     },
     {
-      "id": "7544c53d2340",
-      "keyword": "また怪物",
+      "id": "560c1362f02a",
+      "keyword": "絶好調・田中碧",
       "watchlist": "public_topic",
       "watchlistLabel": "スポーツ",
       "rank": 11,
@@ -1304,102 +1409,170 @@
         "スポーツ"
       ],
       "realtimeCount": null,
-      "capturedAt": "2027-01-02T10:06:00+09:00",
+      "capturedAt": "2027-01-02T18:58:00+09:00",
       "series": [
         {
-          "time": "10:06",
+          "time": "18:58",
           "score": 70
         }
       ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E3%81%BE%E3%81%9F%E6%80%AA%E7%89%A9"
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E7%B5%B6%E5%A5%BD%E8%AA%BF%E3%83%BB%E7%94%B0%E4%B8%AD%E7%A2%A7"
     },
     {
-      "id": "3559cf9d6976",
-      "keyword": "中国商務省",
+      "id": "88e8968a0410",
+      "keyword": "佐野勇斗",
       "watchlist": "public_topic",
-      "watchlistLabel": "ビジネス",
-      "rank": 10,
-      "previousRank": null,
-      "rankChange": null,
-      "score": 68,
-      "previousScore": null,
-      "scoreChange": 68,
+      "watchlistLabel": "エンタメ",
+      "rank": 8,
+      "previousRank": 1,
+      "rankChange": -7,
+      "score": 67,
+      "previousScore": 93,
+      "scoreChange": -26,
       "yesterdayScore": null,
       "yesterdayChange": null,
-      "direction": "new",
-      "trendStatus": "actual_topic",
-      "appearCount": 1,
-      "signalType": "topic_trend",
-      "evidenceCount": 1,
-      "previousEvidenceCount": null,
-      "evidenceChange": null,
-      "topicSourceCount": 1,
-      "topicSources": [
-        "ビジネス"
-      ],
-      "realtimeCount": null,
-      "capturedAt": "2027-01-02T10:06:00+09:00",
-      "series": [
-        {
-          "time": "10:06",
-          "score": 68
-        }
-      ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E4%B8%AD%E5%9B%BD%E5%95%86%E5%8B%99%E7%9C%81"
-    },
-    {
-      "id": "79526821192d",
-      "keyword": "5年間で若者",
-      "watchlist": "public_topic",
-      "watchlistLabel": "テクノロジー",
-      "rank": 15,
-      "previousRank": 1,
-      "rankChange": -14,
-      "score": 62,
-      "previousScore": 83,
-      "scoreChange": -21,
-      "yesterdayScore": 83,
-      "yesterdayChange": -21,
       "direction": "down",
       "trendStatus": "actual_topic",
       "appearCount": 3,
       "signalType": "topic_trend",
       "evidenceCount": 1,
-      "previousEvidenceCount": 1,
-      "evidenceChange": 0,
+      "previousEvidenceCount": 2,
+      "evidenceChange": -1,
+      "topicSourceCount": 1,
+      "topicSources": [
+        "エンタメ"
+      ],
+      "realtimeCount": null,
+      "capturedAt": "2027-01-02T18:58:00+09:00",
+      "series": [
+        {
+          "time": "18:23",
+          "score": 100
+        },
+        {
+          "time": "08:59",
+          "score": 93
+        },
+        {
+          "time": "18:58",
+          "score": 67
+        }
+      ],
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E4%BD%90%E9%87%8E%E5%8B%87%E6%96%97"
+    },
+    {
+      "id": "9173166dfb02",
+      "keyword": "英語禁止ボウリング2027！ダイアン津田",
+      "watchlist": "public_topic",
+      "watchlistLabel": "エンタメ",
+      "rank": 12,
+      "previousRank": null,
+      "rankChange": null,
+      "score": 67,
+      "previousScore": null,
+      "scoreChange": 67,
+      "yesterdayScore": null,
+      "yesterdayChange": null,
+      "direction": "new",
+      "trendStatus": "actual_topic",
+      "appearCount": 1,
+      "signalType": "topic_trend",
+      "evidenceCount": 1,
+      "previousEvidenceCount": null,
+      "evidenceChange": null,
+      "topicSourceCount": 1,
+      "topicSources": [
+        "エンタメ"
+      ],
+      "realtimeCount": null,
+      "capturedAt": "2027-01-02T18:58:00+09:00",
+      "series": [
+        {
+          "time": "18:58",
+          "score": 67
+        }
+      ],
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E8%8B%B1%E8%AA%9E%E7%A6%81%E6%AD%A2%E3%83%9C%E3%82%A6%E3%83%AA%E3%83%B3%E3%82%B02027%EF%BC%81%E3%83%80%E3%82%A4%E3%82%A2%E3%83%B3%E6%B4%A5%E7%94%B0"
+    },
+    {
+      "id": "d091de0ea410",
+      "keyword": "AIのおかげで働く必要",
+      "watchlist": "public_topic",
+      "watchlistLabel": "テクノロジー",
+      "rank": 12,
+      "previousRank": null,
+      "rankChange": null,
+      "score": 66,
+      "previousScore": null,
+      "scoreChange": 66,
+      "yesterdayScore": null,
+      "yesterdayChange": null,
+      "direction": "new",
+      "trendStatus": "actual_topic",
+      "appearCount": 1,
+      "signalType": "topic_trend",
+      "evidenceCount": 1,
+      "previousEvidenceCount": null,
+      "evidenceChange": null,
       "topicSourceCount": 1,
       "topicSources": [
         "テクノロジー"
       ],
       "realtimeCount": null,
-      "capturedAt": "2027-01-02T10:06:00+09:00",
+      "capturedAt": "2027-01-02T18:58:00+09:00",
       "series": [
         {
-          "time": "10:14",
-          "score": 90
-        },
-        {
-          "time": "19:47",
-          "score": 83
-        },
-        {
-          "time": "10:06",
-          "score": 62
+          "time": "18:58",
+          "score": 66
         }
       ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=5%E5%B9%B4%E9%96%93%E3%81%A7%E8%8B%A5%E8%80%85"
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=AI%E3%81%AE%E3%81%8A%E3%81%8B%E3%81%92%E3%81%A7%E5%83%8D%E3%81%8F%E5%BF%85%E8%A6%81"
     },
     {
-      "id": "ff556d0b8d7c",
-      "keyword": "近畿エリアのJR9路線",
+      "id": "22446e56483d",
+      "keyword": "日大・キップケメイ",
       "watchlist": "public_topic",
-      "watchlistLabel": "ビジネス",
+      "watchlistLabel": "スポーツ",
+      "rank": 13,
+      "previousRank": null,
+      "rankChange": null,
+      "score": 66,
+      "previousScore": null,
+      "scoreChange": 66,
+      "yesterdayScore": null,
+      "yesterdayChange": null,
+      "direction": "new",
+      "trendStatus": "actual_topic",
+      "appearCount": 1,
+      "signalType": "topic_trend",
+      "evidenceCount": 1,
+      "previousEvidenceCount": null,
+      "evidenceChange": null,
+      "topicSourceCount": 1,
+      "topicSources": [
+        "スポーツ"
+      ],
+      "realtimeCount": null,
+      "capturedAt": "2027-01-02T18:58:00+09:00",
+      "series": [
+        {
+          "time": "18:58",
+          "score": 66
+        }
+      ],
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E6%97%A5%E5%A4%A7%E3%83%BB%E3%82%AD%E3%83%83%E3%83%97%E3%82%B1%E3%83%A1%E3%82%A4"
+    },
+    {
+      "id": "1cc7d3c4d3ee",
+      "keyword": "竹下幸之介",
+      "watchlist": "public_topic",
+      "watchlistLabel": "エンタメ",
       "rank": 14,
       "previousRank": null,
       "rankChange": null,
-      "score": 60,
+      "score": 63,
       "previousScore": null,
-      "scoreChange": 60,
+      "scoreChange": 63,
       "yesterdayScore": null,
       "yesterdayChange": null,
       "direction": "new",
@@ -1411,29 +1584,157 @@
       "evidenceChange": null,
       "topicSourceCount": 1,
       "topicSources": [
+        "エンタメ"
+      ],
+      "realtimeCount": null,
+      "capturedAt": "2027-01-02T18:58:00+09:00",
+      "series": [
+        {
+          "time": "18:58",
+          "score": 63
+        }
+      ],
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E7%AB%B9%E4%B8%8B%E5%B9%B8%E4%B9%8B%E4%BB%8B"
+    },
+    {
+      "id": "ff5b67a75b2c",
+      "keyword": "ダンスチャレンジ",
+      "watchlist": "sns_platform",
+      "watchlistLabel": "SNSトレンド",
+      "rank": 12,
+      "previousRank": 12,
+      "rankChange": 0,
+      "score": 61,
+      "previousScore": 61,
+      "scoreChange": 0,
+      "yesterdayScore": 61,
+      "yesterdayChange": 0,
+      "direction": "flat",
+      "trendStatus": "flat",
+      "appearCount": 37,
+      "signalType": "discovered_phrase",
+      "evidenceCount": 4,
+      "previousEvidenceCount": 4,
+      "evidenceChange": 0,
+      "topicSourceCount": null,
+      "topicSources": null,
+      "realtimeCount": null,
+      "capturedAt": "2027-01-02T18:58:00+09:00",
+      "series": [
+        {
+          "time": "10:13",
+          "score": 61
+        },
+        {
+          "time": "19:24",
+          "score": 61
+        },
+        {
+          "time": "09:54",
+          "score": 61
+        },
+        {
+          "time": "10:14",
+          "score": 61
+        },
+        {
+          "time": "19:47",
+          "score": 61
+        },
+        {
+          "time": "18:58",
+          "score": 61
+        }
+      ],
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E3%83%80%E3%83%B3%E3%82%B9%E3%83%81%E3%83%A3%E3%83%AC%E3%83%B3%E3%82%B8"
+    },
+    {
+      "id": "503c0c3571a4",
+      "keyword": "23億通あった元日の年賀状",
+      "watchlist": "public_topic",
+      "watchlistLabel": "ビジネス",
+      "rank": 10,
+      "previousRank": 1,
+      "rankChange": -9,
+      "score": 60,
+      "previousScore": 96,
+      "scoreChange": -36,
+      "yesterdayScore": 80,
+      "yesterdayChange": -20,
+      "direction": "down",
+      "trendStatus": "actual_topic",
+      "appearCount": 3,
+      "signalType": "topic_trend",
+      "evidenceCount": 1,
+      "previousEvidenceCount": 2,
+      "evidenceChange": -1,
+      "topicSourceCount": 1,
+      "topicSources": [
         "ビジネス"
       ],
       "realtimeCount": null,
-      "capturedAt": "2027-01-02T10:06:00+09:00",
+      "capturedAt": "2027-01-02T18:58:00+09:00",
       "series": [
         {
+          "time": "19:47",
+          "score": 80
+        },
+        {
           "time": "10:06",
+          "score": 96
+        },
+        {
+          "time": "18:58",
           "score": 60
         }
       ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E8%BF%91%E7%95%BF%E3%82%A8%E3%83%AA%E3%82%A2%E3%81%AEJR9%E8%B7%AF%E7%B7%9A"
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=23%E5%84%84%E9%80%9A%E3%81%82%E3%81%A3%E3%81%9F%E5%85%83%E6%97%A5%E3%81%AE%E5%B9%B4%E8%B3%80%E7%8A%B6"
     },
     {
-      "id": "12b7cd85cad2",
-      "keyword": "未年生まれは987万人",
+      "id": "6c91adebbc1f",
+      "keyword": "ペブルに聖地",
       "watchlist": "public_topic",
-      "watchlistLabel": "エンタメ",
-      "rank": 16,
+      "watchlistLabel": "スポーツ",
+      "rank": 17,
       "previousRank": null,
       "rankChange": null,
-      "score": 59,
+      "score": 58,
       "previousScore": null,
-      "scoreChange": 59,
+      "scoreChange": 58,
+      "yesterdayScore": null,
+      "yesterdayChange": null,
+      "direction": "new",
+      "trendStatus": "actual_topic",
+      "appearCount": 1,
+      "signalType": "topic_trend",
+      "evidenceCount": 1,
+      "previousEvidenceCount": null,
+      "evidenceChange": null,
+      "topicSourceCount": 1,
+      "topicSources": [
+        "スポーツ"
+      ],
+      "realtimeCount": null,
+      "capturedAt": "2027-01-02T18:58:00+09:00",
+      "series": [
+        {
+          "time": "18:58",
+          "score": 58
+        }
+      ],
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E3%83%9A%E3%83%96%E3%83%AB%E3%81%AB%E8%81%96%E5%9C%B0"
+    },
+    {
+      "id": "ba0225fd0605",
+      "keyword": "パク・ボヨン 交際を自ら認める",
+      "watchlist": "public_topic",
+      "watchlistLabel": "エンタメ",
+      "rank": 17,
+      "previousRank": null,
+      "rankChange": null,
+      "score": 58,
+      "previousScore": null,
+      "scoreChange": 58,
       "yesterdayScore": null,
       "yesterdayChange": null,
       "direction": "new",
@@ -1448,158 +1749,52 @@
         "エンタメ"
       ],
       "realtimeCount": null,
-      "capturedAt": "2027-01-02T10:06:00+09:00",
+      "capturedAt": "2027-01-02T18:58:00+09:00",
       "series": [
         {
-          "time": "10:06",
-          "score": 59
-        }
-      ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E6%9C%AA%E5%B9%B4%E7%94%9F%E3%81%BE%E3%82%8C%E3%81%AF987%E4%B8%87%E4%BA%BA"
-    },
-    {
-      "id": "bba1ca20d830",
-      "keyword": "教皇のAI」",
-      "watchlist": "public_topic",
-      "watchlistLabel": "テクノロジー",
-      "rank": 16,
-      "previousRank": null,
-      "rankChange": null,
-      "score": 58,
-      "previousScore": null,
-      "scoreChange": 58,
-      "yesterdayScore": null,
-      "yesterdayChange": null,
-      "direction": "new",
-      "trendStatus": "actual_topic",
-      "appearCount": 1,
-      "signalType": "topic_trend",
-      "evidenceCount": 1,
-      "previousEvidenceCount": null,
-      "evidenceChange": null,
-      "topicSourceCount": 1,
-      "topicSources": [
-        "テクノロジー"
-      ],
-      "realtimeCount": null,
-      "capturedAt": "2027-01-02T10:06:00+09:00",
-      "series": [
-        {
-          "time": "10:06",
+          "time": "18:58",
           "score": 58
         }
       ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E6%95%99%E7%9A%87%E3%81%AEAI%E3%80%8D"
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E3%83%91%E3%82%AF%E3%83%BB%E3%83%9C%E3%83%A8%E3%83%B3%20%E4%BA%A4%E9%9A%9B%E3%82%92%E8%87%AA%E3%82%89%E8%AA%8D%E3%82%81%E3%82%8B"
     },
     {
-      "id": "e661c25f5c1d",
-      "keyword": "トップは800万円超！｢公務員の年収｣",
-      "watchlist": "public_topic",
-      "watchlistLabel": "ビジネス",
-      "rank": 16,
-      "previousRank": null,
-      "rankChange": null,
-      "score": 58,
-      "previousScore": null,
-      "scoreChange": 58,
-      "yesterdayScore": null,
-      "yesterdayChange": null,
-      "direction": "new",
-      "trendStatus": "actual_topic",
-      "appearCount": 1,
-      "signalType": "topic_trend",
-      "evidenceCount": 1,
-      "previousEvidenceCount": null,
-      "evidenceChange": null,
-      "topicSourceCount": 1,
-      "topicSources": [
-        "ビジネス"
-      ],
-      "realtimeCount": null,
-      "capturedAt": "2027-01-02T10:06:00+09:00",
-      "series": [
-        {
-          "time": "10:06",
-          "score": 58
-        }
-      ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E3%83%88%E3%83%83%E3%83%97%E3%81%AF800%E4%B8%87%E5%86%86%E8%B6%85%EF%BC%81%EF%BD%A2%E5%85%AC%E5%8B%99%E5%93%A1%E3%81%AE%E5%B9%B4%E5%8F%8E%EF%BD%A3"
-    },
-    {
-      "id": "99dfb796f6d2",
-      "keyword": "孫正義氏",
+      "id": "a6d4b68dfbdd",
+      "keyword": "ポケベル暗号に5000円クーポン入りで良すぎた",
       "watchlist": "public_topic",
       "watchlistLabel": "テクノロジー",
       "rank": 17,
-      "previousRank": 12,
-      "rankChange": -5,
+      "previousRank": null,
+      "rankChange": null,
       "score": 58,
-      "previousScore": 66,
-      "scoreChange": -8,
-      "yesterdayScore": 66,
-      "yesterdayChange": -8,
-      "direction": "down",
+      "previousScore": null,
+      "scoreChange": 58,
+      "yesterdayScore": null,
+      "yesterdayChange": null,
+      "direction": "new",
       "trendStatus": "actual_topic",
-      "appearCount": 2,
+      "appearCount": 1,
       "signalType": "topic_trend",
       "evidenceCount": 1,
-      "previousEvidenceCount": 1,
-      "evidenceChange": 0,
+      "previousEvidenceCount": null,
+      "evidenceChange": null,
       "topicSourceCount": 1,
       "topicSources": [
         "テクノロジー"
       ],
       "realtimeCount": null,
-      "capturedAt": "2027-01-02T10:06:00+09:00",
+      "capturedAt": "2027-01-02T18:58:00+09:00",
       "series": [
         {
-          "time": "19:47",
-          "score": 66
-        },
-        {
-          "time": "10:06",
+          "time": "18:58",
           "score": 58
         }
       ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E5%AD%AB%E6%AD%A3%E7%BE%A9%E6%B0%8F"
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E3%83%9D%E3%82%B1%E3%83%99%E3%83%AB%E6%9A%97%E5%8F%B7%E3%81%AB5000%E5%86%86%E3%82%AF%E3%83%BC%E3%83%9D%E3%83%B3%E5%85%A5%E3%82%8A%E3%81%A7%E8%89%AF%E3%81%99%E3%81%8E%E3%81%9F"
     },
     {
-      "id": "f59eb934d03f",
-      "keyword": "漂う世界秩序",
-      "watchlist": "public_topic",
-      "watchlistLabel": "総合話題",
-      "rank": 18,
-      "previousRank": null,
-      "rankChange": null,
-      "score": 58,
-      "previousScore": null,
-      "scoreChange": 58,
-      "yesterdayScore": null,
-      "yesterdayChange": null,
-      "direction": "new",
-      "trendStatus": "actual_topic",
-      "appearCount": 1,
-      "signalType": "topic_trend",
-      "evidenceCount": 1,
-      "previousEvidenceCount": null,
-      "evidenceChange": null,
-      "topicSourceCount": 1,
-      "topicSources": [
-        "総合話題"
-      ],
-      "realtimeCount": null,
-      "capturedAt": "2027-01-02T10:06:00+09:00",
-      "series": [
-        {
-          "time": "10:06",
-          "score": 58
-        }
-      ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E6%BC%82%E3%81%86%E4%B8%96%E7%95%8C%E7%A7%A9%E5%BA%8F"
-    },
-    {
-      "id": "4ebda39f8728",
-      "keyword": "年齢話題のＡＩＥ国際ナイジェリア人ＤＦ",
+      "id": "ba1529504166",
+      "keyword": "GMOインターネットグループ",
       "watchlist": "public_topic",
       "watchlistLabel": "スポーツ",
       "rank": 18,
@@ -1622,62 +1817,28 @@
         "スポーツ"
       ],
       "realtimeCount": null,
-      "capturedAt": "2027-01-02T10:06:00+09:00",
+      "capturedAt": "2027-01-02T18:58:00+09:00",
       "series": [
         {
-          "time": "10:06",
+          "time": "18:58",
           "score": 58
         }
       ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E5%B9%B4%E9%BD%A2%E8%A9%B1%E9%A1%8C%E3%81%AE%EF%BC%A1%EF%BC%A9%EF%BC%A5%E5%9B%BD%E9%9A%9B%E3%83%8A%E3%82%A4%E3%82%B8%E3%82%A7%E3%83%AA%E3%82%A2%E4%BA%BA%EF%BC%A4%EF%BC%A6"
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=GMO%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%8D%E3%83%83%E3%83%88%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97"
     },
     {
-      "id": "54b9cdacffe9",
-      "keyword": "田中れいな",
+      "id": "a99d07573b99",
+      "keyword": "二宮和也",
       "watchlist": "public_topic",
       "watchlistLabel": "エンタメ",
       "rank": 18,
-      "previousRank": null,
-      "rankChange": null,
+      "previousRank": 5,
+      "rankChange": -13,
       "score": 58,
-      "previousScore": null,
-      "scoreChange": 58,
+      "previousScore": 81,
+      "scoreChange": -23,
       "yesterdayScore": null,
       "yesterdayChange": null,
-      "direction": "new",
-      "trendStatus": "actual_topic",
-      "appearCount": 1,
-      "signalType": "topic_trend",
-      "evidenceCount": 1,
-      "previousEvidenceCount": null,
-      "evidenceChange": null,
-      "topicSourceCount": 1,
-      "topicSources": [
-        "エンタメ"
-      ],
-      "realtimeCount": null,
-      "capturedAt": "2027-01-02T10:06:00+09:00",
-      "series": [
-        {
-          "time": "10:06",
-          "score": 58
-        }
-      ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E7%94%B0%E4%B8%AD%E3%82%8C%E3%81%84%E3%81%AA"
-    },
-    {
-      "id": "3dc5b26ee32d",
-      "keyword": "遠藤エミ",
-      "watchlist": "public_topic",
-      "watchlistLabel": "スポーツ",
-      "rank": 19,
-      "previousRank": 13,
-      "rankChange": -6,
-      "score": 58,
-      "previousScore": 66,
-      "scoreChange": -8,
-      "yesterdayScore": 66,
-      "yesterdayChange": -8,
       "direction": "down",
       "trendStatus": "actual_topic",
       "appearCount": 2,
@@ -1687,59 +1848,25 @@
       "evidenceChange": 0,
       "topicSourceCount": 1,
       "topicSources": [
-        "スポーツ"
+        "エンタメ"
       ],
       "realtimeCount": null,
-      "capturedAt": "2027-01-02T10:06:00+09:00",
+      "capturedAt": "2027-01-02T18:58:00+09:00",
       "series": [
         {
-          "time": "19:47",
-          "score": 66
+          "time": "09:54",
+          "score": 81
         },
         {
-          "time": "10:06",
+          "time": "18:58",
           "score": 58
         }
       ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E9%81%A0%E8%97%A4%E3%82%A8%E3%83%9F"
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E4%BA%8C%E5%AE%AE%E5%92%8C%E4%B9%9F"
     },
     {
-      "id": "8b3af4d52a2f",
-      "keyword": "衝撃の3人抜き→アシスト",
-      "watchlist": "public_topic",
-      "watchlistLabel": "スポーツ",
-      "rank": 20,
-      "previousRank": null,
-      "rankChange": null,
-      "score": 58,
-      "previousScore": null,
-      "scoreChange": 58,
-      "yesterdayScore": null,
-      "yesterdayChange": null,
-      "direction": "new",
-      "trendStatus": "actual_topic",
-      "appearCount": 1,
-      "signalType": "topic_trend",
-      "evidenceCount": 1,
-      "previousEvidenceCount": null,
-      "evidenceChange": null,
-      "topicSourceCount": 1,
-      "topicSources": [
-        "スポーツ"
-      ],
-      "realtimeCount": null,
-      "capturedAt": "2027-01-02T10:06:00+09:00",
-      "series": [
-        {
-          "time": "10:06",
-          "score": 58
-        }
-      ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E8%A1%9D%E6%92%83%E3%81%AE3%E4%BA%BA%E6%8A%9C%E3%81%8D%E2%86%92%E3%82%A2%E3%82%B7%E3%82%B9%E3%83%88"
-    },
-    {
-      "id": "a5ba0dcbb7e5",
-      "keyword": "渋谷 貴金属店で強盗 店内の防犯カメラに一部始終 2人組",
+      "id": "449249d1d24e",
+      "keyword": "電気代は高いのに電気",
       "watchlist": "public_topic",
       "watchlistLabel": "テクノロジー",
       "rank": 20,
@@ -1762,20 +1889,20 @@
         "テクノロジー"
       ],
       "realtimeCount": null,
-      "capturedAt": "2027-01-02T10:06:00+09:00",
+      "capturedAt": "2027-01-02T18:58:00+09:00",
       "series": [
         {
-          "time": "10:06",
+          "time": "18:58",
           "score": 58
         }
       ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E6%B8%8B%E8%B0%B7%20%E8%B2%B4%E9%87%91%E5%B1%9E%E5%BA%97%E3%81%A7%E5%BC%B7%E7%9B%97%20%E5%BA%97%E5%86%85%E3%81%AE%E9%98%B2%E7%8A%AF%E3%82%AB%E3%83%A1%E3%83%A9%E3%81%AB%E4%B8%80%E9%83%A8%E5%A7%8B%E7%B5%82%202%E4%BA%BA%E7%B5%84"
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E9%9B%BB%E6%B0%97%E4%BB%A3%E3%81%AF%E9%AB%98%E3%81%84%E3%81%AE%E3%81%AB%E9%9B%BB%E6%B0%97"
     },
     {
-      "id": "6cd179834137",
-      "keyword": "茗渓学園－国学院栃木全国高校ラグビー [写真特集1/5]",
+      "id": "6e1d76320c94",
+      "keyword": "BYD",
       "watchlist": "public_topic",
-      "watchlistLabel": "スポーツ",
+      "watchlistLabel": "ビジネス",
       "rank": 21,
       "previousRank": null,
       "rankChange": null,
@@ -1793,24 +1920,24 @@
       "evidenceChange": null,
       "topicSourceCount": 1,
       "topicSources": [
-        "スポーツ"
+        "ビジネス"
       ],
       "realtimeCount": null,
-      "capturedAt": "2027-01-02T10:06:00+09:00",
+      "capturedAt": "2027-01-02T18:58:00+09:00",
       "series": [
         {
-          "time": "10:06",
+          "time": "18:58",
           "score": 58
         }
       ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E8%8C%97%E6%B8%93%E5%AD%A6%E5%9C%92%EF%BC%8D%E5%9B%BD%E5%AD%A6%E9%99%A2%E6%A0%83%E6%9C%A8%E5%85%A8%E5%9B%BD%E9%AB%98%E6%A0%A1%E3%83%A9%E3%82%B0%E3%83%93%E3%83%BC%20%5B%E5%86%99%E7%9C%9F%E7%89%B9%E9%9B%861%2F5%5D"
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=BYD"
     },
     {
-      "id": "eee137f58589",
-      "keyword": "あけましておめでとうございます",
+      "id": "a9e0c7e9f8fb",
+      "keyword": "乃木坂４６",
       "watchlist": "public_topic",
       "watchlistLabel": "エンタメ",
-      "rank": 21,
+      "rank": 22,
       "previousRank": null,
       "rankChange": null,
       "score": 58,
@@ -1830,93 +1957,21 @@
         "エンタメ"
       ],
       "realtimeCount": null,
-      "capturedAt": "2027-01-02T10:06:00+09:00",
+      "capturedAt": "2027-01-02T18:58:00+09:00",
       "series": [
         {
-          "time": "10:06",
+          "time": "18:58",
           "score": 58
         }
       ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E3%81%82%E3%81%91%E3%81%BE%E3%81%97%E3%81%A6%E3%81%8A%E3%82%81%E3%81%A7%E3%81%A8%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%99"
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E4%B9%83%E6%9C%A8%E5%9D%82%EF%BC%94%EF%BC%96"
     },
     {
-      "id": "22df1a31b639",
-      "keyword": "OpenAIのAI",
+      "id": "edad1de11a66",
+      "keyword": "自分の個人データをウェブで検索して削除する方法",
       "watchlist": "public_topic",
       "watchlistLabel": "テクノロジー",
-      "rank": 21,
-      "previousRank": 18,
-      "rankChange": -3,
-      "score": 58,
-      "previousScore": 58,
-      "scoreChange": 0,
-      "yesterdayScore": 58,
-      "yesterdayChange": 0,
-      "direction": "flat",
-      "trendStatus": "actual_topic",
-      "appearCount": 2,
-      "signalType": "topic_trend",
-      "evidenceCount": 1,
-      "previousEvidenceCount": 1,
-      "evidenceChange": 0,
-      "topicSourceCount": 1,
-      "topicSources": [
-        "テクノロジー"
-      ],
-      "realtimeCount": null,
-      "capturedAt": "2027-01-02T10:06:00+09:00",
-      "series": [
-        {
-          "time": "19:47",
-          "score": 58
-        },
-        {
-          "time": "10:06",
-          "score": 58
-        }
-      ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=OpenAI%E3%81%AEAI"
-    },
-    {
-      "id": "903ec45151fa",
-      "keyword": "アルバルク東京 vs 群馬クレインサンダーズ",
-      "watchlist": "public_topic",
-      "watchlistLabel": "スポーツ",
-      "rank": 22,
-      "previousRank": null,
-      "rankChange": null,
-      "score": 58,
-      "previousScore": null,
-      "scoreChange": 58,
-      "yesterdayScore": null,
-      "yesterdayChange": null,
-      "direction": "new",
-      "trendStatus": "actual_topic",
-      "appearCount": 1,
-      "signalType": "topic_trend",
-      "evidenceCount": 1,
-      "previousEvidenceCount": null,
-      "evidenceChange": null,
-      "topicSourceCount": 1,
-      "topicSources": [
-        "スポーツ"
-      ],
-      "realtimeCount": null,
-      "capturedAt": "2027-01-02T10:06:00+09:00",
-      "series": [
-        {
-          "time": "10:06",
-          "score": 58
-        }
-      ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E3%82%A2%E3%83%AB%E3%83%90%E3%83%AB%E3%82%AF%E6%9D%B1%E4%BA%AC%20vs%20%E7%BE%A4%E9%A6%AC%E3%82%AF%E3%83%AC%E3%82%A4%E3%83%B3%E3%82%B5%E3%83%B3%E3%83%80%E3%83%BC%E3%82%BA"
-    },
-    {
-      "id": "b06cfe89c282",
-      "keyword": "ドンキAI社員",
-      "watchlist": "public_topic",
-      "watchlistLabel": "テクノロジー",
-      "rank": 22,
+      "rank": 23,
       "previousRank": null,
       "rankChange": null,
       "score": 58,
@@ -1936,21 +1991,21 @@
         "テクノロジー"
       ],
       "realtimeCount": null,
-      "capturedAt": "2027-01-02T10:06:00+09:00",
+      "capturedAt": "2027-01-02T18:58:00+09:00",
       "series": [
         {
-          "time": "10:06",
+          "time": "18:58",
           "score": 58
         }
       ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E3%83%89%E3%83%B3%E3%82%ADAI%E7%A4%BE%E5%93%A1"
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E8%87%AA%E5%88%86%E3%81%AE%E5%80%8B%E4%BA%BA%E3%83%87%E3%83%BC%E3%82%BF%E3%82%92%E3%82%A6%E3%82%A7%E3%83%96%E3%81%A7%E6%A4%9C%E7%B4%A2%E3%81%97%E3%81%A6%E5%89%8A%E9%99%A4%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95"
     },
     {
-      "id": "fd5c61ffcded",
-      "keyword": "アングル",
+      "id": "83c6e0f9268a",
+      "keyword": "豊田章男会長",
       "watchlist": "public_topic",
       "watchlistLabel": "ビジネス",
-      "rank": 22,
+      "rank": 24,
       "previousRank": null,
       "rankChange": null,
       "score": 58,
@@ -1970,21 +2025,21 @@
         "ビジネス"
       ],
       "realtimeCount": null,
-      "capturedAt": "2027-01-02T10:06:00+09:00",
+      "capturedAt": "2027-01-02T18:58:00+09:00",
       "series": [
         {
-          "time": "10:06",
+          "time": "18:58",
           "score": 58
         }
       ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E3%82%A2%E3%83%B3%E3%82%B0%E3%83%AB"
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E8%B1%8A%E7%94%B0%E7%AB%A0%E7%94%B7%E4%BC%9A%E9%95%B7"
     },
     {
-      "id": "d741c32fa768",
-      "keyword": "犬伏湧也",
+      "id": "7884815d869d",
+      "keyword": "井上尚弥の最新の肉体に海外メディア",
       "watchlist": "public_topic",
       "watchlistLabel": "スポーツ",
-      "rank": 23,
+      "rank": 25,
       "previousRank": null,
       "rankChange": null,
       "score": 58,
@@ -2004,21 +2059,55 @@
         "スポーツ"
       ],
       "realtimeCount": null,
-      "capturedAt": "2027-01-02T10:06:00+09:00",
+      "capturedAt": "2027-01-02T18:58:00+09:00",
       "series": [
         {
-          "time": "10:06",
+          "time": "18:58",
           "score": 58
         }
       ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E7%8A%AC%E4%BC%8F%E6%B9%A7%E4%B9%9F"
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E4%BA%95%E4%B8%8A%E5%B0%9A%E5%BC%A5%E3%81%AE%E6%9C%80%E6%96%B0%E3%81%AE%E8%82%89%E4%BD%93%E3%81%AB%E6%B5%B7%E5%A4%96%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2"
     },
     {
-      "id": "8c4886ff652b",
-      "keyword": "箱根駅伝のノア＆ヴォクシー",
+      "id": "a1ad6efaab65",
+      "keyword": "4日中山で出走予定だったインヴィディア",
+      "watchlist": "public_topic",
+      "watchlistLabel": "スポーツ",
+      "rank": 26,
+      "previousRank": null,
+      "rankChange": null,
+      "score": 58,
+      "previousScore": null,
+      "scoreChange": 58,
+      "yesterdayScore": null,
+      "yesterdayChange": null,
+      "direction": "new",
+      "trendStatus": "actual_topic",
+      "appearCount": 1,
+      "signalType": "topic_trend",
+      "evidenceCount": 1,
+      "previousEvidenceCount": null,
+      "evidenceChange": null,
+      "topicSourceCount": 1,
+      "topicSources": [
+        "スポーツ"
+      ],
+      "realtimeCount": null,
+      "capturedAt": "2027-01-02T18:58:00+09:00",
+      "series": [
+        {
+          "time": "18:58",
+          "score": 58
+        }
+      ],
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=4%E6%97%A5%E4%B8%AD%E5%B1%B1%E3%81%A7%E5%87%BA%E8%B5%B0%E4%BA%88%E5%AE%9A%E3%81%A0%E3%81%A3%E3%81%9F%E3%82%A4%E3%83%B3%E3%83%B4%E3%82%A3%E3%83%87%E3%82%A3%E3%82%A2"
+    },
+    {
+      "id": "7e26fbf178dc",
+      "keyword": "ポーランドではお金持ち",
       "watchlist": "public_topic",
       "watchlistLabel": "ビジネス",
-      "rank": 23,
+      "rank": 26,
       "previousRank": null,
       "rankChange": null,
       "score": 58,
@@ -2038,82 +2127,14 @@
         "ビジネス"
       ],
       "realtimeCount": null,
-      "capturedAt": "2027-01-02T10:06:00+09:00",
+      "capturedAt": "2027-01-02T18:58:00+09:00",
       "series": [
         {
-          "time": "10:06",
+          "time": "18:58",
           "score": 58
         }
       ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E7%AE%B1%E6%A0%B9%E9%A7%85%E4%BC%9D%E3%81%AE%E3%83%8E%E3%82%A2%EF%BC%86%E3%83%B4%E3%82%A9%E3%82%AF%E3%82%B7%E3%83%BC"
-    },
-    {
-      "id": "0cb3f6914f36",
-      "keyword": "中日･工藤監督｢きっかけ",
-      "watchlist": "public_topic",
-      "watchlistLabel": "スポーツ",
-      "rank": 24,
-      "previousRank": null,
-      "rankChange": null,
-      "score": 58,
-      "previousScore": null,
-      "scoreChange": 58,
-      "yesterdayScore": null,
-      "yesterdayChange": null,
-      "direction": "new",
-      "trendStatus": "actual_topic",
-      "appearCount": 1,
-      "signalType": "topic_trend",
-      "evidenceCount": 1,
-      "previousEvidenceCount": null,
-      "evidenceChange": null,
-      "topicSourceCount": 1,
-      "topicSources": [
-        "スポーツ"
-      ],
-      "realtimeCount": null,
-      "capturedAt": "2027-01-02T10:06:00+09:00",
-      "series": [
-        {
-          "time": "10:06",
-          "score": 58
-        }
-      ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E4%B8%AD%E6%97%A5%EF%BD%A5%E5%B7%A5%E8%97%A4%E7%9B%A3%E7%9D%A3%EF%BD%A2%E3%81%8D%E3%81%A3%E3%81%8B%E3%81%91"
-    },
-    {
-      "id": "4e5cc37c6f95",
-      "keyword": "AIに勝てる最強の資格",
-      "watchlist": "public_topic",
-      "watchlistLabel": "テクノロジー",
-      "rank": 24,
-      "previousRank": null,
-      "rankChange": null,
-      "score": 58,
-      "previousScore": null,
-      "scoreChange": 58,
-      "yesterdayScore": null,
-      "yesterdayChange": null,
-      "direction": "new",
-      "trendStatus": "actual_topic",
-      "appearCount": 1,
-      "signalType": "topic_trend",
-      "evidenceCount": 1,
-      "previousEvidenceCount": null,
-      "evidenceChange": null,
-      "topicSourceCount": 1,
-      "topicSources": [
-        "テクノロジー"
-      ],
-      "realtimeCount": null,
-      "capturedAt": "2027-01-02T10:06:00+09:00",
-      "series": [
-        {
-          "time": "10:06",
-          "score": 58
-        }
-      ],
-      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=AI%E3%81%AB%E5%8B%9D%E3%81%A6%E3%82%8B%E6%9C%80%E5%BC%B7%E3%81%AE%E8%B3%87%E6%A0%BC"
+      "observeUrl": "https://search.yahoo.co.jp/realtime/search?p=%E3%83%9D%E3%83%BC%E3%83%A9%E3%83%B3%E3%83%89%E3%81%A7%E3%81%AF%E3%81%8A%E9%87%91%E6%8C%81%E3%81%A1"
     }
   ],
   "localObservations": [
@@ -2141,12 +2162,8 @@
       "previousEvidenceCount": 2,
       "evidenceChange": 0,
       "realtimeCount": null,
-      "capturedAt": "2027-01-02T10:06:00+09:00",
+      "capturedAt": "2027-01-02T18:58:00+09:00",
       "series": [
-        {
-          "time": "19:24",
-          "score": 80
-        },
         {
           "time": "09:54",
           "score": 80
@@ -2165,6 +2182,10 @@
         },
         {
           "time": "10:06",
+          "score": 80
+        },
+        {
+          "time": "18:58",
           "score": 80
         }
       ],
@@ -2187,19 +2208,23 @@
         "グルメ"
       ],
       "score": 78,
-      "previousScore": null,
-      "scoreChange": 78,
-      "direction": "new",
-      "trendStatus": "candidate",
+      "previousScore": 78,
+      "scoreChange": 0,
+      "direction": "flat",
+      "trendStatus": "flat",
       "signalType": "local_observation",
       "evidenceCount": 1,
-      "previousEvidenceCount": null,
-      "evidenceChange": null,
+      "previousEvidenceCount": 1,
+      "evidenceChange": 0,
       "realtimeCount": null,
-      "capturedAt": "2027-01-02T10:06:00+09:00",
+      "capturedAt": "2027-01-02T18:58:00+09:00",
       "series": [
         {
           "time": "10:06",
+          "score": 78
+        },
+        {
+          "time": "18:58",
           "score": 78
         }
       ],
@@ -2222,19 +2247,23 @@
         "グルメ"
       ],
       "score": 78,
-      "previousScore": null,
-      "scoreChange": 78,
-      "direction": "new",
-      "trendStatus": "candidate",
+      "previousScore": 78,
+      "scoreChange": 0,
+      "direction": "flat",
+      "trendStatus": "flat",
       "signalType": "local_observation",
       "evidenceCount": 1,
-      "previousEvidenceCount": null,
-      "evidenceChange": null,
+      "previousEvidenceCount": 1,
+      "evidenceChange": 0,
       "realtimeCount": null,
-      "capturedAt": "2027-01-02T10:06:00+09:00",
+      "capturedAt": "2027-01-02T18:58:00+09:00",
       "series": [
         {
           "time": "10:06",
+          "score": 78
+        },
+        {
+          "time": "18:58",
           "score": 78
         }
       ],
@@ -2265,7 +2294,7 @@
       "previousEvidenceCount": 1,
       "evidenceChange": 0,
       "realtimeCount": null,
-      "capturedAt": "2027-01-02T10:06:00+09:00",
+      "capturedAt": "2027-01-02T18:58:00+09:00",
       "series": [
         {
           "time": "09:54",
@@ -2285,6 +2314,10 @@
         },
         {
           "time": "10:06",
+          "score": 77
+        },
+        {
+          "time": "18:58",
           "score": 77
         }
       ],
@@ -2315,7 +2348,7 @@
       "previousEvidenceCount": 1,
       "evidenceChange": 0,
       "realtimeCount": null,
-      "capturedAt": "2027-01-02T10:06:00+09:00",
+      "capturedAt": "2027-01-02T18:58:00+09:00",
       "series": [
         {
           "time": "09:54",
@@ -2336,10 +2369,48 @@
         {
           "time": "10:06",
           "score": 77
+        },
+        {
+          "time": "18:58",
+          "score": 77
         }
       ],
       "observeUrl": "https://tjkagoshima.com/2025/06/02/news20250424/",
       "evidenceUrl": "https://search.yahoo.co.jp/realtime/search?p=TJ%E3%82%AB%E3%82%B4%E3%82%B7%E3%83%9E%E5%85%AC%E5%BC%8F%E3%82%A6%E3%82%A7%E3%83%96%E3%82%B5%E3%82%A4%E3%83%88%20%E3%83%AA%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%A2%E3%83%AB%EF%BC%81"
+    },
+    {
+      "id": "e6b77821b040",
+      "keyword": "年末年始のイベント・初売り・初詣ガイド",
+      "query": "アミュプラザ鹿児島 イベント",
+      "sourceHeadline": "年末年始のイベント・初売り・初詣ガイド",
+      "sourceLabel": "Googleローカルニュース",
+      "observationSeed": "アミュプラザ鹿児島",
+      "localSection": "local_facilities_events",
+      "localSectionTitle": "施設・イベント",
+      "localSectionDescription": "商業施設、屋内レジャー、スポーツ、地域行事",
+      "localTier": "A",
+      "tags": [
+        "商業施設"
+      ],
+      "score": 77,
+      "previousScore": null,
+      "scoreChange": 77,
+      "direction": "new",
+      "trendStatus": "candidate",
+      "signalType": "local_observation",
+      "evidenceCount": 1,
+      "previousEvidenceCount": null,
+      "evidenceChange": null,
+      "realtimeCount": null,
+      "capturedAt": "2027-01-02T18:58:00+09:00",
+      "series": [
+        {
+          "time": "18:58",
+          "score": 77
+        }
+      ],
+      "observeUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9PREpYc0FKbXA3SjhIY211V25EZmFDQVg4RElSNU1OMUUyQkRPaEJxdjd5bkFKRW8wRkZEV1pJOGRTaEpGdEd5bjFjOXJSSlJ5V2c?oc=5",
+      "evidenceUrl": "https://search.yahoo.co.jp/realtime/search?p=%E5%B9%B4%E6%9C%AB%E5%B9%B4%E5%A7%8B%E3%81%AE%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%83%BB%E5%88%9D%E5%A3%B2%E3%82%8A%E3%83%BB%E5%88%9D%E8%A9%A3%E3%82%AC%E3%82%A4%E3%83%89"
     },
     {
       "id": "1367d73713b0",
@@ -2365,7 +2436,7 @@
       "previousEvidenceCount": 1,
       "evidenceChange": 0,
       "realtimeCount": null,
-      "capturedAt": "2027-01-02T10:06:00+09:00",
+      "capturedAt": "2027-01-02T18:58:00+09:00",
       "series": [
         {
           "time": "09:54",
@@ -2385,6 +2456,10 @@
         },
         {
           "time": "10:06",
+          "score": 77
+        },
+        {
+          "time": "18:58",
           "score": 77
         }
       ],
@@ -2415,7 +2490,7 @@
       "previousEvidenceCount": 1,
       "evidenceChange": 0,
       "realtimeCount": null,
-      "capturedAt": "2027-01-02T10:06:00+09:00",
+      "capturedAt": "2027-01-02T18:58:00+09:00",
       "series": [
         {
           "time": "09:54",
@@ -2435,6 +2510,10 @@
         },
         {
           "time": "10:06",
+          "score": 77
+        },
+        {
+          "time": "18:58",
           "score": 77
         }
       ],
@@ -2465,12 +2544,8 @@
       "previousEvidenceCount": 1,
       "evidenceChange": 0,
       "realtimeCount": null,
-      "capturedAt": "2027-01-02T10:06:00+09:00",
+      "capturedAt": "2027-01-02T18:58:00+09:00",
       "series": [
-        {
-          "time": "19:24",
-          "score": 77
-        },
         {
           "time": "09:54",
           "score": 77
@@ -2489,6 +2564,10 @@
         },
         {
           "time": "10:06",
+          "score": 77
+        },
+        {
+          "time": "18:58",
           "score": 77
         }
       ],
@@ -2519,12 +2598,8 @@
       "previousEvidenceCount": 1,
       "evidenceChange": 0,
       "realtimeCount": null,
-      "capturedAt": "2027-01-02T10:06:00+09:00",
+      "capturedAt": "2027-01-02T18:58:00+09:00",
       "series": [
-        {
-          "time": "19:24",
-          "score": 77
-        },
         {
           "time": "09:54",
           "score": 76
@@ -2544,56 +2619,14 @@
         {
           "time": "10:06",
           "score": 76
+        },
+        {
+          "time": "18:58",
+          "score": 76
         }
       ],
       "observeUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4zMGRZOTFzWUNwUzFSaE44azNKazNwUjNvZUlpMlJUekoyZ0hyWXJJLXo3d1BBLWE4SDA4WjhQRVdOcEQ4b1hxNzRnbzlBLVVMNEZsYW9WSEtmeEV3cjVzT1doQlhPQQ?oc=5",
       "evidenceUrl": "https://search.yahoo.co.jp/realtime/search?p=%E4%B9%9D%E5%B7%9E%E3%81%B5%E3%81%A3%E3%81%93%E3%81%86%E5%BF%9C%E6%8F%B4%E5%89%B2%E3%81%AE%E4%B8%8A%E4%B9%97%E3%81%9B%E4%BD%B5%E7%94%A8%E5%89%B2%E5%BC%95%E3%81%BE%E3%81%A8%E3%82%81"
-    },
-    {
-      "id": "17c2171016f8",
-      "keyword": "SAIGO FOODフェス2027",
-      "query": "アミュプラザ鹿児島 イベント",
-      "sourceHeadline": "西郷さんにちなんだ鹿児島グルメが大集合！「SAIGO FOODフェス2027」を1月16日・17日に開催",
-      "sourceLabel": "Googleローカルニュース",
-      "observationSeed": "アミュプラザ鹿児島",
-      "localSection": "local_facilities_events",
-      "localSectionTitle": "施設・イベント",
-      "localSectionDescription": "商業施設、屋内レジャー、スポーツ、地域行事",
-      "localTier": "A",
-      "tags": [
-        "商業施設"
-      ],
-      "score": 76,
-      "previousScore": 76,
-      "scoreChange": 0,
-      "direction": "flat",
-      "trendStatus": "flat",
-      "signalType": "local_observation",
-      "evidenceCount": 1,
-      "previousEvidenceCount": 1,
-      "evidenceChange": 0,
-      "realtimeCount": null,
-      "capturedAt": "2027-01-02T10:06:00+09:00",
-      "series": [
-        {
-          "time": "19:21",
-          "score": 76
-        },
-        {
-          "time": "10:14",
-          "score": 76
-        },
-        {
-          "time": "19:47",
-          "score": 76
-        },
-        {
-          "time": "10:06",
-          "score": 76
-        }
-      ],
-      "observeUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9zbVVlYWZ3dExhZmVPM0NfMHNqbDNVQ1BBWjd3dXNiRmFsWWRSQldsR3NEQ245MGMxNzA5S05NSnhiX3VzenF1aW11THdJRFpOYTJDUWc5MWZ5Q0xIb1Y4VERMN014Ty1RbEZF?oc=5",
-      "evidenceUrl": "https://search.yahoo.co.jp/realtime/search?p=SAIGO%20FOOD%E3%83%95%E3%82%A7%E3%82%B92027"
     },
     {
       "id": "2ec37d93f63f",
@@ -2610,8 +2643,8 @@
         "おでかけ"
       ],
       "score": 76,
-      "previousScore": 77,
-      "scoreChange": -1,
+      "previousScore": 76,
+      "scoreChange": 0,
       "direction": "flat",
       "trendStatus": "flat",
       "signalType": "local_observation",
@@ -2619,12 +2652,8 @@
       "previousEvidenceCount": 1,
       "evidenceChange": 0,
       "realtimeCount": null,
-      "capturedAt": "2027-01-02T10:06:00+09:00",
+      "capturedAt": "2027-01-02T18:58:00+09:00",
       "series": [
-        {
-          "time": "19:24",
-          "score": 77
-        },
         {
           "time": "09:54",
           "score": 77
@@ -2643,6 +2672,10 @@
         },
         {
           "time": "10:06",
+          "score": 76
+        },
+        {
+          "time": "18:58",
           "score": 76
         }
       ],
@@ -2664,40 +2697,6 @@
         "商業施設"
       ],
       "score": 76,
-      "previousScore": null,
-      "scoreChange": 76,
-      "direction": "new",
-      "trendStatus": "candidate",
-      "signalType": "local_observation",
-      "evidenceCount": 1,
-      "previousEvidenceCount": null,
-      "evidenceChange": null,
-      "realtimeCount": null,
-      "capturedAt": "2027-01-02T10:06:00+09:00",
-      "series": [
-        {
-          "time": "10:06",
-          "score": 76
-        }
-      ],
-      "observeUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5yWThxdUIyVHQ5eXFDTE5BZDUxazY5MDZNRWxsMXNQM3QxX3dzWmhQT1kxQ003bVJ4TDJTMmdvT08wNnE5amwwNXZUSDdmU2c0a0xUUlAtbXNycHE3NUtraVNlX2ktT0FzcjhIa1BR?oc=5",
-      "evidenceUrl": "https://search.yahoo.co.jp/realtime/search?p=%EF%BC%92%EF%BC%90%EF%BC%92%EF%BC%96%E5%B9%B4%E3%82%BB%E3%83%B3%E3%83%86%E3%83%A9%E3%82%B9%E5%A4%A9%E6%96%87%E9%A4%A8%E3%81%BE%E3%81%A8%E3%82%81"
-    },
-    {
-      "id": "7c9f2b9ad964",
-      "keyword": "SAIGO FOODフェス2027",
-      "query": "はらぺこあいちゃん 鹿児島 グルメ",
-      "sourceHeadline": "西郷さんにちなんだ鹿児島グルメが大集合！「SAIGO FOODフェス2027」を1月16日・17日に開催",
-      "sourceLabel": "Googleローカルニュース",
-      "observationSeed": "はらぺこあいちゃん",
-      "localSection": "local_creators",
-      "localSectionTitle": "グルメ・観光クリエイター",
-      "localSectionDescription": "保存系投稿、店舗紹介、旅動画の候補",
-      "localTier": "A",
-      "tags": [
-        "グルメ"
-      ],
-      "score": 76,
       "previousScore": 76,
       "scoreChange": 0,
       "direction": "flat",
@@ -2707,23 +2706,19 @@
       "previousEvidenceCount": 1,
       "evidenceChange": 0,
       "realtimeCount": null,
-      "capturedAt": "2027-01-02T10:06:00+09:00",
+      "capturedAt": "2027-01-02T18:58:00+09:00",
       "series": [
-        {
-          "time": "10:14",
-          "score": 76
-        },
-        {
-          "time": "19:47",
-          "score": 76
-        },
         {
           "time": "10:06",
           "score": 76
+        },
+        {
+          "time": "18:58",
+          "score": 76
         }
       ],
-      "observeUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE1PZDdfLWlHNmdodzl6dzlLaXh1bnNBRFpIOThoNS0tcnE5dThvT3NCRE1jbmtJMldYVHliRlZNYkIweDlNVGVuazMzRmcwRVV2VjlSOWhDOEg5eFN5OVZnTWVIVmdoci1idkhVTEdOdzZ0Zw?oc=5",
-      "evidenceUrl": "https://search.yahoo.co.jp/realtime/search?p=SAIGO%20FOOD%E3%83%95%E3%82%A7%E3%82%B92027"
+      "observeUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5yWThxdUIyVHQ5eXFDTE5BZDUxazY5MDZNRWxsMXNQM3QxX3dzWmhQT1kxQ003bVJ4TDJTMmdvT08wNnE5amwwNXZUSDdmU2c0a0xUUlAtbXNycHE3NUtraVNlX2ktT0FzcjhIa1BR?oc=5",
+      "evidenceUrl": "https://search.yahoo.co.jp/realtime/search?p=%EF%BC%92%EF%BC%90%EF%BC%92%EF%BC%96%E5%B9%B4%E3%82%BB%E3%83%B3%E3%83%86%E3%83%A9%E3%82%B9%E5%A4%A9%E6%96%87%E9%A4%A8%E3%81%BE%E3%81%A8%E3%82%81"
     },
     {
       "id": "26127e1b551e",
@@ -2749,12 +2744,8 @@
       "previousEvidenceCount": 1,
       "evidenceChange": 0,
       "realtimeCount": null,
-      "capturedAt": "2027-01-02T10:06:00+09:00",
+      "capturedAt": "2027-01-02T18:58:00+09:00",
       "series": [
-        {
-          "time": "19:24",
-          "score": 77
-        },
         {
           "time": "09:54",
           "score": 77
@@ -2773,65 +2764,15 @@
         },
         {
           "time": "10:06",
+          "score": 76
+        },
+        {
+          "time": "18:58",
           "score": 76
         }
       ],
       "observeUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4wa1h4Q2Y1ald6eVI5MGxacktnSmFneTkxTTU0bDhaLTZvRmhlU1h5MEJ5WmoyLTNkcXNNaTlyQW9xNnpWaDBoVG5qbDA1elp4S3lr?oc=5",
       "evidenceUrl": "https://search.yahoo.co.jp/realtime/search?p=%E6%95%85%E9%9A%9C%E4%B8%AD%E3%81%AE%E3%82%B9%E3%83%81%E3%83%BC%E3%83%A0%E3%82%B5%E3%82%A6%E3%83%8A%E5%BE%A9%E6%B4%BB%EF%BC%81%E5%9C%B0%E5%9F%9F%E3%81%AE%E6%86%A9%E3%81%84%E3%81%AE%E5%A0%B4%E3%82%92%E5%AE%88%E3%82%8A%E3%81%9F%E3%81%84"
-    },
-    {
-      "id": "e35130292524",
-      "keyword": "2026-27シーズン オフィシャルパートナー契約締結のお知らせ",
-      "query": "鹿児島レブナイズ 試合 地域",
-      "sourceHeadline": "2026-27シーズン オフィシャルパートナー（GOLD）契約締結のお知らせ （株式会社はとや様）",
-      "sourceLabel": "Googleローカルニュース",
-      "observationSeed": "鹿児島レブナイズ",
-      "localSection": "local_facilities_events",
-      "localSectionTitle": "施設・イベント",
-      "localSectionDescription": "商業施設、屋内レジャー、スポーツ、地域行事",
-      "localTier": "A",
-      "tags": [
-        "スポーツ"
-      ],
-      "score": 76,
-      "previousScore": 76,
-      "scoreChange": 0,
-      "direction": "flat",
-      "trendStatus": "flat",
-      "signalType": "local_observation",
-      "evidenceCount": 1,
-      "previousEvidenceCount": 1,
-      "evidenceChange": 0,
-      "realtimeCount": null,
-      "capturedAt": "2027-01-02T10:06:00+09:00",
-      "series": [
-        {
-          "time": "19:24",
-          "score": 77
-        },
-        {
-          "time": "09:54",
-          "score": 77
-        },
-        {
-          "time": "19:21",
-          "score": 77
-        },
-        {
-          "time": "10:14",
-          "score": 77
-        },
-        {
-          "time": "19:47",
-          "score": 76
-        },
-        {
-          "time": "10:06",
-          "score": 76
-        }
-      ],
-      "observeUrl": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBDRlROZkdqT1JyeXZSY19qVURLRE83UjlLMkJhbEpIQ2pscXNBQ09hRzhDSnlfY0hVd2Fz?oc=5",
-      "evidenceUrl": "https://search.yahoo.co.jp/realtime/search?p=2026-27%E3%82%B7%E3%83%BC%E3%82%BA%E3%83%B3%20%E3%82%AA%E3%83%95%E3%82%A3%E3%82%B7%E3%83%A3%E3%83%AB%E3%83%91%E3%83%BC%E3%83%88%E3%83%8A%E3%83%BC%E5%A5%91%E7%B4%84%E7%B7%A0%E7%B5%90%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B"
     },
     {
       "id": "ccf38c2aecdf",
@@ -2857,7 +2798,7 @@
       "previousEvidenceCount": 1,
       "evidenceChange": 0,
       "realtimeCount": null,
-      "capturedAt": "2027-01-02T10:06:00+09:00",
+      "capturedAt": "2027-01-02T18:58:00+09:00",
       "series": [
         {
           "time": "19:47",
@@ -2865,6 +2806,10 @@
         },
         {
           "time": "10:06",
+          "score": 75
+        },
+        {
+          "time": "18:58",
           "score": 75
         }
       ],
@@ -2872,22 +2817,22 @@
       "evidenceUrl": "https://search.yahoo.co.jp/realtime/search?p=%E3%83%90%E3%83%AC%E3%83%AB%E3%82%B5%E3%82%A6%E3%83%8A"
     },
     {
-      "id": "3c151ca6c326",
-      "keyword": "すごいコアラ！～コアラの魅力と飼育について～",
-      "query": "平川動物公園 親子 イベント",
-      "sourceHeadline": "コアラ飼育数日本一を誇る鹿児島市平川動物公園飼育員による「すごいコアラ！～コアラの魅力と飼育について～」 | 株式会社エヌエイチケイ文化センターのプレスリリース",
+      "id": "7c9f2b9ad964",
+      "keyword": "SAIGO FOODフェス2027",
+      "query": "はらぺこあいちゃん 鹿児島 グルメ",
+      "sourceHeadline": "西郷さんにちなんだ鹿児島グルメが大集合！「SAIGO FOODフェス2027」を1月16日・17日に開催",
       "sourceLabel": "Googleローカルニュース",
-      "observationSeed": "平川動物公園",
-      "localSection": "local_facilities_events",
-      "localSectionTitle": "施設・イベント",
-      "localSectionDescription": "商業施設、屋内レジャー、スポーツ、地域行事",
+      "observationSeed": "はらぺこあいちゃん",
+      "localSection": "local_creators",
+      "localSectionTitle": "グルメ・観光クリエイター",
+      "localSectionDescription": "保存系投稿、店舗紹介、旅動画の候補",
       "localTier": "A",
       "tags": [
-        "親子"
+        "グルメ"
       ],
       "score": 75,
-      "previousScore": 75,
-      "scoreChange": 0,
+      "previousScore": 76,
+      "scoreChange": -1,
       "direction": "flat",
       "trendStatus": "flat",
       "signalType": "local_observation",
@@ -2895,62 +2840,88 @@
       "previousEvidenceCount": 1,
       "evidenceChange": 0,
       "realtimeCount": null,
-      "capturedAt": "2027-01-02T10:06:00+09:00",
+      "capturedAt": "2027-01-02T18:58:00+09:00",
       "series": [
         {
-          "time": "19:24",
-          "score": 76
-        },
-        {
-          "time": "09:54",
-          "score": 76
-        },
-        {
-          "time": "19:21",
-          "score": 75
-        },
-        {
           "time": "10:14",
-          "score": 75
+          "score": 76
         },
         {
           "time": "19:47",
-          "score": 75
+          "score": 76
         },
         {
           "time": "10:06",
+          "score": 76
+        },
+        {
+          "time": "18:58",
           "score": 75
         }
       ],
-      "observeUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBjUlEzeVc5RElPU0ZUbWtaWXN4dFNXTy1LZTZsd3RBMFNGaDVhM3M2cGNtRGwzaHhjWHBRalBzMnJBSWZZUklBcXpualN2QlFSVEgySEpqN0hocmZmQlE0X1dHUUFuNlM1UXYw?oc=5",
-      "evidenceUrl": "https://search.yahoo.co.jp/realtime/search?p=%E3%81%99%E3%81%94%E3%81%84%E3%82%B3%E3%82%A2%E3%83%A9%EF%BC%81%EF%BD%9E%E3%82%B3%E3%82%A2%E3%83%A9%E3%81%AE%E9%AD%85%E5%8A%9B%E3%81%A8%E9%A3%BC%E8%82%B2%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%EF%BD%9E"
+      "observeUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9zbVVlYWZ3dExhZmVPM0NfMHNqbDNVQ1BBWjd3dXNiRmFsWWRSQldsR3NEQ245MGMxNzA5S05NSnhiX3VzenF1aW11THdJRFpOYTJDUWc5MWZ5Q0xIb1Y4VERMN014Ty1RbEZF?oc=5",
+      "evidenceUrl": "https://search.yahoo.co.jp/realtime/search?p=SAIGO%20FOOD%E3%83%95%E3%82%A7%E3%82%B92027"
+    },
+    {
+      "id": "48f8e767c378",
+      "keyword": "12月25日・26日 vs.鹿児島レブナイズ",
+      "query": "鹿児島レブナイズ 試合 地域",
+      "sourceHeadline": "12月25日・26日 vs.鹿児島レブナイズ",
+      "sourceLabel": "Googleローカルニュース",
+      "observationSeed": "鹿児島レブナイズ",
+      "localSection": "local_facilities_events",
+      "localSectionTitle": "施設・イベント",
+      "localSectionDescription": "商業施設、屋内レジャー、スポーツ、地域行事",
+      "localTier": "A",
+      "tags": [
+        "スポーツ"
+      ],
+      "score": 75,
+      "previousScore": null,
+      "scoreChange": 75,
+      "direction": "new",
+      "trendStatus": "candidate",
+      "signalType": "local_observation",
+      "evidenceCount": 1,
+      "previousEvidenceCount": null,
+      "evidenceChange": null,
+      "realtimeCount": null,
+      "capturedAt": "2027-01-02T18:58:00+09:00",
+      "series": [
+        {
+          "time": "18:58",
+          "score": 75
+        }
+      ],
+      "observeUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9wT2RlM2dhVFpoOEktWkhMb1pZVXBrbjJyYmIwdzVqS0xWVER4N1ZWY05nM0hqb1pLWnVTZkFBcnJ4bWstaWJScUxhQWJ4Z3diR2czbEptQ0RsZFE?oc=5",
+      "evidenceUrl": "https://search.yahoo.co.jp/realtime/search?p=12%E6%9C%8825%E6%97%A5%E3%83%BB26%E6%97%A5%20vs.%E9%B9%BF%E5%85%90%E5%B3%B6%E3%83%AC%E3%83%96%E3%83%8A%E3%82%A4%E3%82%BA"
     }
   ],
   "context": {
-    "generatedAt": "2027-01-02T10:06:00+09:00",
+    "generatedAt": "2027-01-02T18:58:00+09:00",
     "weather": [
       {
         "id": "kagoshima",
         "label": "鹿児島",
-        "temperature": 8,
-        "high": 9,
+        "temperature": 9,
+        "high": 10,
         "low": 6,
-        "precipitation": 99,
-        "wind": 15,
-        "weatherCode": 3,
+        "precipitation": 100,
+        "wind": 13,
+        "weatherCode": 2,
         "summary": "くもり",
         "status": "fresh"
       },
       {
         "id": "yakushima",
         "label": "屋久島",
-        "temperature": 12,
+        "temperature": 13,
         "high": 13,
         "low": 10,
-        "precipitation": 47,
-        "wind": 33,
-        "weatherCode": 2,
-        "summary": "くもり",
+        "precipitation": 62,
+        "wind": 30,
+        "weatherCode": 1,
+        "summary": "晴れ",
         "status": "fresh"
       },
       {
@@ -2959,22 +2930,22 @@
         "temperature": 14,
         "high": 14,
         "low": 13,
-        "precipitation": 74,
-        "wind": 24,
-        "weatherCode": 3,
+        "precipitation": 75,
+        "wind": 26,
+        "weatherCode": 2,
         "summary": "くもり",
         "status": "fresh"
       },
       {
         "id": "tanegashima",
         "label": "種子島",
-        "temperature": 11,
-        "high": 12,
+        "temperature": 12,
+        "high": 13,
         "low": 9,
         "precipitation": 80,
-        "wind": 34,
-        "weatherCode": 3,
-        "summary": "くもり",
+        "wind": 30,
+        "weatherCode": 51,
+        "summary": "霧雨",
         "status": "fresh"
       }
     ],
